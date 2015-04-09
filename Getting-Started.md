@@ -1,4 +1,3 @@
-### Initial setup
 
 - System Requirements
 - Account Setup
