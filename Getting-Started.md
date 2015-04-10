@@ -12,7 +12,7 @@
   - Starting it up
   - Optionally configuring the port
   - Check if things are working
-- Configuring Dragon Dictate
+- [Configuring Dragon Dictate](#configuring-dragon-dictate)
   - Autoformatting Settings
   - Import Phonetic Alphabet
 - Installing The Default Commands
@@ -82,3 +82,14 @@ https://www.meteor.com/install
 Unzip the file you received and place it in your home directory. Make sure it is located at:
 
     ~/voicecode
+
+## Configuring Dragon Dictate
+
+### Autoformatting Settings
+
+Open the auto formatting Settings in dragon
+
+    Tools > Auto Formatting
+
+Set all the settings as follows:
+
