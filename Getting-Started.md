@@ -83,20 +83,6 @@ Unzip the file you received and place it in your home directory. Make sure it is
 
     ~/voicecode
 
-## Configuring Dragon Dictate
-
-### Autoformatting Settings
-
-Open the auto formatting Settings in dragon
-
-    Tools > Auto Formatting
-
-![Autoformatting Menu](https://github.com/VoiceCode/docs/blob/master/images/autoformatting.png)
-
-Set all the settings as follows:
-
-![Autoformatting Settings](https://github.com/VoiceCode/docs/blob/master/images/formatting_rules.png)
-
 ## Starting VoiceCode
 
 Now that you have the background stuff out of the way, let’s start up VoiceCode!
@@ -137,3 +123,17 @@ Then, save the file and voicecode should automatically start correctly this time
 Currently, voicecode requires you to be connected to the Internet when it starts up so that it can check the license key. Off-line support will be added soon.
 
 If you are offline when you start up VoiceCode, you will get the same error as if you had an invalid license key. Once you connect to the Internet, navigate to the terminal where you ran the VoiceCode start up command from, and press “ctrl c”, then run the startup command again and it should work. you should get a system notification saying “voicecode is running!”
+
+## Configuring Dragon Dictate
+
+### Autoformatting Settings
+
+Open the auto formatting Settings in dragon
+
+    Tools > Auto Formatting
+
+![Autoformatting Menu](https://github.com/VoiceCode/docs/blob/master/images/autoformatting.png)
+
+Set all the settings as follows:
+
+![Autoformatting Settings](https://github.com/VoiceCode/docs/blob/master/images/formatting_rules.png)
