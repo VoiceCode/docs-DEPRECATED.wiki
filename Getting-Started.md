@@ -75,4 +75,4 @@ https://www.meteor.com/install
 
 ### Add an entry to to /etc/hosts
 
-  127.0.0.1 commando
+    127.0.0.1 commando
