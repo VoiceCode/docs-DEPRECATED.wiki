@@ -189,6 +189,8 @@ From the commands page, if you click on the tag "modifiers", you will see the pa
 
 This section shows a grid of optional modifier commands you can enable. By "modifier", we are referring to the keys: 'command', 'option', 'control', and 'shift', and the most common combinations of these along with all the other keys on the keyboard.
 
+![modifiers](https://github.com/VoiceCode/docs/blob/master/images/modifiers.png)
+
 You definitely will not need to enable all of these, however when you come across a keyboard shortcut in an application and you do not want to create a command specifically to perform that action, that would be a perfect time to enable the corresponding modifier combo from this page (and then keep it enabled for future use).
 
 A good example would be in Sublime Text, the key combo to perform the action 'Save All', is 'command option S'. Now, it would be easy using VoiceCode's features, to create a specific command to perform that action - you could even just name the command 'save all'. However, you want to be careful not to just start adding commands for every possible action you need to perform, otherwise you will wind up with thousands of commands, and the list will continue to grow. These modifier commands bridge the gap for the cases where you do not want to create a specific or 'semantic' command name for an action, but you still want to perform the action by voice.
