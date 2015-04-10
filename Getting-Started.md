@@ -57,6 +57,7 @@
   - Two vs. To, For vs. Four
   - Conflicting Vocab Words
   - Dragon Dictate commands vs. VoiceCode commands
+  - Command Grammar Types
 - [Recommended Software](#recommended-software)
 
 ## Disclaimer
@@ -383,6 +384,19 @@ Sometimes Dragon will spell one of the keywords wrong, which will make VoiceCode
 ### Dragon Dictate commands vs. VoiceCode commands
 
 Dragon Dictate supports static commands, but it cannot chain or nest commands to achieve the complex results needed for programmers to gain efficiency. Dragon Dictate needs to know when spoken text should be handled normally and when it should be passed over to the VoiceCode server. Therefore, for every keyword that VoiceCode needs to recognize, a base-command needs to be added to Dragon Dictate. These base-commands essentially capture whatever text follows them and send the whole phrase over to the VoiceCode server for processing
+
+### Command Grammar Types
+
+Notice that some types of commands have different grammar characteristics. The main grammar types of the commands are:
+
+- numberCapture
+  - will capture any number spoken immediately after the command name and provide it to the command as an argument.
+- textCapture
+  - will capture any free-text spoken after the command up until another command keyword is spoken or the phrase ends, and provide it to the command as an argument (a JavaScript array of strings)
+- individual
+  - does not capture any arguments, it just operates on its own.
+- oneArgument
+  - Will capture the next word, number, or symbol and provide it as an argument to the command as a string or number
 
 ## Recommended Software
 
