@@ -144,3 +144,14 @@ The phonetic alphabet enables you to spell things easily without entering into d
 
 - Open the menu item: `Tools > Vocabulary Editor`
 - Click the gear icon in the bottom left corner, and choose “import”
+
+![import vocab](https://github.com/VoiceCode/docs/blob/master/images/import_vocab.png)
+
+Choose the following two files from the vocab directory:
+
+```
+phonemes_doubles.xml
+phonemes_singles.xml
+```
+
+![phoneme import](https://github.com/VoiceCode/docs/blob/master/images/phoneme_import.png)
