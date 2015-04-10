@@ -15,7 +15,7 @@
 - [Configuring Dragon Dictate](#configuring-dragon-dictate)
   - Autoformatting Settings
   - Import Phonetic Alphabet
-- Installing The Default Commands
+- [Installing The Default Commands](#installing-the-default-commands)
 - Synchronizing Dragon Dictate
 - Training Vocabulary
 - Phonetic Alphabet Reference
@@ -158,3 +158,6 @@ phonemes_singles.xml
 ![phoneme import](https://github.com/VoiceCode/docs/blob/master/images/phoneme_import.png)
 
 The import will take a bit of time, do not interrupt Dragon while it imports. It may take up to a minute or so to import all the vocab words.
+
+## Installing The Default Commands
+
