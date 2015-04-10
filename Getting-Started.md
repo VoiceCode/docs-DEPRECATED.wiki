@@ -107,3 +107,5 @@ Open a terminal and navigate to the VoiceCode directory, then run the start up c
 cd ~/voicecode
 ./run.sh
 ```
+
+**You should see a system alert that says: `please check your VoiceCode license key`**
