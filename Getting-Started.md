@@ -56,6 +56,7 @@
   - Dictation Mode vs Command Mode
   - Two vs. To, For vs. Four
   - Conflicting Vocab Words
+  - Dragon Dictate commands vs. VoiceCode commands
 - [Recommended Software](#recommended-software)
 
 ## Disclaimer
@@ -379,6 +380,9 @@ Sometimes Dragon will spell one of the keywords wrong, which will make VoiceCode
 
     Commands.Utility.addAliases "ricky", ["rickie", "rikeeeeee"]
 
+### Dragon Dictate commands vs. VoiceCode commands
+
+Dragon Dictate supports static commands, but it cannot chain or nest commands to achieve the complex results needed for programmers to gain efficiency. Dragon Dictate needs to know when spoken text should be handled normally and when it should be passed over to the VoiceCode server. Therefore, for every keyword that VoiceCode needs to recognize, a base-command needs to be added to Dragon Dictate. These base-commands essentially capture whatever text follows them and send the whole phrase over to the VoiceCode server for processing
 
 ## Recommended Software
 
