@@ -19,6 +19,7 @@
   - The Commands Page
   - Modifier Commands
 - Synchronizing Dragon Dictate
+- Repetition Commands
 - Training Vocabulary
 - Phonetic Alphabet Reference
 - Troubleshooting
