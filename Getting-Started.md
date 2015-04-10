@@ -289,7 +289,8 @@ As you can see, the command keywords are chained and nested together to get a co
 To achieve this same output using Dragon Dictate only, you would have to say:
 
 ````
-“no space no cap hey underscore there exclamation point no space open paren all caps new underscore all caps friend close paren”
+no space no cap hey underscore there exclamation point no space
+open paren all caps new underscore all caps friend close paren
 ````
 
 Ouch!!! This is precisely why VoiceCode was created!
