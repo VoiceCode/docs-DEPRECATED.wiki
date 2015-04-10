@@ -120,7 +120,17 @@ If you have not received your VoiceCode license number, you will receive it with
 
 ![license](https://github.com/VoiceCode/docs/blob/master/images/license.png)
 
-If you are creating this file, make sure to also add all the settings shown in the image above.
+If you are creating this file, make sure to also add all the settings as follows:
+
+```
+{
+  "license": "XXXXXXXXXXXXXX",
+  "email": "youremail@example.com",
+  "public": {
+  	"port": 5000
+  }
+}
+```
 
 Then, save the file and voicecode should automatically start correctly this time.
 
