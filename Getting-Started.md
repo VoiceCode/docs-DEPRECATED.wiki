@@ -1,7 +1,7 @@
 
 - [Disclaimer](#disclaimer)
 - [System Requirements](#system-requirements)
-- Account Setup
+- [Account Setup](#account-setup)
 - First Steps
   -  Dragon Dictate Setup
   -  Install Meteor JS
@@ -56,3 +56,9 @@ I have huge plans for the future and awesome new features that will truly make y
 ## System Requirements
 
 VoiceCode is currently only tested on Mac OSX 10.9+ and 10.10+. If you are running an earlier version of OSX there may be a few edge-case incompatibilities, but most everything should work.
+
+## Account Setup
+
+Please send your github username to: ben@voicecode.io so I can give you access to pull updates from the git repo.
+
+I will send you your license code within 24 hours of purchase. You can continue with much of this guide even before you receive your licence code.
