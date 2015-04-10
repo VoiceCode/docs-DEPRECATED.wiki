@@ -103,6 +103,10 @@ The available API is made available on the "this" object from within the functio
 
     @optionClick()
 
+    @mouseDown()
+
+    @mouseUp()
+
     @applescript('some applescript to execute')
 
     @openMenuBarItem('item name')
