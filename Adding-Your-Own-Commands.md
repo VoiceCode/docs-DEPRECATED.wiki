@@ -53,6 +53,14 @@ The "grammarType" parameter tells the parser how this command should fit in a ph
 The available grammar types are:
 
 - numberCapture
+  - will capture any number spoken immediately after the command name and provide it to the command as an argument.
+- textCapture
+  - will capture any free-text spoken after the command up until another command keyword is spoken or the phrase ends, and provide it to the command as an argument (a JavaScript array of strings)
+- individual
+  - does not capture any arguments, it just operates on its own.
+- oneArgument
+  - Will capture the next word, number, or symbol and provide it as an argument to the command as a string or number
+
 ## Choosing A Command Name
 ## Choosing A Grammar Type
 ## Choosing An Activation Scope
