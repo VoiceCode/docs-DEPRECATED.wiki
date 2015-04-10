@@ -22,7 +22,7 @@
 - [Repetition Commands](#repetition-commands)
 - [Text Commands](#text-commands)
 - [Training Vocabulary](#training-vocabulary)
-- The interpreter page
+- [The interpreter page](#the-interpreter-page)
 - [Phonetic Alphabet Reference](#phonetic-alphabet-reference)
 - Troubleshooting
 - Adding Your Own Commands
@@ -311,3 +311,7 @@ For example: to type the text 'hello_there_you', you would say `snake hello ther
 A very important aspect of making VoiceCode work well, is making sure that Dragon Dictate recognizes all the keywords correctly.
 
 After adding or removing commands, you should usually go to the vocab page and follow the directions to keep Dragon in prime shape.
+
+## The interpreter page
+
+http://commando:5000/interpreter
