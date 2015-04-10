@@ -291,4 +291,10 @@ Additionally, each of these commands can operate on their own. For example if yo
 
 Phrase level repetition means that the previous phrase spoken will be executed again. A phrase may be made up of 1 or more commands.
 
+The command to repeat the previous spoken phrase is:
+
+    creek
+
 See [the video here for an example](https://youtu.be/HwlQkupjd48)
+
+The creek command takes a positive integer as an argument, so to repeat the previous command 3 times, you could say either `creek three` OR `creek trace`, which will achieve the same result.
