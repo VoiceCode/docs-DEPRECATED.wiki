@@ -376,3 +376,9 @@ For example:
 - Alfred
   - Application launcher and other utilities like a calculator
   - The command “launcher”, expects either alfred or spotlight to launch from a key combo: “option + space”
+- Vimium browser extension
+  - Allows you to navigate your browser all by keyboard command, which is a perfect match for VoiceCode. especially, the 2 letter phonetic alphabet of VoiceCode works perfectly for clicking links in vimium.
+- iTerm2
+  - There's some set up for iTerm2 that makes it work great with VoiceCode. This is just to get the standard cursor movement and deletion keys working the same in iTerm as they do everywhere else on the computer.
+  - See the iTerm2 setup instructions here
+
