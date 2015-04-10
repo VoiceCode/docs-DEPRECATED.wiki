@@ -161,3 +161,6 @@ The import will take a bit of time, do not interrupt Dragon while it imports. It
 
 ## Installing The Default Commands
 
+VoiceCode comes as a blank slate. It has a ton of built-in commands, however they are all disabled by default. Every user has different workflows, needs, and preferences for which commands they want. Also, by starting from a blank slate you will be aware of every command that you 'enable', and you will not accidentally trigger commands that you are unaware of or otherwise do not need.
+
+
