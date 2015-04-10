@@ -1,5 +1,5 @@
 
-- System Requirements
+- [System Requirements](#system-requirements)
 - Account Setup
 - First Steps
   -  Dragon Dictate Setup
@@ -46,3 +46,4 @@
 - Integrations
   - Alfred Workflows
 
+## System Requirements
