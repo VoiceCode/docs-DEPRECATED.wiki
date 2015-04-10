@@ -61,6 +61,14 @@ The available grammar types are:
 - oneArgument
   - Will capture the next word, number, or symbol and provide it as an argument to the command as a string or number
 
+### Description
+
+The description is just for reference, it shows up on the commands page to make it easier to see what each command does
+
+### Aliases
+
+The "aliases" parameter is an array of strings that represent alternate spellings or spoken forms of the command. This is useful for cases when Dragon is interpreting a word multiple different ways such as: "ricky" and "rickie"
+
 ## Choosing A Command Name
 ## Choosing A Grammar Type
 ## Choosing An Activation Scope
