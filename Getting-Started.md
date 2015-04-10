@@ -272,9 +272,11 @@ The solutions to these issues is to introduce dedicated 'repetition' words into 
 These are:
 
 ```
-wink - repeats the last individual command component one time
-chew - repeats the last individual command component two times
-trace - repeats the last individual command component three times
-quarr - repeats the last individual command component four times
-fypes - repeats the last individual command component five times
+1: wink
+2: chew
+3: trace
+4: quarr
+5: fypes
 ```
+
+To repeat something more than five times you use the special word: `repple [X]` where [X] is any positive integer. So, `shock repple fifty` would press `Return` fifty times.
