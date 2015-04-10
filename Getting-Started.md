@@ -72,7 +72,7 @@ I will send you your license code within 24 hours of purchase. You can continue 
 
 ### Dragon Dictate Setup
 
-Currently Dragon Dictate is the best way to get commands into the VoiceCode system. Install and set up Dragon Dictate, and make sure regular dictation is working correctly.
+Currently Dragon Dictate is the best way to get speech into the VoiceCode system. Install and set up Dragon Dictate, and make sure regular dictation is working correctly.
 
 ### Install Meteor JS
 
