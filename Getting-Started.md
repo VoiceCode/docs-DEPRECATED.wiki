@@ -25,7 +25,7 @@
 - [The interpreter page](#the-interpreter-page)
 - [Phonetic Alphabet Reference](#phonetic-alphabet-reference)
 - Troubleshooting
-- Adding Your Own Commands
+- [Adding Your Own Commands](https://github.com/VoiceCode/docs/wiki/Adding-Your-Own-Commands)
   - Where To Put Them
   - Command API
   - Choosing A Command Name
