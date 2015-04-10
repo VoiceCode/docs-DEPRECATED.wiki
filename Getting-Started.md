@@ -52,6 +52,9 @@
   - System Preferences
 - Integrations
   - Alfred Workflows
+- [Tips](#tips)
+  - Dictation Mode vs Command Mode
+  - Two vs. To, For vs. Four
 
 ## Disclaimer
 
@@ -338,3 +341,29 @@ To get two letters in a row you do not need the “ling”. So to get “tx”, 
 To get 3 letters in a row you use a single letter followed by a 2 letter combo so to spell: “gif”, you would say “goof icefomp”. Don’t worry, after a little use these become very easy to memorize and spell with.
 
 Check out a video demo of spelling with the phonetic alphabet here: https://youtu.be/Uv4fCSV9H7g
+
+## Tips
+
+### Dictation Mode vs Command Mode
+
+Dragon Dictate has two different modes that you can use. “Dictation Mode” means that dragon will try to type whatever you say onto the screen, and if your phrase starts with a keyword that dragon recognizes as a “command”, dragon will try to execute the command.  “Command Mode” means that Dragon will only execute commands and not dictation. When using VoiceCode, I recommend keeping Dragon in command mode, because it decreases command-recognition latency by as much as 40%. However, if you are going to be dictating a lot of regular text you may want to use Dragon Dictate directly in dictation mode. I personally only use command mode because I have gotten very good at using the VoiceCode commands for regular prose like writing an email (or this guide).
+
+### Two vs. To, For vs. Four
+
+The English words “two” and “to”, and “four”, and “for” are very ambiguous.
+
+A Command with a grammar type of “numberCapture” will interpret the words “to” and “for” as the numbers “2” and “4”. however, a textCapture command will interpret the words “to” and “for” as the words “to” and “for”. If you want a textCapture command to receive the numbers “2” or “4”, use the words “twah” and “quads” instead.
+
+For example:
+
+	spoken: “snake my variable to”
+	result: “my_variable_to”
+
+	spoken: “snake my variable twah”
+	result: “my_variable_2”
+
+	spoken: “snake my variable for”
+	result: “my_variable_for”
+
+	spoken: “snake my variable quads”
+	result: “my_variable_4”
