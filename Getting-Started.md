@@ -66,3 +66,13 @@ I will send you your license code within 24 hours of purchase. You can continue 
 ## First Steps
 
 ### Dragon Dictate Setup
+
+Currently Dragon Dictate is the best way to get commands into the VoiceCode system. Install and set up Dragon Dictate, and make sure regular dictation is working correctly.
+
+### Install Meteor JS
+
+https://www.meteor.com/install
+
+### Add an entry to to /etc/hosts
+
+  127.0.0.1 commando
