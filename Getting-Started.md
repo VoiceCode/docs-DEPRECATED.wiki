@@ -55,6 +55,7 @@
 - [Tips](#tips)
   - Dictation Mode vs Command Mode
   - Two vs. To, For vs. Four
+  - Conflicting Vocab Words
 - [Recommended Software](#recommended-software)
 
 ## Disclaimer
@@ -369,6 +370,15 @@ For example:
 	spoken: “snake my variable quads”
 	result: “my_variable_4”
 
+### Conflicting Vocab Words
+
+Sometimes Dragon will spell one of the keywords wrong, which will make VoiceCode operate incorrectly. For example the keyword “Ricky”, Dragon may occasionally spell as “Rickie”. When you encounter these scenarios, there are two options:
+
+- Just open Dragon’s vocabulary editor and delete the conflicting word from the vocabulary.
+- Add an “alias” to the command so that it will be triggered by multiple spellings of the command name. For example, in your settings file just add something like:
+    Commands.Utility.addAliases "skoosh", ["scooch", "scoop"]
+
+
 ## Recommended Software
 
 - Path Finder (instead of Finder)
@@ -382,4 +392,3 @@ For example:
 - iTerm2
   - There's some set up for iTerm2 that makes it work great with VoiceCode. This is just to get the standard cursor movement and deletion keys working the same in iTerm as they do everywhere else on the computer.
   - See the [iTerm2 setup instructions here](https://github.com/VoiceCode/docs/wiki/iTerm2-Setup-instructions)
-
