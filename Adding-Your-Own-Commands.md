@@ -35,7 +35,7 @@ In the above example, the command name is "junk".
 
 ### Kind
 
-The "kind" tells VoiceCode how to execute the command. There are 3 kinds of commands:
+The "kind" tells VoiceCode how to execute the command. There are currently 4 kinds of commands:
 
 - action
   - the command will define an "action" function that will be called
