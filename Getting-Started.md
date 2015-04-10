@@ -56,6 +56,7 @@
   - Dictation Mode vs Command Mode
   - Two vs. To, For vs. Four
 - [Recommended Software](#recommended-software)
+
 ## Disclaimer
 
 **This is the beta release. Lots of things may change before the final release. I am releasing it in its current state because many people have eagerly urged me to release it as soon as possible even if all the features are not finalized because they are having trouble with hand pain and want to get started as soon as possible with voice coding.
