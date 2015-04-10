@@ -93,3 +93,4 @@ Open the auto formatting Settings in dragon
 
 Set all the settings as follows:
 
+![Autoformatting Settings](https://github.com/VoiceCode/docs/blob/master/images/autoformatting.png)
