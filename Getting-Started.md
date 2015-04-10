@@ -22,6 +22,7 @@
 - [Repetition Commands](#repetition-commands)
 - [Text Commands](#text-commands)
 - [Training Vocabulary](#training-vocabulary)
+- The interpreter page
 - [Phonetic Alphabet Reference](#phonetic-alphabet-reference)
 - Troubleshooting
 - Adding Your Own Commands
