@@ -2,7 +2,7 @@
 - [Disclaimer](#disclaimer)
 - [System Requirements](#system-requirements)
 - [Account Setup](#account-setup)
-- First Steps
+- [First Steps](#first-steps)
   -  Dragon Dictate Setup
   -  Install Meteor JS
   -  Add an entry to to /etc/hosts
@@ -62,3 +62,7 @@ VoiceCode is currently only tested on Mac OSX 10.9+ and 10.10+. If you are runni
 Please send your github username to: ben@voicecode.io so I can give you access to pull updates from the git repo.
 
 I will send you your license code within 24 hours of purchase. You can continue with much of this guide even before you receive your licence code.
+
+## First Steps
+
+### Dragon Dictate Setup
