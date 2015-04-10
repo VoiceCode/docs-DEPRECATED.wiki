@@ -174,3 +174,5 @@ Notice the commands are sorted on two levels: `enabled / disabled / all` and by 
 You can click on any of the 'enabled', 'disabled', 'all', or individual tags to filter the commands that are shown in the interface.
 
 Next, notice the checkbox to the right of each command name. To enable a command, simply click its checkbox. Alternatively, click the header 'toggle all' to toggle all the shown checkboxes at once.
+
+At any time, you can come here to find new commands and enable them. Or if there is a command you no longer use, you can disable it.
