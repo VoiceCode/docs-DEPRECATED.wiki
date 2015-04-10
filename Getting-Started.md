@@ -20,7 +20,7 @@
   - Modifier Commands
 - [Synchronizing Dragon Dictate](#synchronizing-dragon-dictate)
 - [Repetition Commands](#repetition-commands)
-- Text Commands
+- [Text Commands](#text-commands)
 - Training Vocabulary
 - [Phonetic Alphabet Reference](#phonetic-alphabet-reference)
 - Troubleshooting
@@ -298,3 +298,9 @@ The command to repeat the previous spoken phrase is:
 See [the video here for an example](https://youtu.be/HwlQkupjd48)
 
 The creek command takes a positive integer as an argument, so to repeat the previous command 3 times, you could say either `creek three` OR `creek trace`, which will achieve the same result.
+
+## Text Commands
+
+Text commands are for typing text. There are many of them under the 'text' tag on the commands page. Essentially, for each text command you speak the keyword followed by one or more arbitrary words. The words after the keyword are transformed by whichever transform applies to that text command and then typed onto the screen.
+
+For example: to type the text 'hello_there_you', you would say `snake hello there you`
