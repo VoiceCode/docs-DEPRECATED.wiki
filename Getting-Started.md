@@ -235,3 +235,4 @@ To get two letters in a row you do not need the “ling”. So to get “tx”, 
 
 To get 3 letters in a row you use a single letter followed by a 2 letter combo so to spell: “gif”, you would say “goof icefomp”. Don’t worry, after a little use these become very easy to memorize and spell with.
 
+Check out a video demo of spelling with the phonetic alphabet here: https://youtu.be/Uv4fCSV9H7g
