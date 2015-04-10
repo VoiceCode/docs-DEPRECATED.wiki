@@ -267,7 +267,7 @@ In previous versions of VoiceCode certain commands were designated as 'repeatabl
 
 While this approach was easy to learn, it created many ambiguities and issues in the language. For example what if you actually want to press the `return` key once then insert the number '10'? You would have to pause in the phrase to achieve this. Additionally, you had to mentally keep track of which commands were repeatable and which were not - for example, the letter "b", pronounced "brov", was not designated as 'repeatable', but what if you wanted to type: '#bbbbaa' in a CSS file?
 
-The solutions to these issues is to introduce dedicated 'repetition' words into the language. Repetition is mostly used for small members of repeats, therefore only the numbers 1-5 have their own dedicated repetition words.
+The solution to these issues is to introduce dedicated 'repetition' words into the language. Repetition is mostly used for small numbers of repeats, therefore only the numbers 1-5 have their own dedicated repetition words.
 
 These are:
 
@@ -280,3 +280,5 @@ These are:
 ```
 
 To repeat something more than five times you use the special word: `repple [X]` where [X] is any positive integer. So, `shock repple fifty` would press `Return` fifty times.
+
+So to press the `Return` key twice you would say `shock chew`, or three times would be `shock trace`. Or to insert four spaces would be `skoosh quarr`, or to write `#bbbbcc` would be `pounder brov quarr char chew`
