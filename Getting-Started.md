@@ -18,6 +18,7 @@
 - Installing The Default Commands
 - Synchronizing Dragon Dictate
 - Training Vocabulary
+- Phonetic Alphabet Reference
 - Troubleshooting
 - Adding Your Own Commands
   - Where To Put Them
