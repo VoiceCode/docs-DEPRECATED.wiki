@@ -55,7 +55,7 @@
 - [Tips](#tips)
   - Dictation Mode vs Command Mode
   - Two vs. To, For vs. Four
-
+- [Recommended Software](#recommended-software)
 ## Disclaimer
 
 **This is the beta release. Lots of things may change before the final release. I am releasing it in its current state because many people have eagerly urged me to release it as soon as possible even if all the features are not finalized because they are having trouble with hand pain and want to get started as soon as possible with voice coding.
@@ -367,3 +367,12 @@ For example:
 
 	spoken: “snake my variable quads”
 	result: “my_variable_4”
+
+## Recommended Software
+
+- Path Finder (instead of Finder)
+- Sublime Text
+  - There are many additional sublime-specific commands that I use - I will be adding these to the 'Sublime Text' command module soon.
+- Alfred
+  - Application launcher and other utilities like a calculator
+  - The command “launcher”, expects either alfred or spotlight to launch from a key combo: “option + space”
