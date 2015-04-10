@@ -155,3 +155,5 @@ phonemes_singles.xml
 ```
 
 ![phoneme import](https://github.com/VoiceCode/docs/blob/master/images/phoneme_import.png)
+
+The import will take a bit of time, do not interrupt Dragon while it imports. It may take up to a minute or so to import all the vocab words.
