@@ -376,7 +376,8 @@ Sometimes Dragon will spell one of the keywords wrong, which will make VoiceCode
 
 - Just open Dragon’s vocabulary editor and delete the conflicting word from the vocabulary.
 - Add an “alias” to the command so that it will be triggered by multiple spellings of the command name. For example, in your settings file just add something like:
-    Commands.Utility.addAliases "skoosh", ["scooch", "scoop"]
+
+    Commands.Utility.addAliases "ricky", ["rickie", "rikeeeeee"]
 
 
 ## Recommended Software
