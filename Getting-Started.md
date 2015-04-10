@@ -19,7 +19,7 @@
   - The Commands Page
   - Modifier Commands
 - [Synchronizing Dragon Dictate](#synchronizing-dragon-dictate)
-- Repetition Commands
+- [Repetition Commands](#repetition-commands)
 - Text Commands
 - Training Vocabulary
 - [Phonetic Alphabet Reference](#phonetic-alphabet-reference)
@@ -258,3 +258,23 @@ After it shows the results of the initial check, click on the buttons presented 
 It may take quite a while to perform the initial synchronization (especially if you are upgrading from an earlier version of VoiceCode). Make sure you set aside time where your computer will not be needed or bothered while it is working. It is using UI automation so it cannot be done in the background.
 
 TIP: After adding or removing a large number of commands, sometimes the Dragon profile starts behaving strangely or recognition accuracy plummets. If this happens, make a new Dragon profile after the command synchronization, and reperform Dragon's voice training. This will fix the issue.
+
+## Repetition Commands
+
+VoiceCode takes a unique and powerful approach to 'repetition'. In fact ANY VoiceCode command can be spoken in such a way that it is executed repeatedly instead of just once.
+
+In previous versions of VoiceCode certain commands were designated as 'repeatable', and you could follow the command name with a spoken number. For example the command 'shock ten' would press the `return` key 10 times.
+
+While this approach was easy to learn, it created many ambiguities and issues in the language. For example what if you actually want to press the `return` key once then insert the number '10'? You would have to pause in the phrase to achieve this. Additionally, you had to mentally keep track of which commands were repeatable and which were not - for example, the letter "b", pronounced "brov", was not designated as 'repeatable', but what if you wanted to type: '#bbbbaa' in a CSS file?
+
+The solutions to these issues is to introduce dedicated 'repetition' words into the language. Repetition is mostly used for small members of repeats, therefore only the numbers 1-5 have their own dedicated repetition words.
+
+These are:
+
+```
+wink - repeats the last individual command component one time
+chew - repeats the last individual command component two times
+trace - repeats the last individual command component three times
+quarr - repeats the last individual command component four times
+fypes - repeats the last individual command component five times
+```
