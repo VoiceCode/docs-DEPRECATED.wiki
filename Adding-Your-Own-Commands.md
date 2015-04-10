@@ -95,7 +95,33 @@ The available API is made available on the "this" object from within the functio
 
     @tripleClick()
 
+    @rightClick()
 
+    @shiftClick()
+
+    @commandClick()
+
+    @optionClick()
+
+    @applescript('some applescript to execute')
+
+    @openMenuBarItem('item name')
+
+    @openApplication('App Name')
+
+    @openBrowser()
+
+    @openURL('http://example.com')
+
+    @delay(ms)
+
+    @currentApplication() # returns the current foreground application
+
+    @revealFinderDirectory("~/Documents")
+
+    @setVolume(1-100)
+
+    @clickServiceItem('item name')
 
 ## Choosing A Command Name
 ## Choosing A Grammar Type
