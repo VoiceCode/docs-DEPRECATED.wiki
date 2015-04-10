@@ -44,9 +44,15 @@ The "kind" tells VoiceCode how to execute the command. There are currently 4 kin
 - historic
   - the command will look back at previous commands and do something fancy
 - combo
-  - the command will reference a series of one or more other commands
+  - the command will reference a series of one or more other commands and perform those commands in sequence
 
+### Grammar Type
 
+The "grammarType" parameter tells the parser how this command should fit in a phrase, and what types of arguments it should receive.
+
+The available grammar types are:
+
+- numberCapture
 ## Choosing A Command Name
 ## Choosing A Grammar Type
 ## Choosing An Activation Scope
