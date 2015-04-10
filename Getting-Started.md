@@ -18,7 +18,7 @@
 - [Installing The Default Commands](#installing-the-default-commands)
   - The Commands Page
   - Modifier Commands
-- Synchronizing Dragon Dictate
+- [Synchronizing Dragon Dictate](#synchronizing-dragon-dictate)
 - Repetition Commands
 - Text Commands
 - Training Vocabulary
@@ -238,3 +238,21 @@ To get two letters in a row you do not need the “ling”. So to get “tx”, 
 To get 3 letters in a row you use a single letter followed by a 2 letter combo so to spell: “gif”, you would say “goof icefomp”. Don’t worry, after a little use these become very easy to memorize and spell with.
 
 Check out a video demo of spelling with the phonetic alphabet here: https://youtu.be/Uv4fCSV9H7g
+
+## Synchronizing Dragon Dictate
+
+Once you enable or disable commands in the VoiceCode interface, those changes need to be synchronized over to Dragon Dictate.
+
+Without performing the synchronization, VoiceCode will react properly to the changes, however Dragon will not know about them, and may not send the commands over to VoiceCode for processing.
+
+To perform the synchronization go to the synchronization page: http://commando:5000/updates
+
+This page is mostly self-explanatory. First make sure Dragon is already running, then click the blue button: "Run Command Check".
+
+VoiceCode will then do some fancy behind the scenes AppleScript magic to see what changes need to be made to keep Dragon in sync withVoiceCode.
+
+After it shows the results of the initial check, click on the buttons presented to perform the synchronization.
+
+It may take quite a while to perform the initial synchronization (especially if you are upgrading from an earlier version of VoiceCode). Make sure you set aside time where your computer will not be needed or bothered while it is working. It is using UI automation so it cannot be done in the background.
+
+TIP: After adding or removing a large number of commands, sometimes the Dragon profile starts behaving strangely or recognition accuracy plummets. If this happens, make a new Dragon profile after the command synchronization, and reperform Dragon's voice training. This will fix the issue.
