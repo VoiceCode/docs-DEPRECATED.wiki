@@ -251,7 +251,7 @@ To perform the synchronization go to the synchronization page
 
 This page is mostly self-explanatory. First make sure Dragon is already running, then click the blue button: "Run Command Check".
 
-VoiceCode will then do some fancy behind the scenes AppleScript magic to see what changes need to be made to keep Dragon in sync withVoiceCode.
+VoiceCode will then do some fancy behind the scenes AppleScript magic to see what changes need to be made to keep Dragon in sync with VoiceCode.
 
 After it shows the results of the initial check, click on the buttons presented to perform the synchronization.
 
