@@ -76,3 +76,9 @@ https://www.meteor.com/install
 ### Add an entry to to /etc/hosts
 
     127.0.0.1 commando
+
+### Set up the files
+
+Unzip the file you received and place it in your home directory. Make sure it is located at:
+
+    ~/voicecode
