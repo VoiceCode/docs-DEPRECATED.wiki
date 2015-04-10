@@ -7,7 +7,7 @@
   -  Install Meteor JS
   -  Add an entry to to /etc/hosts
   -  Set up the files
--  Starting VoiceCode
+-  [Starting VoiceCode](#starting-voicecode)
   - Adding your license code
   - Starting it up
   - Optionally configuring the port
@@ -96,3 +96,14 @@ Open the auto formatting Settings in dragon
 Set all the settings as follows:
 
 ![Autoformatting Settings](https://github.com/VoiceCode/docs/blob/master/images/formatting_rules.png)
+
+## Starting VoiceCode
+
+Now that you have the background stuff out of the way, let’s start up VoiceCode!
+
+Open a terminal and navigate to the VoiceCode directory, then run the start up command:
+
+```
+cd ~/voicecode
+./run.sh
+```
