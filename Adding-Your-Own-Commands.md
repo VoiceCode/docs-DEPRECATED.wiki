@@ -69,6 +69,34 @@ The description is just for reference, it shows up on the commands page to make 
 
 The "aliases" parameter is an array of strings that represent alternate spellings or spoken forms of the command. This is useful for cases when Dragon is interpreting a word multiple different ways such as: "ricky" and "rickie"
 
+### Tags
+
+The 'tags' parameter is an array of strings that categorize the command so it can be grouped with similar commands in the interface.
+
+### Action
+
+For commands whose 'type' is "action", the 'action' parameter defines the function that will be executed.
+
+This action is simply a regular javascript function and can therefore do pretty much anything you want.
+
+The available API is made available on the "this" object from within the function (in CoffeeScript @ represents 'this')
+
+    @key('KeyName', [modifiers])
+
+    @string('text to type')
+
+    @keyDown('KeyName', [modifiers])
+
+    @keyUp('KeyName', [modifiers])
+
+    @click()
+
+    @doubleClick()
+
+    @tripleClick()
+
+
+
 ## Choosing A Command Name
 ## Choosing A Grammar Type
 ## Choosing An Activation Scope
