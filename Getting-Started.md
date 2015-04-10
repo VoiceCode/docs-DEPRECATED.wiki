@@ -261,6 +261,8 @@ TIP: After adding or removing a large number of commands, sometimes the Dragon p
 
 ## Repetition Commands
 
+### Individual Repetition
+
 VoiceCode takes a unique and powerful approach to 'repetition'. In fact ANY VoiceCode command can be spoken in such a way that it is executed repeatedly instead of just once.
 
 In previous versions of VoiceCode certain commands were designated as 'repeatable', and you could follow the command name with a spoken number. For example the command 'shock ten' would press the `return` key 10 times.
@@ -282,3 +284,11 @@ These are:
 To repeat something more than five times you use the special word: `repple [X]` where [X] is any positive integer. So, `shock repple fifty` would press `Return` fifty times.
 
 So to press the `Return` key twice you would say `shock chew`, or three times would be `shock trace`. Or to insert four spaces would be `skoosh quarr`, or to write `#bbbbcc` would be `pounder brov quarr char chew`
+
+Additionally, each of these commands can operate on their own. For example if you said "shock" it will press the `Return` key. After a pause, if you say `trace` it will press `Return` three more times. Whatever command was used most recently will be repeated by any of the repetition commands. 
+
+### Phrase Level Repetition
+
+Phrase level repetition means that the previous phrase spoken will be executed again. A phrase may be made up of 1 or more commands.
+
+See [the video here for an example](https://youtu.be/HwlQkupjd48)
