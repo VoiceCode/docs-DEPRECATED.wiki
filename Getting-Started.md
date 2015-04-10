@@ -245,7 +245,9 @@ Once you enable or disable commands in the VoiceCode interface, those changes ne
 
 Without performing the synchronization, VoiceCode will react properly to the changes, however Dragon will not know about them, and may not send the commands over to VoiceCode for processing.
 
-To perform the synchronization go to the synchronization page http://commando:5000/updates
+To perform the synchronization go to the synchronization page 
+
+    http://commando:5000/updates
 
 This page is mostly self-explanatory. First make sure Dragon is already running, then click the blue button: "Run Command Check".
 
