@@ -10,7 +10,7 @@ Eventually, creation / editing of your own commands will be performed in some so
 
 ## The components of a command
 
-Let us take a look at is simple example command, namely the "junk" command.
+Let us take a look at a simple example command, namely the "junk" command.
 
 ```
 "junk":
