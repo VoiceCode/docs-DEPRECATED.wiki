@@ -22,7 +22,7 @@
 - Repetition Commands
 - Text Commands
 - Training Vocabulary
-- Phonetic Alphabet Reference
+- [Phonetic Alphabet Reference](#phonetic-alphabet-reference)
 - Troubleshooting
 - Adding Your Own Commands
   - Where To Put Them
@@ -192,3 +192,46 @@ This section shows a grid of optional modifier commands you can enable. By "modi
 You definitely will not need to enable all of these, however when you come across a keyboard shortcut in an application and you do not want to create a command specifically to perform that action, that would be a perfect time to enable the corresponding modifier combo from this page (and then keep it enabled for future use).
 
 A good example would be in Sublime Text, the key combo to perform the action 'Save All', is 'command option S'. Now, it would be easy using VoiceCode's features, to create a specific command to perform that action - you could even just name the command 'save all'. However, you want to be careful not to just start adding commands for every possible action you need to perform, otherwise you will wind up with thousands of commands, and the list will continue to grow. These modifier commands bridge the gap for the cases where you do not want to create a specific or 'semantic' command name for an action, but you still want to perform the action by voice.
+
+## Phonetic Alphabet Reference
+
+### ROOTS:
+
+```
+a: arch
+b: brov
+c: char
+d: dell
+e: etch
+f: fomp
+g: goof
+h: hark
+i: ice
+j: jinks
+k: koop
+l: lug
+m: mowsh
+n: nerb
+o: ork
+p: pooch
+q: quash
+r: rosh
+s: souk
+t: teek
+u: unks
+v: verge
+w: womp
+x: trex
+y: yang
+z: zooch
+```
+To insert a single letter you just speak the root, so to get the letter “m” you would just say “mowsh”, or “t” would be “teek”
+
+However, when mixed in with lots of other words it helps to increase transcription accuracy to add a suffix to each single letter to help it be more easily recognized.
+
+To make a single letter within the context of other words you add the suffix: “ling” to the root. So to get the letter “m” you would say “mowshling”, or “t” would be “teekling”. 
+
+To get two letters in a row you do not need the “ling”. So to get “tx”, you would say “teektrex”. Each of these root prefixes was painstakingly chosen to get reliable and conflict free results that are never ambiguous or mistaken for English words. For these root prefixes, reliability was emphasized over speed and ease of speaking.
+
+To get 3 letters in a row you use a single letter followed by a 2 letter combo so to spell: “gif”, you would say “goof icefomp”. Don’t worry, after a little use these become very easy to memorize and spell with.
+
