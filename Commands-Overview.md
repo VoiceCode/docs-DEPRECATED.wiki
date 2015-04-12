@@ -33,7 +33,7 @@ The solution to these issues is to introduce dedicated 'repetition' words into t
 
 These are:
 
-```
+```coffeescript
 1: wink
 2: chew
 3: trace
@@ -67,7 +67,7 @@ There is an explicit command for every combination of the following keys and mod
 
 Keys:
 
-```
+```coffeescript
   A: "arch"
   B: "brov"
   C: "char"
@@ -127,7 +127,7 @@ Keys:
 
 Modifiers:
 
-```
+```coffeescript
   chomm: ["command"]
   shoff: ["command", "shift"]
   shay: ["command", "option"]
@@ -149,4 +149,3 @@ Will press:
     command+option+9
 
 ## Combination or 'Contraction' Commands
-
