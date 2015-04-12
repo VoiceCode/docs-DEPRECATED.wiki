@@ -1,3 +1,5 @@
+## When To Add Commands
+
 ## Where To Put Them
 
 To start off with, you can add your own commands to the following file:
