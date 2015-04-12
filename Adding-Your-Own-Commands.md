@@ -177,7 +177,7 @@ The available API is made available on the "this" object from within the functio
 
 @clickServiceItem('item name')
 
-@getClipboard()
+@getClipboard() # returns the current text stored in the clipboard
 
 @getScreenInfo() # returns screen dimensions and relevant info
 ```
