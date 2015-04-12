@@ -59,12 +59,6 @@
 
 I have huge plans for the future and awesome new features that will truly make your voice the most powerful way to interact with a computer. I believe that after reading this manual and trying out VoiceCode for several weeks you will start to understand this vision as well. This beta release is the first step toward that vision of a 100% voice-based computer interaction model based on a domain-specific-grammar delimited by non-English (ie non-semantic) keywords.
 
-## Training Vocabulary
-
-A very important aspect of making VoiceCode work well, is making sure that Dragon Dictate recognizes all the keywords correctly.
-
-After adding or removing commands, you should usually go to the vocab page and follow the directions to keep Dragon in prime shape.
-
 ## The interpreter page
 
 http://commando:5000/interpreter
