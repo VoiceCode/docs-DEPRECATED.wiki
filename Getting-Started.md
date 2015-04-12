@@ -12,7 +12,7 @@
   - Starting it up
   - Optionally configuring the port
   - Check if things are working
-- [Configuring Dragon Dictate](#configuring-dragon-dictate)
+- [Configuring Dragon Dictate](https://github.com/VoiceCode/docs/wiki/Configuring-Dragon-Dictate)
   - Autoformatting Settings
   - Import Phonetic Alphabet
 - [Installing The Default Commands](#installing-the-default-commands)
