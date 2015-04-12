@@ -30,6 +30,8 @@ VoiceCode comes with quite a few of these "code completion" commands included an
 
 To trigger one of these code completion commands, you just say `quinn <keyword>` where `keyword` is the snippet to insert. So if you say `quinn if else`, it will type `ife`, followed by the code completion key, which is by default set to `TAB` (can be changed).
 
+[Here is a video](https://youtu.be/UMfJ_X-AUKQ) demonstrating the use of code snippet triggers
+
 Both of these methods have pros and cons and are useful in different scenarios.
 
 For now, I have not included very many full code snippets in the VoiceCode core. I included a few, just to demonstrate the functionality, however it would take a lot of time to reproduce the vast libraries of code snippets that developers are already using in their IDEs. So for now, I will leave the responsibility to each person to add commands for snippets that they use regularly, either as IDE completion snippets like `ife` or as full-blown snippets that insert a full block of code directly. My advice would be to add to the snippet completion list to trigger the existing snippets in your IDE. It works very well for me.
