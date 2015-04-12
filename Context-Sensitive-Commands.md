@@ -100,6 +100,10 @@ By default, it has a "Global" trigger-context, and an "iTerm" trigger-context. T
 
     CommandoSettings.dragonContexts.push "Google Chrome"
 
+You must also create the corresponding application context **in Dragon Dictate** (see image below)
+
+![trigger scope](https://github.com/VoiceCode/docs/blob/master/images/triggerScope.png)
+
 Once application-contexts are defined like this, any command can be assigned to only be "trigger-able" in that application as follows:
 
 The following is a custom command I made to open the browser inspector for the element my mouse is hovering over on a page in Google Chrome.
