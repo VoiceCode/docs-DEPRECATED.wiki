@@ -104,6 +104,7 @@ Once application-contexts are defined like this, any command can be assigned to 
 
 The following is a custom command I made to open the browser inspector for the element my mouse is hovering over on a page in Google Chrome.
 
+```
 Commands.mapping["browser-inspector"] = 
   kind: "action"
   description: "show web inspector"
@@ -115,5 +116,6 @@ Commands.mapping["browser-inspector"] =
     @rightClick()
     @string "inspect"
     @key "Return"
+```
 
 I do not want this command to be available anywhere but Google Chrome, and furthermore I do not want it to be "chain-able" or "nest-able" - because I cannot think of a situation where this command would appear inside a command phrase... It would always be the first element of the phrase. To achieve these restrictions, the "name" of the command is set to something that is "unspeakable" so that it could never be accidentally triggered in the middle of a phrase. Then, it is given a 'triggerPhrase' of 'inspector'. This is what must be spoken to trigger the command. Finally, the 'triggerScope' is set to 'Google Chrome', so the command can only be triggered from this application.
