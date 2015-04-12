@@ -58,17 +58,3 @@
 **This is the beta release. Lots of things may change before the final release. I am releasing it in its current state because many people have eagerly urged me to release it as soon as possible even if all the features are not finalized because they are having trouble with hand pain and want to get started as soon as possible with voice coding.
 
 I have huge plans for the future and awesome new features that will truly make your voice the most powerful way to interact with a computer. I believe that after reading this manual and trying out VoiceCode for several weeks you will start to understand this vision as well. This beta release is the first step toward that vision of a 100% voice-based computer interaction model based on a domain-specific-grammar delimited by non-English (ie non-semantic) keywords.
-
-## Recommended Software
-
-- Path Finder (instead of Finder)
-- Sublime Text
-  - There are many additional sublime-specific commands that I use - I will be adding these to the 'Sublime Text' command module soon.
-- Alfred
-  - Application launcher and other utilities like a calculator
-  - The command “launcher”, expects either alfred or spotlight to launch from a key combo: “option + space”
-- Vimium browser extension
-  - Allows you to navigate your browser all by keyboard command, which is a perfect match for VoiceCode. especially, the 2 letter phonetic alphabet of VoiceCode works perfectly for clicking links in vimium.
-- iTerm2
-  - There's some set up for iTerm2 that makes it work great with VoiceCode. This is just to get the standard cursor movement and deletion keys working the same in iTerm as they do everywhere else on the computer.
-  - See the [iTerm2 setup instructions here](https://github.com/VoiceCode/docs/wiki/iTerm2-Setup-instructions)
