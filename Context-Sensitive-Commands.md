@@ -9,7 +9,7 @@ Whenever you switch applications, whether or not you do it using VoiceCode comma
 
 You can configure any command to operate differently in different application contexts. For example, the following command definition declares a command called `shackle`, which is intended to 'select' the entire line of text that the cursor is currently in. Sublime Text it will press `command-L`, while in every other application it will default to pressing `command-LeftArrow` then `command-shift-RightArrow`
 
-```
+```coffeescript
   "shackle":
     kind: "action"
     grammarType: "individual"
@@ -32,7 +32,7 @@ Unlike `Application` context, modal context does not change automatically. It is
 
 Here is an example of defining some modes. The left-hand side is what you say to activate the mode, and the right and side is the actual name of the mode.
 
-```
+```coffeescript
 _.extend CommandoSettings.modes,
   emacs: "emacs"
   latex: "latex"
@@ -41,7 +41,7 @@ _.extend CommandoSettings.modes,
 
 And here is an example of a command that changes its actions based on modal context. 
 
-```
+```coffeescript
   "steffi":
     kind: "action"
     grammarType: "individual"
@@ -57,7 +57,7 @@ And here is an example of a command that changes its actions based on modal cont
 
 The different kinds of context can also be combined to give you very flexible control over which actions should be performed when. An example would be if I use the mac standalone Emacs application as well as emacs in the terminal. I don't want to have to repeat my command definitions for each of these scenarios. Instead I can combine the scenarios as follows:
 
-```
+```coffeescript
   "steffi":
     kind: "action"
     grammarType: "individual"
@@ -98,7 +98,9 @@ VoiceCode needs to know which applications you want to to have application-speci
 
 By default, it has a "Global" trigger-context, and an "iTerm" trigger-context. To add more, simply do the following:
 
-    CommandoSettings.dragonContexts.push "Google Chrome"
+```coffeescript
+CommandoSettings.dragonContexts.push "Google Chrome"
+```
 
 You must also create the corresponding application context **in Dragon Dictate** (see image below)
 
@@ -108,7 +110,7 @@ Once application-contexts are defined like this, any command can be assigned to 
 
 The following is a custom command I made to open the browser inspector for the element my mouse is hovering over on a page in Google Chrome.
 
-```
+```coffeescript
 Commands.mapping["browser-inspector"] = 
   kind: "action"
   description: "show web inspector"
