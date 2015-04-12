@@ -4,6 +4,7 @@
 - [Launching / Opening Things](#user-content-launching--opening-things)
 - [Repetition Commands](#repetition-commands)
 - [Mouse Commands](#mouse-commands)
+- [Modifier Commands](#modifier-commands)
 
 ## Getting Started
 
@@ -58,3 +59,90 @@ See [the video here for an example](https://youtu.be/HwlQkupjd48)
 The creek command takes a positive integer as an argument, so to repeat the previous command 3 times, you could say either `creek three` OR `creek trace`, which will achieve the same result.
 
 ## Mouse Commands
+
+## Modifier Commands
+
+There is an explicit command for every combination of the following keys and modifiers:
+
+Keys:
+
+```
+  A: "arch"
+  B: "brov"
+  C: "char"
+  D: "dell"
+  E: "etch"
+  F: "fomp"
+  G: "goof"
+  H: "hark"
+  I: "ice"
+  J: "jinks"
+  K: "koop"
+  L: "lug"
+  M: "mowsh"
+  N: "nerb"
+  O: "ork"
+  P: "pooch"
+  Q: "quash"
+  R: "rosh"
+  S: "souk"
+  T: "teek"
+  U: "unks"
+  V: "verge"
+  W: "womp"
+  X: "trex"
+  Y: "yang"
+  Z: "zooch"
+  n1: "won"
+  n2: "too"
+  n3: "three"
+  n4: "four"
+  n5: "five"
+  n6: "six"
+  n7: "seven"
+  n8: "ate"
+  n9: "nine"
+  n0: "zer"
+  Return: "turn"
+  Slash: "slush"
+  Period: "peer"
+  Comma: "com"
+  Semicolon: "sink"
+  Delete: "leet"
+  ForwardDelete: "kit"
+  Space: "oosh"
+  Escape: "cape"
+  Tab: "raff"
+  Equal: "queff"
+  Minus: "min"
+  Up: "up"
+  Down: "own"
+  Left: "left"
+  Right: "right"
+  RightBracket: "race"
+  LeftBracket: "lets"
+  Backslash: "pike"
+```
+
+Modifiers:
+
+```
+  chomm: ["command"]
+  shoff: ["command", "shift"]
+  shay: ["command", "option"]
+  flock: ["command", "option", "shift"]
+  crop: ["option"]
+  snoop: ["option", "shift"]
+  troll: ["control"]
+  mack: ["command", "control"]
+  triff: ["control", "shift"]
+  prick: ["command", "control", "shift"]
+  sky: ["shift"]
+```
+So you can choose any modifier from the second list, and use its name as a prefix to any key from the first list, for example
+
+    shaynine
+
+Will press:
+
+    command+option+9
