@@ -16,7 +16,7 @@ Eventually, creation / editing of your own commands will be performed in some so
 
 Let us take a look at a simple example command, namely the "junk" command.
 
-```
+```coffeescript
 "junk":
     kind: "action"
     grammarType: "individual"
@@ -85,61 +85,62 @@ This action is simply a regular javascript function and can therefore do pretty 
 
 The available API is made available on the "this" object from within the function (in CoffeeScript @ represents 'this')
 
-    @key('KeyName', [modifiers])
+```coffeescript
+@key('KeyName', [modifiers])
 
-    @string('text to type')
+@string('text to type')
 
-    @keyDown('KeyName', [modifiers])
+@keyDown('KeyName', [modifiers])
 
-    @keyUp('KeyName', [modifiers])
+@keyUp('KeyName', [modifiers])
 
-    @click()
+@click()
 
-    @doubleClick()
+@doubleClick()
 
-    @tripleClick()
+@tripleClick()
 
-    @rightClick()
+@rightClick()
 
-    @shiftClick()
+@shiftClick()
 
-    @commandClick()
+@commandClick()
 
-    @optionClick()
+@optionClick()
 
-    @mouseDown()
+@mouseDown()
 
-    @mouseUp()
+@mouseUp()
 
-    @scrollUp(distance)
+@scrollUp(distance)
 
-    @scrollDown(distance)
+@scrollDown(distance)
 
-    @scrollLeft(distance)
+@scrollLeft(distance)
 
-    @scrollRight(distance)
+@scrollRight(distance)
 
-    @applescript('some applescript to execute')
+@applescript('some applescript to execute')
 
-    @openMenuBarItem('item name')
+@openMenuBarItem('item name')
 
-    @openMenuBarPath(['file', 'share', 'messages'])
+@openMenuBarPath(['file', 'share', 'messages'])
 
-    @openApplication('App Name')
+@openApplication('App Name')
 
-    @openBrowser()
+@openBrowser()
 
-    @openURL('http://example.com')
+@openURL('http://example.com')
 
-    @delay(ms)
+@delay(ms)
 
-    @currentApplication() # returns the current foreground application
+@currentApplication() # returns the current foreground application
 
-    @revealFinderDirectory("~/Documents")
+@revealFinderDirectory("~/Documents")
 
-    @setVolume(1-100)
+@setVolume(1-100)
 
-    @clickServiceItem('item name')
+@clickServiceItem('item name')
 
 ## Choosing A Command Name
 
