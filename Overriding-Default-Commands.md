@@ -8,7 +8,6 @@ Or if that file is getting too busy, create another file in the same directory, 
 Sometimes you want to change the default commands to do something your own way. A good example would be for German keyboard-layout users, since that layout switches the 'Z' and 'Y' keys. If you wanted to change the 'dizzle' command to press `command-Y` instead of `command-Z` you could do the following:
 
 CoffeeScript
-
 ```coffeescript
 Commands.override "dizzle", (input, original)  ->
   @key "Y", ['command']
@@ -25,11 +24,21 @@ Commands.override("dizzle", function(input, original) {
 
 Other times you want to keep the default action, but "wrap" your own code around the defaults. To do this you could do something like:
 
+CoffeeScript
 ```coffeescript
 Commands.override "snake", (input, original)  ->
   console.log "starting the snake command"
   original(@, input)
   console.log "finished the snake command"
+```
+
+JavaScript
+```javascript
+Commands.override("snake", function(input, original) {
+  console.log("starting the snake command");
+  original(this, input);
+  console.log("finished the snake command");
+});
 ```
 
 ### Adding your own logic
