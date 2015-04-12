@@ -7,9 +7,18 @@ Or if that file is getting too busy, create another file in the same directory, 
 ### Changing A Command
 Sometimes you want to change the default commands to do something your own way. A good example would be for German keyboard-layout users, since that layout switches the 'Z' and 'Y' keys. If you wanted to change the 'dizzle' command to press `command-Y` instead of `command-Z` you could do the following:
 
+CoffeeScript
+
 ```coffeescript
 Commands.override "dizzle", (input, original)  ->
   @key "Y", ['command']
+```
+
+JavaScript
+```javascript
+Commands.override("dizzle", function(input, original) {
+  return this.key("Y", ['command']);
+});
 ```
 
 ### Wrapping A Command
