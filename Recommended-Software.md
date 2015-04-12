@@ -1,5 +1,5 @@
-- Path Finder (instead of Finder)
-- Sublime Text
+- [Path Finder](http://www.cocoatech.com/pathfinder/) (instead of Finder)
+- [Sublime Text](http://www.sublimetext.com)
   - There are many additional sublime-specific commands that I use - I will be adding these to the 'Sublime Text' command module soon.
 - Alfred
   - Application launcher and other utilities like a calculator
