@@ -26,8 +26,6 @@ You can configure any command to operate differently in different application co
 
 ## Modal Context
 
-### Modal Context
-
 The second part of context is the `Mode` you are in. You can add as many modes as you want. A mode might be something like: `emacs` or `latex`, etc.
 
 Unlike `Application` context, modal context does not change automatically. It is explicitly set using the voice command: `context <spoken argument>`, where `<spoken argument>` is one of your predefined contexts.
