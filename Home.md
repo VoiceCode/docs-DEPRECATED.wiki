@@ -45,7 +45,7 @@
   - Preset Window Positions
   - System Preferences
 - Integrations
-  - Alfred Workflows
+  - [Alfred Workflows](https://github.com/VoiceCode/docs/wiki/Alfred-Workflows)
 - [Miscellaneous Tips](#tips)
   - Dictation Mode vs Command Mode
   - Two vs. To, For vs. Four
