@@ -132,5 +132,15 @@ The available API is made available on the "this" object from within the functio
     @clickServiceItem('item name')
 
 ## Choosing A Command Name
+
+The hardest part about adding a command is usually giving it a name. Some considerations that need to be made are:
+
+- Is this command going to be used frequently enough that it is worth giving it a one syllable name? Or should one syllable names be kept open for future common commands.
+- Will it be used regularly enough to give it a 2 syllable name?
+- Should the command name include a mnemonic reference to its results? Or be completely unrelated?
+- Will this command be used frequently in combination with other commands?
+  - If so, try verbally saying this command in combination with a bunch of other commands and see how it flows out of your mouth.
+- Make sure the command name does not conflict with any English words that you will need to use.
+
 ## Choosing A Grammar Type
 ## Choosing An Activation Scope
