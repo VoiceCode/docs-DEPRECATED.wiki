@@ -16,7 +16,7 @@
   - Synchronizing Dragon Dictate
 - [Commands Overview](https://github.com/VoiceCode/docs/wiki/Commands-Overview)
 - [Training Vocabulary](https://github.com/VoiceCode/docs/wiki/Training-Vocabulary)
-- [The interpreter page](https://github.com/VoiceCode/docs/wiki/The-interpreter-page)
+- [The Interpreter Page](https://github.com/VoiceCode/docs/wiki/The-interpreter-page)
 - [Phonetic Alphabet Reference](https://github.com/VoiceCode/docs/wiki/Phonetic-Alphabet-Reference)
 - Troubleshooting
 - [Adding Your Own Commands](https://github.com/VoiceCode/docs/wiki/Adding-Your-Own-Commands)
