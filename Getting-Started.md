@@ -7,7 +7,7 @@
   -  Install Meteor JS
   -  Add an entry to to /etc/hosts
   -  Set up the files
--  [Starting VoiceCode](#starting-voicecode)
+-  [Starting VoiceCode](https://github.com/VoiceCode/docs/wiki/Starting-VoiceCode)
   - Adding your license code
   - Starting it up
   - Optionally configuring the port
