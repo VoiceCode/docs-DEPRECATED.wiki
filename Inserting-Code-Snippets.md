@@ -20,6 +20,8 @@ For example the command “roobifelse” will insert an entire ruby “if else�
       @key "Up"
 ```
 
+(note: tripple quites `"""` denote a multiline string in CoffeeScript)
+
 ### Option 2
 
 Add them into VoiceCode as snippet triggers that trigger existing snippets in your IDE. So for example to define an if-else block in sublime text or textmate, you would just type the letters 'ife' and then press the tab key.
