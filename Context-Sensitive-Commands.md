@@ -39,7 +39,24 @@ _.extend CommandoSettings.contexts,
   'mark down': "markdown"
 ```
 
-And here is an example of a command that changes its actions based on modal context. As you can see below, the different kinds of context can be combined to give you very flexible control over which actions should be performed when. In the above example I am using the Mac standalone Emacs application as well as emacs in the terminal. I don't want to have to repeat my command definitions for each of these scenarios. Instead I can combine various contexts as follows:
+And here is an example of a command that changes its actions based on modal context. 
+
+```
+  "steffi":
+    kind: "action"
+    grammarType: "individual"
+    description: "delete a partial word at a time"
+    tags: ["deleting"]
+    action: ->
+      current = @currentApplication()
+      if @mode is "emacs"
+        @key "Delete", ["control"]
+      else
+        @key "Delete", ["option"]
+
+```
+
+The different kinds of context can also be combined to give you very flexible control over which actions should be performed when. An example would be if I use the mac standalone Emacs application as well as emacs in the terminal. I don't want to have to repeat my command definitions for each of these scenarios. Instead I can combine the scenarios as follows:
 
 ```
   "steffi":
@@ -59,7 +76,5 @@ And here is an example of a command that changes its actions based on modal cont
         @key "Delete", ["option"]
 
 ```
-
-
 
 ## Create Your Own
