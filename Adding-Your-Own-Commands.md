@@ -141,6 +141,7 @@ The available API is made available on the "this" object from within the functio
 @setVolume(1-100)
 
 @clickServiceItem('item name')
+```
 
 ## Choosing A Command Name
 
