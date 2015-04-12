@@ -14,8 +14,7 @@
   - The Commands Page
   - Modifier Commands
   - Synchronizing Dragon Dictate
-- [Repetition Commands](#repetition-commands)
-- [Text Commands](#text-commands)
+- [Commands Overview]
 - [Training Vocabulary](#training-vocabulary)
 - [The interpreter page](#the-interpreter-page)
 - [Phonetic Alphabet Reference](#phonetic-alphabet-reference)
