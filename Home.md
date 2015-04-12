@@ -14,7 +14,7 @@
   - The Commands Page
   - Modifier Commands
   - Synchronizing Dragon Dictate
-- [Commands Overview]
+- [Commands Overview](https://github.com/VoiceCode/docs/wiki/Commands-Overview)
 - [Training Vocabulary](#training-vocabulary)
 - [The interpreter page](#the-interpreter-page)
 - [Phonetic Alphabet Reference](#phonetic-alphabet-reference)
