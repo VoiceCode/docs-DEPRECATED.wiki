@@ -30,12 +30,13 @@ The second part of context is the `Mode` you are in. You can add as many modes a
 
 Unlike `Application` context, modal context does not change automatically. It is explicitly set using the voice command: `context <spoken argument>`, where `<spoken argument>` is one of your predefined contexts.
 
-Here is an example of defining some contexts:
+Here is an example of defining some contexts. The left-hand side is what you say to activate the context, and the right and side is the actual name of the context.
 
 ```
 _.extend CommandoSettings.contexts,
   emacs: "emacs"
   latex: "latex"
+  'mark down': "markdown"
 ```
 
 And here is an example of a command that changes its actions based on modal context. As you can see below, the different kinds of context can be combined to give you very flexible control over which actions should be performed when. In the above example I am using the Mac standalone Emacs application as well as emacs in the terminal. I don't want to have to repeat my command definitions for each of these scenarios. Instead I can combine various contexts as follows:
