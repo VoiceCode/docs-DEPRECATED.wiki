@@ -60,58 +60,6 @@
 
 I have huge plans for the future and awesome new features that will truly make your voice the most powerful way to interact with a computer. I believe that after reading this manual and trying out VoiceCode for several weeks you will start to understand this vision as well. This beta release is the first step toward that vision of a 100% voice-based computer interaction model based on a domain-specific-grammar delimited by non-English (ie non-semantic) keywords.
 
-## Installing The Default Commands
-
-### The Commands Page
-
-VoiceCode comes as a blank slate. It has a ton of built-in commands, however they are all disabled by default. Every user has different workflows, needs, and preferences for which commands they want. Also, by starting from a blank slate you will be aware of every command that you 'enable', and you will not accidentally trigger commands that you are unaware of or otherwise do not need.
-
-Navigate in your browser to: http://commando:5000/commands
-
-You should see a page that looks similar to:
-
-![commands page](https://github.com/VoiceCode/docs/blob/master/images/commands_page.png)
-
-Notice the commands are sorted on two levels: `enabled / disabled / all` and by tag or category.
-
-You can click on any of the 'enabled', 'disabled', 'all', or individual tags to filter the commands that are shown in the interface.
-
-Next, notice the checkbox to the right of each command name. To enable a command, simply click its checkbox. Alternatively, click the header 'toggle all' to toggle all the shown checkboxes at once.
-
-At any time, you can come here to find new commands and enable them. Or if there is a command you no longer use, you can disable it.
-
-### Modifier Commands
-
-From the commands page, if you click on the tag "modifiers", you will see the page is different from most of the other command pages.
-
-This section shows a grid of optional modifier commands you can enable. By "modifier", we are referring to the keys: 'command', 'option', 'control', and 'shift', and the most common combinations of these along with all the other keys on the keyboard.
-
-![modifiers](https://github.com/VoiceCode/docs/blob/master/images/modifiers.png)
-
-You definitely will not need to enable all of these, however when you come across a keyboard shortcut in an application and you do not want to create a command specifically to perform that action, that would be a perfect time to enable the corresponding modifier combo from this page (and then keep it enabled for future use).
-
-A good example would be in Sublime Text, the key combo to perform the action 'Save All', is 'command option S'. Now, it would be easy using VoiceCode's features, to create a specific command to perform that action - you could even just name the command 'save all'. However, you want to be careful not to just start adding commands for every possible action you need to perform, otherwise you will wind up with thousands of commands, and the list will continue to grow. These modifier commands bridge the gap for the cases where you do not want to create a specific or 'semantic' command name for an action, but you still want to perform the action by voice.
-
-## Synchronizing Dragon Dictate
-
-Once you enable or disable commands in the VoiceCode interface, those changes need to be synchronized over to Dragon Dictate.
-
-Without performing the synchronization, VoiceCode will react properly to the changes, however Dragon will not know about them, and may not send the commands over to VoiceCode for processing.
-
-To perform the synchronization go to the synchronization page 
-
-    http://commando:5000/updates
-
-This page is mostly self-explanatory. First make sure Dragon is already running, then click the blue button: "Run Command Check".
-
-VoiceCode will then do some fancy behind the scenes AppleScript magic to see what changes need to be made to keep Dragon in sync with VoiceCode.
-
-After it shows the results of the initial check, click on the buttons presented to perform the synchronization.
-
-It may take quite a while to perform the initial synchronization (especially if you are upgrading from an earlier version of VoiceCode). Make sure you set aside time where your computer will not be needed or bothered while it is working. It is using UI automation so it cannot be done in the background.
-
-TIP: After adding or removing a large number of commands, sometimes the Dragon profile starts behaving strangely or recognition accuracy plummets. If this happens, make a new Dragon profile after the command synchronization, and reperform Dragon's voice training. This will fix the issue.
-
 ## Repetition Commands
 
 ### Individual Repetition
