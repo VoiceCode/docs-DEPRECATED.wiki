@@ -1,8 +1,8 @@
 
 - [Disclaimer](#disclaimer)
 - [System Setup](https://github.com/VoiceCode/docs/wiki/System-Requirements-and-Setup)
-- [Account Setup](#account-setup)
--  [Starting VoiceCode](https://github.com/VoiceCode/docs/wiki/Starting-VoiceCode)
+- [Account Setup](https://github.com/VoiceCode/docs/wiki/Account-Setup)
+- [Starting VoiceCode](https://github.com/VoiceCode/docs/wiki/Starting-VoiceCode)
   - Adding your license code
   - Starting it up
   - Optionally configuring the port
