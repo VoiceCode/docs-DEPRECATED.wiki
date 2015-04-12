@@ -1,6 +1,6 @@
 ### ROOTS:
 
-```
+```coffeescript
 a: arch
 b: brov
 c: char
