@@ -1,5 +1,7 @@
 ## When To Add Commands
 
+When you find something that is difficult to perform using VoiceCode it is time to add a command. If you feel that it is a general purpose command that everyone may need, please email me: ben@voicecode.io and I will try to incorporate it into the core ASAP.
+
 ## Where To Put Them
 
 To start off with, you can add your own commands to the following file:
