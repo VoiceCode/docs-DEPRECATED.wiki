@@ -1,0 +1,41 @@
+### ROOTS:
+
+```
+a: arch
+b: brov
+c: char
+d: dell
+e: etch
+f: fomp
+g: goof
+h: hark
+i: ice
+j: jinks
+k: koop
+l: lug
+m: mowsh
+n: nerb
+o: ork
+p: pooch
+q: quash
+r: rosh
+s: souk
+t: teek
+u: unks
+v: verge
+w: womp
+x: trex
+y: yang
+z: zooch
+```
+To insert a single letter you just speak the root, so to get the letter “m” you would just say “mowsh”, or “t” would be “teek”
+
+However, when mixed in with lots of other words it helps to increase transcription accuracy to add a suffix to each single letter to help it be more easily recognized.
+
+To make a single letter within the context of other words you add the suffix: “ling” to the root. So to get the letter “m” you would say “mowshling”, or “t” would be “teekling”. 
+
+To get two letters in a row you do not need the “ling”. So to get “tx”, you would say “teektrex”. Each of these root prefixes was painstakingly chosen to get reliable and conflict free results that are never ambiguous or mistaken for English words. For these root prefixes, reliability was emphasized over speed and ease of speaking.
+
+To get 3 letters in a row you use a single letter followed by a 2 letter combo so to spell: “gif”, you would say “goof icefomp”. Don’t worry, after a little use these become very easy to memorize and spell with.
+
+Check out a video demo of spelling with the phonetic alphabet here: https://youtu.be/Uv4fCSV9H7g
