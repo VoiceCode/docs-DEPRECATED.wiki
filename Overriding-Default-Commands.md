@@ -28,7 +28,7 @@ CoffeeScript
 ```coffeescript
 Commands.override "snake", (input, original)  ->
   console.log "starting the snake command"
-  original(@, input)
+  original(@)
   console.log "finished the snake command"
 ```
 
@@ -36,7 +36,7 @@ JavaScript
 ```javascript
 Commands.override("snake", function(input, original) {
   console.log("starting the snake command");
-  original(this, input);
+  original(this);
   console.log("finished the snake command");
 });
 ```
@@ -47,7 +47,7 @@ Sometimes you want to *extend* an existing command. You could completely over-wr
 
 ```coffeescript
 Commands.override "shackle", (input, original)  ->
-  original(@, input)
+  original(@)
   if @currentApplication() is "Mail"
     @key "C", ['command']
 ```
