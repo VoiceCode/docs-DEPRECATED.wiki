@@ -49,3 +49,4 @@
   - Conflicting Vocab Words
   - Dragon Dictate commands vs. VoiceCode commands
 - [Recommended Software](#recommended-software)
+- [Getting Help / Giving Feedback](https://github.com/VoiceCode/docs/wiki/Getting-Help---Giving-Feedback)
