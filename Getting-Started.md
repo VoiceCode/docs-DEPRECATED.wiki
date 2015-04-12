@@ -1,6 +1,6 @@
 
 - [Disclaimer](#disclaimer)
-- [System Requirements](#system-requirements)
+- [System Setup](#system-requirements)
 - [Account Setup](#account-setup)
 - [First Steps](#first-steps)
   -  Dragon Dictate Setup
@@ -65,43 +65,11 @@
 
 I have huge plans for the future and awesome new features that will truly make your voice the most powerful way to interact with a computer. I believe that after reading this manual and trying out VoiceCode for several weeks you will start to understand this vision as well. This beta release is the first step toward that vision of a 100% voice-based computer interaction model based on a domain-specific-grammar delimited by non-English (ie non-semantic) keywords.
 
-## System Requirements
-
-VoiceCode is currently only tested on Mac OSX 10.9+ and 10.10+. If you are running an earlier version of OSX there may be a few edge-case incompatibilities, but most everything should work.
-
 ## Account Setup
 
 Please send your github username to: ben@voicecode.io so I can give you access to pull updates from the git repo.
 
 I will send you your license code within 24 hours of purchase. You can continue with much of this guide even before you receive your licence code.
-
-## First Steps
-
-### Dragon Dictate Setup
-
-Currently Dragon Dictate is the best way to get speech into the VoiceCode system. Install and set up Dragon Dictate, and make sure regular dictation is working correctly.
-
-### Install Meteor JS
-
-https://www.meteor.com/install
-
-### Add an entry to to /etc/hosts
-
-    127.0.0.1 commando
-
-### Set up the files
-
-Unzip the file you received and place it in your home directory. Make sure it is located at:
-
-    ~/voicecode
-
-## Starting VoiceCode
-
-
-
-## Configuring Dragon Dictate
-
-
 
 ## Installing The Default Commands
 
