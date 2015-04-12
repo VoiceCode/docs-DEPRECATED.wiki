@@ -5,6 +5,7 @@
 - [Repetition Commands](#repetition-commands)
 - [Mouse Commands](#mouse-commands)
 - [Modifier Commands](#modifier-commands)
+- [Combination or 'Contraction' Commands](#)
 
 ## Getting Started
 
@@ -146,3 +147,6 @@ So you can choose any modifier from the second list, and use its name as a prefi
 Will press:
 
     command+option+9
+
+## Combination or 'Contraction' Commands
+
