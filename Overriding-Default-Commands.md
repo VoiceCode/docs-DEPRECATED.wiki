@@ -1,0 +1,31 @@
+### Changing A Command
+Sometimes you want to change the default commands to do something your own way. A good example would be for German keyboard-layout users since that layout switches the 'Z' and 'Y' keys. If you wanted to change the 'dizzle' command to press `command-Y` instead of `command-Z` you could do the following:
+
+```
+Commands.mapping["dizzle"].override = (input, original)  ->
+  @key "Y", ['command']
+```
+
+### Wrapping A Command
+
+Other times you want to keep the default settings, but "wrap" your own code around the defaults. To do this you could do something like:
+
+```
+Commands.mapping["snake"].override = (input, original)  ->
+  console.log "starting the snake command"
+  original(@, input)
+  console.log "finished the snake command"
+```
+
+### Adding your own logic
+
+Sometimes you want to *extend* an existing command. You could completely over-write the command's 'action' function, but then if the underlying command changed in a future update, that update would not trickle into your extended version. Instead, you can override the command and call the 'original' command from within your overridden function. For example, imagine if whenever I used the "shackle" command to select an entire line of text, I also wanted to perform a "copy" keystroke afterwards, but only if I am in the Mail application. I could do this:
+
+```
+Commands.mapping["shackle"].override = (input, original)  ->
+  original(@, input)
+  if @currentApplication() is "Mail"
+    @key "C", ['command']
+```
+
+You can get as fancy as you want with these overrides so that VoiceCode gets tailored to your specific workflows and use-cases.
