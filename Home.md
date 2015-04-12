@@ -48,5 +48,5 @@
   - Two vs. To, For vs. Four
   - Conflicting Vocab Words
   - Dragon Dictate commands vs. VoiceCode commands
-- [Recommended Software](#recommended-software)
+- [Recommended Software](https://github.com/VoiceCode/docs/wiki/Recommended-Software)
 - [Getting Help / Giving Feedback](https://github.com/VoiceCode/docs/wiki/Getting-Help---Giving-Feedback)
