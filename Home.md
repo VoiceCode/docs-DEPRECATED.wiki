@@ -1,12 +1,7 @@
 
 - [Disclaimer](#disclaimer)
-- [System Setup](#system-requirements)
+- [System Setup](https://github.com/VoiceCode/docs/wiki/System-Requirements-and-Setup)
 - [Account Setup](#account-setup)
-- [First Steps](#first-steps)
-  -  Dragon Dictate Setup
-  -  Install Meteor JS
-  -  Add an entry to to /etc/hosts
-  -  Set up the files
 -  [Starting VoiceCode](https://github.com/VoiceCode/docs/wiki/Starting-VoiceCode)
   - Adding your license code
   - Starting it up
