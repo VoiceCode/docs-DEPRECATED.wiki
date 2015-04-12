@@ -60,12 +60,6 @@
 
 I have huge plans for the future and awesome new features that will truly make your voice the most powerful way to interact with a computer. I believe that after reading this manual and trying out VoiceCode for several weeks you will start to understand this vision as well. This beta release is the first step toward that vision of a 100% voice-based computer interaction model based on a domain-specific-grammar delimited by non-English (ie non-semantic) keywords.
 
-## Account Setup
-
-Please send your github username to: ben@voicecode.io so I can give you access to pull updates from the git repo.
-
-I will send you your license code within 24 hours of purchase. You can continue with much of this guide even before you receive your licence code.
-
 ## Installing The Default Commands
 
 ### The Commands Page
