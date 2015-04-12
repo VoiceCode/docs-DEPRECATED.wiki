@@ -123,6 +123,8 @@ The available API is made available on the "this" object from within the functio
 
     @openMenuBarItem('item name')
 
+    @openMenuBarPath(['file', 'share', 'messages'])
+
     @openApplication('App Name')
 
     @openBrowser()
