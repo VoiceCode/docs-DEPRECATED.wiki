@@ -21,6 +21,7 @@
 - [Phonetic Alphabet Reference](https://github.com/VoiceCode/docs/wiki/Phonetic-Alphabet-Reference)
 - Troubleshooting
 - [Adding Your Own Commands](https://github.com/VoiceCode/docs/wiki/Adding-Your-Own-Commands)
+- [Overriding Default Commands](https://github.com/VoiceCode/docs/wiki/Overriding-Default-Commands)
 - VoiceCode Settings
   - Overview
   - Default Browser Application
