@@ -14,7 +14,7 @@ Commands.mapping["dizzle"].override = (input, original)  ->
 
 ### Wrapping A Command
 
-Other times you want to keep the default settings, but "wrap" your own code around the defaults. To do this you could do something like:
+Other times you want to keep the default action, but "wrap" your own code around the defaults. To do this you could do something like:
 
 ```
 Commands.mapping["snake"].override = (input, original)  ->
