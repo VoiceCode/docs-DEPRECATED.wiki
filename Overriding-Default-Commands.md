@@ -17,7 +17,7 @@ Commands.override "dizzle", (input, original)  ->
 JavaScript
 ```javascript
 Commands.override("dizzle", function(input, original) {
-  return this.key("Y", ['command']);
+  this.key("Y", ['command']);
 });
 ```
 
