@@ -10,7 +10,7 @@ VoiceCode has a few commands that integrate directly with the popular productivi
 
 ### Using the Alfred History workflow:
 
-There is a command is called: `recon`, pronounced: 'ree-con'. It opens Alfred and displays your VoiceCode command history sorted in reverse chronological order (most recent first). To "re-execute" any command in the list simply highlight it by hovering the mouse over it or using the arrow keys, then hit enter, or by voice "shock". Or if you see the command you want to re-execute, speak the command number for the item (ie `chommone`, `chommtoo`, `chommthree`, `chommfour`, etc) to execute the command immediately.
+There is a command is called: `recon`, pronounced: 'ree-con'. It opens Alfred and displays your VoiceCode command history sorted in reverse chronological order (most recent first). To "re-execute" any command in the list simply highlight it by hovering the mouse over it or using the arrow keys, then hit enter, or by voice "shock", or click the mouse. Or if you see the command you want to re-execute, speak the command number for the item (ie `chommone`, `chommtoo`, `chommthree`, `chommfour`, etc) to execute the command immediately.
 
 ![screen shot 2015-02-10 at 1 08 57 am](https://cloud.githubusercontent.com/assets/242676/6124345/7fc73698-b0c1-11e4-89d5-6ae8c5bd5d2c.png)
 
