@@ -42,7 +42,7 @@
   - System Preferences
 - Integrations
   - [Alfred Workflows](https://github.com/VoiceCode/docs/wiki/Alfred-Workflows)
-- [Miscellaneous Tips](#tips)
+- [Miscellaneous Tips](https://github.com/VoiceCode/docs/wiki/Miscellaneous-Tips)
   - Dictation Mode vs Command Mode
   - Two vs. To, For vs. Four
   - Conflicting Vocab Words
