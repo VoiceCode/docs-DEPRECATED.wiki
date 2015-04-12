@@ -1,5 +1,10 @@
-- [Repetition Commands](#repetition-commands)
+- [Getting Started](#getting-started)
 - [Text Commands](#text-commands)
+- [Symbols](#symbols)
+- [Launching / Opening Things]
+- [Repetition Commands](#repetition-commands)
+- [Mouse Commands](#mouse-commands)
+
 
 ## Repetition Commands
 
