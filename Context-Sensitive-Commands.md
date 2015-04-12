@@ -78,6 +78,8 @@ The different kinds of context can also be combined to give you very flexible co
 
 ## Create Your Own
 
+There are no limits on how you can use context. For example, you could set your IDE to always inform VoiceCode of the type of file you are editing, then make certain commands operate differently for different types of files. Or you could tell your IDE to to send the current buffer and cursor position to VoiceCode so that commands can be "content-aware". I will be exploring lots more applications of this in the future.
+
 ## Current Status
 
 Not very many of the core commands have been converted to use the context features yet, but I will be working to start incorporating support for standard IDE's such as Sublime Text, Vim, Emacs, XCode, etc. It is a big job, so if you want to help work on supporting commands for your favorite IDE, let me know :)
