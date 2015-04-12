@@ -28,9 +28,9 @@ You can configure any command to operate differently in different application co
 
 The second part of context is the `Mode` you are in. You can add as many modes as you want. A mode might be something like: `emacs` or `latex`, etc.
 
-Unlike `Application` context, modal context does not change automatically. It is explicitly set using the voice command: `context <spoken argument>`, where `<spoken argument>` is one of your predefined contexts.
+Unlike `Application` context, modal context does not change automatically. It is explicitly set using the voice command: `set mode <spoken argument>`, where `<spoken argument>` is one of your predefined modes.
 
-Here is an example of defining some contexts. The left-hand side is what you say to activate the context, and the right and side is the actual name of the context.
+Here is an example of defining some modes. The left-hand side is what you say to activate the mode, and the right and side is the actual name of the mode.
 
 ```
 _.extend CommandoSettings.modes,
