@@ -117,6 +117,8 @@ The available API is made available on the "this" object from within the functio
 
     @scrollLeft(distance)
 
+    @scrollRight(distance)
+
     @applescript('some applescript to execute')
 
     @openMenuBarItem('item name')
