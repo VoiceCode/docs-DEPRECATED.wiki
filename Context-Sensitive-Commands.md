@@ -33,7 +33,7 @@ Unlike `Application` context, modal context does not change automatically. It is
 Here is an example of defining some contexts. The left-hand side is what you say to activate the context, and the right and side is the actual name of the context.
 
 ```
-_.extend CommandoSettings.contexts,
+_.extend CommandoSettings.modes,
   emacs: "emacs"
   latex: "latex"
   'mark down': "markdown"
@@ -48,7 +48,6 @@ And here is an example of a command that changes its actions based on modal cont
     description: "delete a partial word at a time"
     tags: ["deleting"]
     action: ->
-      current = @currentApplication()
       if @mode is "emacs"
         @key "Delete", ["control"]
       else
@@ -68,9 +67,9 @@ The different kinds of context can also be combined to give you very flexible co
       current = @currentApplication()
       if current is "Sublime Text"
         @key "Delete", ["control"]
-      else if current is "iTerm" and @context is "vim"
+      else if current is "iTerm" and @mode is "vim"
         @key "Delete", ["option"]
-      else if current is "Emacs" or (current is "iTerm" and @context is "emacs")
+      else if current is "Emacs" or (current is "iTerm" and @mode is "emacs")
         @key "Delete", ["option"]
       else
         @key "Delete", ["option"]
