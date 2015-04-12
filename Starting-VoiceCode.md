@@ -2,7 +2,7 @@ Now that you have the background stuff out of the way, let’s start up VoiceCod
 
 Open a terminal and navigate to the VoiceCode directory, then run the start up command:
 
-```
+```bash
 cd ~/voicecode
 ./run.sh
 ```
@@ -21,7 +21,7 @@ If you have not received your VoiceCode license number, you will receive it with
 
 If you are creating this file, make sure to also add all the settings as follows:
 
-```
+```json 
 {
   "license": "XXXXXXXXXXXXXX",
   "email": "youremail@example.com",
