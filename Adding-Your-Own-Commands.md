@@ -2,6 +2,9 @@
 
 When you find something that is difficult to perform using VoiceCode it is time to add a command. If you feel that it is a general purpose command that everyone may need, please email me: ben@voicecode.io and I will try to incorporate it into the core ASAP.
 
+Also, remember that in many cases you can perform the command as a keyboard shortcut. Most applications allow you to assign keyboard shortcuts to most of their actions. VoiceCode already has support for every keyboard shortcut so you can just use one of these to perform the action. This has the advantage that you don’t need to add, configure, and memorize a new command. For example: to perform the keyboard shortcut: `command+option+shift+A`, you would say: 'flockarch'. see the  for more details
+
+
 ## Where To Put Them
 
 To start off with, you can add your own commands to the following file:
