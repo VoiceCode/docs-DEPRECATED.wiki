@@ -38,7 +38,7 @@ Without performing the synchronization, VoiceCode will react properly to the cha
 
 To perform the synchronization go to the synchronization page 
 
-    [http://commando:5000/updates](http://commando:5000/updates)
+[http://commando:5000/updates](http://commando:5000/updates)
 
 This page is mostly self-explanatory. First make sure Dragon is already running, then click the blue button: "Run Command Check".
 
