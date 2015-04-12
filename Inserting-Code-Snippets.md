@@ -13,7 +13,9 @@ For example the command “roobifelse” will insert an entire ruby “if else�
     description: "ruby if else block"
     tags: ["domain-specific", "ruby"]
     action: (input) ->
-      @string "if \nelse\nend\n"
+      @string """if 
+      else
+      end"""
       @key "Up"
       @key "Up"
 ```
