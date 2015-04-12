@@ -11,7 +11,7 @@
 
 Text commands are for typing text. There are many of them under the 'text' tag on the commands page. Essentially, for each text command you speak the keyword followed by one or more arbitrary words. The words after the keyword are transformed by whichever transform applies to that text command and then typed onto the screen.
 
-For example: to type the text 'hello_there_you', you would say `snake hello there you`
+For example: to type the text `hello_there_you`, you would say `snake hello there you`
 
 ## Symbols
 
