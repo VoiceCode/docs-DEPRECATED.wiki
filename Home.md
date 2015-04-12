@@ -10,10 +10,10 @@
 - [Configuring Dragon Dictate](https://github.com/VoiceCode/docs/wiki/Configuring-Dragon-Dictate)
   - Autoformatting Settings
   - Import Phonetic Alphabet
-- [Installing The Default Commands](#installing-the-default-commands)
+- [Installing, Enabling, Disabling Commands](https://github.com/VoiceCode/docs/wiki/Installing,-Enabling,-Disabling-Commands)
   - The Commands Page
   - Modifier Commands
-- [Synchronizing Dragon Dictate](#synchronizing-dragon-dictate)
+  - Synchronizing Dragon Dictate
 - [Repetition Commands](#repetition-commands)
 - [Text Commands](#text-commands)
 - [Training Vocabulary](#training-vocabulary)
