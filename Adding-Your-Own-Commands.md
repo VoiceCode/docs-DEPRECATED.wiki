@@ -20,14 +20,14 @@ Eventually, creation / editing of your own commands will be performed in some so
 Let us take a look at a simple example command, namely the "junk" command.
 
 ```coffeescript
-"junk":
-    kind: "action"
-    grammarType: "individual"
-    description: "press the delete key"
-    aliases: ["junks", "junked"]
-    tags: ["deleting"]
-    action: (input) ->
-      @key "Delete"
+Commands.create "junk",
+  kind: "action"
+  grammarType: "individual"
+  description: "press the delete key"
+  aliases: ["junks", "junked"]
+  tags: ["deleting"]
+  action: (input) ->
+    @key "Delete"
 ```
 
 You can see the different aspects of this command by just looking at it. The following section goes into detail.
@@ -165,4 +165,3 @@ The hardest part about adding a command is usually giving it a name. Some consid
 All the built-in commands are defined in the files under the directory:
 
     ~/voicecode/commando/lib/execution/map
-
