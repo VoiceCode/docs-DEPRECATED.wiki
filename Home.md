@@ -46,7 +46,7 @@
   - System Preferences
 - Integrations
   - Alfred Workflows
-- [Tips](#tips)
+- [Miscellaneous Tips](#tips)
   - Dictation Mode vs Command Mode
   - Two vs. To, For vs. Four
   - Conflicting Vocab Words
