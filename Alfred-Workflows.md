@@ -34,7 +34,7 @@ The great thing is that the search results are even filterable using a robust fu
 ### Extra Alfred power tips:
 
 - when a VoiceCode result is highlighted in Alfred, press `command-C` or say `stoosh` to copy the result text.
-- when a VoiceCode result is highlighted in Alfred, press `Return` or say `shock` to perform the action associated with the result.
+- when a VoiceCode result is highlighted in Alfred, press `Return` or say `shock`, or click the mouse to perform the action associated with the result.
 - Or if you see the command you want to re-execute, speak the command number shown on the right side of the item (ie `chommone`, `chommtoo`, `chommthree`, `chommfour`, etc) to execute the associated action immediately.
 
 ### My Color Scheme
