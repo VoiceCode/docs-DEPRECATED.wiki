@@ -1,7 +1,7 @@
 - [Getting Started](#getting-started)
 - [Text Commands](#text-commands)
 - [Symbols](#symbols)
-- [Launching / Opening Things]
+- [Launching / Opening Things](#user-content-launching--opening-things)
 - [Repetition Commands](#repetition-commands)
 - [Mouse Commands](#mouse-commands)
 
