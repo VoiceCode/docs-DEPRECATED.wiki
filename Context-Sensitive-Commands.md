@@ -77,3 +77,11 @@ The different kinds of context can also be combined to give you very flexible co
 ```
 
 ## Create Your Own
+
+## Current Status
+
+Not very many of the core commands have been converted to use the context features yet, but I will be working to start incorporating support for standard IDE's such as Sublime Text, Vim, Emacs, XCode, etc. It is a big job, so if you want to help work on supporting commands for your favorite IDE, let me know :)
+
+### Imagine the possibilities
+
+Once the core commands are all set up to work the same in each popular IDE, when you switch IDE's you don't have to relearn all the commands. The same voice commands can trigger the correct key-combos for that IDE, without you having to switch mental context.
