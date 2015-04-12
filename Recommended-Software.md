@@ -1,11 +1,11 @@
 - [Path Finder](http://www.cocoatech.com/pathfinder/) (instead of Finder)
 - [Sublime Text](http://www.sublimetext.com)
   - There are many additional sublime-specific commands that I use - I will be adding these to the 'Sublime Text' command module soon.
-- Alfred
+- [Alfred](http://www.alfredapp.com)
   - Application launcher and other utilities like a calculator
   - The command “launcher”, expects either alfred or spotlight to launch from a key combo: “option + space”
-- Vimium browser extension
+- [Vimium Browser Extension](https://vimium.github.io)
   - Allows you to navigate your browser all by keyboard command, which is a perfect match for VoiceCode. especially, the 2 letter phonetic alphabet of VoiceCode works perfectly for clicking links in vimium.
-- iTerm2
+- [iTerm2](http://iterm2.com)
   - There's some set up for iTerm2 that makes it work great with VoiceCode. This is just to get the standard cursor movement and deletion keys working the same in iTerm as they do everywhere else on the computer.
   - See the [iTerm2 setup instructions here](https://github.com/VoiceCode/docs/wiki/iTerm2-Setup-instructions)
