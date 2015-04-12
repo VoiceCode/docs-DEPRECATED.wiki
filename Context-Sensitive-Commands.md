@@ -5,6 +5,25 @@ Every VoiceCode command is a JavaScript function that runs in real-time, calling
 
 ## Application Context
 
+Whenever you switch applications, whether or not you do it using VoiceCode commands, the `Application` component of context will always stay in sync with your current foreground application.
+
+You can configure any command to operate differently in different application contexts. For example, the following command definition declares a command called `shackle`, which is intended to 'select' the entire line of text that the cursor is currently in. Sublime Text it will press `command-L`, while in every other application it will default to pressing `command-LeftArrow` then `command-shift-RightArrow`
+
+```
+  "shackle":
+    kind: "action"
+    grammarType: "individual"
+    description: "selects the entire line"
+    tags: ["selection"]
+    aliases: ["sheqel", "shikel"]
+    action: ->
+      if @currentApplication() is "Sublime Text"
+        @key "L", ['command']
+      else
+        @key "Left", ['command']
+        @key "Right", ['command', 'shift']
+```
+
 ## Current Mode
 
 ## Create Your Own
