@@ -6,6 +6,18 @@ Add the full code snippet into VoiceCode so it works the same everywhere, even w
 
 For example the command “roobifelse” will insert an entire ruby “if else” block.
 
+```coffeescript
+  "roobifelse":
+    kind: "action"
+    grammarType: "individual"
+    description: "ruby if else block"
+    tags: ["domain-specific", "ruby"]
+    action: (input) ->
+      @string "if \nelse\nend\n"
+      @key "Up"
+      @key "Up"
+```
+
 ### Option 2
 
 Add them into VoiceCode as snippet triggers that trigger existing snippets in your IDE. So for example to define an if-else block in sublime text or textmate, you would just type the letters 'ife' and then press the tab key.
