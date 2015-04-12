@@ -176,6 +176,10 @@ The available API is made available on the "this" object from within the functio
 @setVolume(1-100)
 
 @clickServiceItem('item name')
+
+@getClipboard()
+
+@getScreenInfo() # returns screen dimensions and relevant info
 ```
 
 ## Choosing A Command Name
