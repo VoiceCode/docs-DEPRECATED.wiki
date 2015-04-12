@@ -1,3 +1,9 @@
+Place your command overriding code in the file:
+
+    ~/voicecode/commando/user/commands.coffee
+
+Or if that file is getting too busy, create another command in the same directory, maybe named: 'overrides.coffee'
+
 ### Changing A Command
 Sometimes you want to change the default commands to do something your own way. A good example would be for German keyboard-layout users, since that layout switches the 'Z' and 'Y' keys. If you wanted to change the 'dizzle' command to press `command-Y` instead of `command-Z` you could do the following:
 
