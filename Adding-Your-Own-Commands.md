@@ -15,6 +15,17 @@ Once you add a lot of commands, you may want to separate them into multiple file
 
 Eventually, creation / editing of your own commands will be performed in some sort of interface, rather than in the source code.
 
+## Adding A Command
+
+Commands are added using the method:
+
+```coffeescript
+# name: String
+# options: Object
+Commands.create(name, options)
+```
+
+
 ## The components of a command
 
 Let us take a look at a simple example command, namely the "junk" command.
@@ -159,6 +170,14 @@ The hardest part about adding a command is usually giving it a name. Some consid
 
 ## Choosing A Grammar Type
 ## Choosing An Activation Scope
+
+## Defining Multiple Commands At Once
+
+Commands are added using the method:
+
+```coffeescript
+Commands.create(name, options)
+```
 
 ## Where To Look For Examples / Inspiration
 
