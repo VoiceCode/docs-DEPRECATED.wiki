@@ -1,0 +1,2 @@
+- [Repetition Commands](#repetition-commands)
+- [Text Commands](#text-commands)
