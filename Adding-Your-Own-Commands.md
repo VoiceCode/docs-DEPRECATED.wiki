@@ -36,6 +36,7 @@ Commands.create(object)
 
 Let us take a look at a simple example command, namely the "junk" command.
 
+CoffeeScript
 ```coffeescript
 Commands.create "junk",
   kind: "action"
@@ -45,6 +46,20 @@ Commands.create "junk",
   tags: ["deleting"]
   action: (input) ->
     @key "Delete"
+```
+
+JavaScript
+```javascript
+Commands.create("junk", {
+  kind: "action",
+  grammarType: "individual",
+  description: "press the delete key",
+  aliases: ["junks", "junked"],
+  tags: ["deleting"],
+  action: function(input) {
+    this.key("Delete");
+  }
+});
 ```
 
 You can see the different aspects of this command by just looking at it. The following section goes into detail.
