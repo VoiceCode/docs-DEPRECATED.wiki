@@ -1,5 +1,3 @@
-## Alfred Integration
-
 VoiceCode has a few commands that integrate directly with the popular productivity and automation tool "Alfred". If you don't use Alfred already I highly recommend it: http://www.alfredapp.com. To use this command you must upgrade to the paid version of Alfred: http://www.alfredapp.com/powerpack/.
 
 Installing the workflows for Alfred:
