@@ -24,6 +24,43 @@ You can configure any command to operate differently in different application co
         @key "Right", ['command', 'shift']
 ```
 
-## Current Mode
+## Modal Context
+
+### Modal Context
+
+The second part of context is the `Mode` you are in. You can add as many modes as you want. A mode might be something like: `emacs` or `latex`, etc.
+
+Unlike `Application` context, modal context does not change automatically. It is explicitly set using the voice command: `context <spoken argument>`, where `<spoken argument>` is one of your predefined contexts.
+
+Here is an example of defining some contexts:
+
+```
+_.extend CommandoSettings.contexts,
+  emacs: "emacs"
+  latex: "latex"
+```
+
+And here is an example of a command that changes its actions based on modal context. As you can see below, the different kinds of context can be combined to give you very flexible control over which actions should be performed when. In the above example I am using the Mac standalone Emacs application as well as emacs in the terminal. I don't want to have to repeat my command definitions for each of these scenarios. Instead I can combine various contexts as follows:
+
+```
+  "steffi":
+    kind: "action"
+    grammarType: "individual"
+    description: "delete a partial word at a time"
+    tags: ["deleting"]
+    action: ->
+      current = @currentApplication()
+      if current is "Sublime Text"
+        @key "Delete", ["control"]
+      else if current is "iTerm" and @context is "vim"
+        @key "Delete", ["option"]
+      else if current is "Emacs" or (current is "iTerm" and @context is "emacs")
+        @key "Delete", ["option"]
+      else
+        @key "Delete", ["option"]
+
+```
+
+
 
 ## Create Your Own
