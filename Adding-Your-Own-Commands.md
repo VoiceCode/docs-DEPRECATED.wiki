@@ -159,3 +159,10 @@ The hardest part about adding a command is usually giving it a name. Some consid
 
 ## Choosing A Grammar Type
 ## Choosing An Activation Scope
+
+## Where To Look For Examples / Inspiration
+
+All the built-in commands are defined in the files under the directory:
+
+    ~/voicecode/commando/lib/execution/map
+
