@@ -230,5 +230,5 @@ A list of your commonly used workflows
 ```coffeescript
 Settings.extend "workflows",
   "big find this": "stoosh shofffomp spark shock"
-  "set up my workspace": "fox chrome fox sublime fox safari fox term chommnerb trace talky trace gibby talky trace gibby talky trace direct voicecode chommtwo"
+  "set up my workspace": "fox chrome fox sublime fox safari fox term chommnerb trace talky trace gibby talky trace gibby talky trace shell-direct voicecode chommtwo shell-direct voicecode chommthree shell-direct voicecode chommone shell start voicecode"
 ```
