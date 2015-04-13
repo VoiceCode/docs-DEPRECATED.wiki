@@ -120,3 +120,23 @@ Settings.extend "directories",
   "code": "~/code"
   "voicecode videos": "~/projects/voicecode/videos"
 ```
+
+## Passwords
+
+A list of your commonly used passwords
+
+#### Used in:
+
+- `trassword [password_name]` (types in a password)
+- Alfred Workflow: `vp `
+
+#### Customizing:
+
+```coffeescript
+Settings.extend "passwords",
+  "something": "lkjf987dflkjsdflkjsdflkjf"
+  "something else": "lkjdf987dfuiy"
+```
+#### Security Notice
+
+Currently, these passwords are just stored in plain text, so do not use them for passwords that need to be ultra-secure. Use a password manager for that. A secure solution is under development.
