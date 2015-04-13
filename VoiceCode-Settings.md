@@ -1,0 +1,12 @@
+## Overview
+
+Many VoiceCode commands operate differently based on configurable settings, also many commands operate based on predefined 'lists' or 'options'. These types of settings are defined in the following file:
+
+    ~/voicecode/commando/config/default/settings.coffee
+
+I recommend reading through this file so you know what is in it.
+
+To add or override settings, do so in the following file:
+
+    ~/voicecode/commando/config/user_settings.coffee
+
