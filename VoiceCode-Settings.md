@@ -216,3 +216,19 @@ Settings.extend "modes",
   emacs: "emacs"
   "markdown": "markdown"
 ```
+
+## Workflows
+
+A list of your commonly used workflows
+
+#### Used in:
+
+- `flak [workflow_name]` (runs a predefined workflow)
+
+#### Customizing:
+
+```coffeescript
+Settings.extend "workflows",
+  "big find this": "stoosh shofffomp spark shock"
+  "set up my workspace": "fox chrome fox sublime fox safari fox term chommnerb trace talky trace gibby talky trace gibby talky trace direct voicecode chommtwo"
+```
