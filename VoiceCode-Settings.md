@@ -28,7 +28,7 @@ A list of your commonly used websites
 #### Customizing:
 
 ```coffeescript
-_.extend CommandoSettings.websites,
+Settings.extend "websites",
   example: "http://example.com"
   "another example": "https://www.anotherexample.com"
 ```
@@ -45,7 +45,7 @@ A list of your commonly used applications
 #### Customizing:
 
 ```coffeescript
-_.extend CommandoSettings.applications,
+Settings.extend "applications",
   find: "Finder"
   chrome: "Google Chrome"
   tunes: "iTunes"
