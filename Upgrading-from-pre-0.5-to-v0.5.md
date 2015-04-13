@@ -24,4 +24,5 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
   - Many things are simplified
   - On the commands page, shows the tags for each command - click on a tag to see related commands
   - Better display of things like "modifier keys", "arrow keys", etc.
+  - Grid / Matrix view for modifier commands
 - Many new commands
