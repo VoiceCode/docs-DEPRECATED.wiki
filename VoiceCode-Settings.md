@@ -140,3 +140,41 @@ Settings.extend "passwords",
 #### Security Notice
 
 Currently, these passwords are just stored in plain text, so do not use them for passwords that need to be ultra-secure. Use a password manager for that. A secure solution is under development.
+
+## Emails
+
+A list of your commonly used email addresses
+
+#### Used in:
+
+- `treemail [email_identifier]` (types in an email address)
+- Alfred Workflow: `ve `
+
+#### Customizing:
+
+```coffeescript
+Settings.extend "emails",
+  "me": "me@example.com"
+  "you": "you@something.com"
+  "my gmail": "me@gmail.com"
+  "john gmail": "john@gmail.com"
+```
+
+## Usernames
+
+A list of your commonly used usernames
+
+#### Used in:
+
+- `trusername [username_identifier]` (types in a username)
+- Alfred Workflow: `vu `
+
+#### Customizing:
+
+```coffeescript
+Settings.extend "usernames",
+  "me": "myusername"
+  "you": "yourusername"
+  "project staging": "mystagingusername"
+  "project production": "myproductionusername"
+```
