@@ -46,7 +46,7 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
 
 - get the new code
   - `cd ~/voicecode ; git pull`
-- startup voice code
+- startup VoiceCode
   - `cd ~/voicecode ; ./run.sh`
 - Navigate to the commands page
   - [http://commando:5000/commands](http://commando:5000/commands)
