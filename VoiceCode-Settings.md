@@ -287,12 +287,12 @@ Settings.extend "windowPositions",
     x: "auto" # center
     y: "auto" # center
     width: 1024
-    height: 768"
+    height: 768
   iphone:
-    x: 50 # center
-    y: 50 # center
+    x: 50
+    y: 160
     width: 320
-    height: 568"
+    height: 568
   "bottom third":
     x: 0
     y: 2 / 3
