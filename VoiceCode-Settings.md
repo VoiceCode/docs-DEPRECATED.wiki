@@ -270,3 +270,32 @@ Settings.extend "shellCommands",
   remove: "rm "
   "remove directory": "rmdir "
 ```
+
+## Window Positions
+
+A list of your commonly used window positions
+
+#### Used in:
+
+- `windy [window_position]` (moves the active window to a certain position)
+
+#### Customizing:
+
+```coffeescript
+Settings.extend "windowPositions",
+  ipad:
+    x: "auto" # center
+    y: "auto" # center
+    width: 1024
+    height: 768"
+  iphone:
+    x: 50 # center
+    y: 50 # center
+    width: 320
+    height: 568"
+  "bottom third":
+    x: 0
+    y: 2 / 3
+    width: 1
+    height: 1 / 3
+```
