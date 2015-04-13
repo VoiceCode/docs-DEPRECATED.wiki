@@ -241,6 +241,7 @@ A list of the applications you want to have specific commands for
 #### Used in:
 
 - Any application-specific command
+- **Note:** this one takes an array as an argument, rather than an object
 
 #### Customizing:
 
