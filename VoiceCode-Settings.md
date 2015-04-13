@@ -101,3 +101,22 @@ Settings.extend codeSnippetCompletions,
   "Xcode": "Return"
   "Sublime Text": "Tab"
 ```
+
+## Directories
+
+A list of your commonly used directories
+
+#### Used in:
+
+- `direct [directory_name]` (opens a directory in the terminal)
+- `dears [directory_name]` (opens a directory in the Finder)
+- Alfred Workflow: `vd `
+
+#### Customizing:
+
+```coffeescript
+Settings.extend "directories",
+  "projects": "~/projects"
+  "code": "~/code"
+  "voicecode videos": "~/projects/voicecode/videos"
+```
