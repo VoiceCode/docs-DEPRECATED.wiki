@@ -18,3 +18,12 @@ A list of your commonly used websites
 
 - `webs [website]` (opens a website in your default browser)
 - Alfred Workflow: `vw `
+
+#### Customizing:
+
+```coffeescript
+_.extend CommandoSettings.websites,
+  example: "example.com"
+  "another example": "anotherexample.com"
+```
+
