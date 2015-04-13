@@ -1,0 +1,1 @@
+Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to perform the update in the middle of your workday when you need to be using VoiceCode. Set aside a few hours to perform the upgrade and familiarize yourself with the changes
