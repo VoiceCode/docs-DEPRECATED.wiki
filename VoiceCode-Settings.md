@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 Many VoiceCode commands operate differently based on configurable settings, also many commands operate based on predefined 'lists' or 'options'. These types of settings and options are defined in the following file:
 
@@ -10,7 +10,7 @@ To add or override settings, do so in the following file:
 
     ~/voicecode/commando/config/user_settings.coffee
 
-### Websites
+## Websites
 
 A list of your commonly used websites
 
