@@ -182,6 +182,29 @@ The available API is made available on the "this" object from within the functio
 @getScreenInfo() # returns screen dimensions and relevant info
 ```
 
+### Key Names
+
+For the methods `@key()` `@keyDown()` and `@keyUp()`, they each take an argument of a 'key name', followed by an optional list of modifier keys.
+
+#### Available key names
+
+```
+
+```
+
+#### Available modifier keys
+
+```
+command
+shift
+option
+control
+```
+
+**Example**
+
+    @Key "S", ['command', 'option]
+
 ## Choosing A Command Name
 
 The hardest part about adding a command is usually giving it a name. Some considerations that need to be made are:
