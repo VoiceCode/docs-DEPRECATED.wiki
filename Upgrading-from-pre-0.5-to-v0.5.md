@@ -40,5 +40,5 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
   - [http://commando:5000/updates](http://commando:5000/updates)
   - Follow the directions and run the command check
   - Press the buttons to update Dragon
-    - This could take several hours - but it makes keeping things in sync MUCH easier.
+    - This could take several hours the first time, since EVERY command will need updating - but it makes keeping things in sync MUCH easier.
 - If you are using the Alfred workflows, double-click on each workflow in `~/voicecode/integrations/alfred-workflows` to update them
