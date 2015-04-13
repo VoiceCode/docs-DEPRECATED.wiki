@@ -36,7 +36,7 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
   - sispref (open a specific system preference pane by name, i.e. audio, users, network, etc.)
   - durrup (go to parent directory in terminal)
 - websites in your settings file now need to have full url paths (http://...)
-
+- 'webs' command now directly opens a website, rather than switching to the browser, opening a tab, and typing the url
 ### How To Upgrade
 
 - get the new code
