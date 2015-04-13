@@ -61,3 +61,11 @@ Occasionally you may have some reason to change the name of a built-in command. 
 ```coffeescript
 Commands.changeName "old name", "new name"
 ```
+
+### Changing a command's properties
+
+If you want to change some properties of an existing command you can do it like this:
+
+```coffeescript
+Commands.mapping.skoosh.description = "some new description"
+```
