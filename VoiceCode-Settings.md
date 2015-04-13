@@ -10,7 +10,7 @@ To add or override settings, do so in the following file:
 
     ~/voicecode/commando/config/user_settings.coffee
 
-### How to work with lists of options
+#### How to work with lists of options
 
 Many VoiceCode commands use a predefined list of options to make decisions. For example, using the `webs` command to open a website from your predefined websites list.
 
