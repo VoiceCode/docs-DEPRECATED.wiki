@@ -50,3 +50,21 @@ Settings.extend "applications",
   chrome: "Google Chrome"
   tunes: "iTunes"
 ```
+
+## Abbreviations
+
+A list of your commonly used word abbreviations
+
+#### Used in:
+
+- `frank [abbreviation_name]` (inserts a shorthand abbreviation)
+- Alfred Workflow: `va `
+
+#### Customizing:
+
+```coffeescript
+Settings.extend "abbreviations",
+  library: "lib"
+ "my signature": "Cheers,\nBen"
+  example: "ex."
+```
