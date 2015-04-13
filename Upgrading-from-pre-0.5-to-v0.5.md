@@ -43,4 +43,5 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
     - This could take several hours the first time, since EVERY command will need updating - but it makes keeping things in sync MUCH easier.
 - If you are using the Alfred workflows, double-click on each workflow in `~/voicecode/integrations/alfred-workflows` to update them
 - After changing that many commands, Dragon's recognition may suffer. It is a good idea after upgrading all the commands, to create a new dragon profile, and redo the initial voice training.
-  - Whenever you create a new profile, followed the directions [here](https://github.com/VoiceCode/docs/wiki/Configuring-Dragon-Dictate) to get the profile set up right
+  - Whenever you create a new profile, follow the directions [here](https://github.com/VoiceCode/docs/wiki/Configuring-Dragon-Dictate) to get the profile set up right
+- Perform vocab training: [instructions here](https://github.com/VoiceCode/docs/wiki/Training-Vocabulary)
