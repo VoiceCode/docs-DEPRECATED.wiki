@@ -50,7 +50,7 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
   - `cd ~/voicecode ; ./run.sh`
 - Navigate to the commands page
   - [http://commando:5000/commands](http://commando:5000/commands)
-- Click on each command to enable the commands you want to use
+- Click on each command to enable the commands you want to use ([details here](https://github.com/VoiceCode/docs/wiki/Installing,-Enabling,-Disabling-Commands))
 - Navigate to the synchronization page
   - [http://commando:5000/updates](http://commando:5000/updates)
   - Follow the directions and run the command check
