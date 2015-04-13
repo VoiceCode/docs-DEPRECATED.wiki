@@ -323,5 +323,6 @@ When using commands for opening drop-down menus, these aliases map to the full n
 Settings.extend "menuItemAliases",
   books: "Bookmarks"
   viewer: "View"
+  review: "View"
   few: "View"
 ```
