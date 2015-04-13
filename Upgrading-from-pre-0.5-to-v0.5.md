@@ -26,3 +26,18 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
   - Better display of things like "modifier keys", "arrow keys", etc.
   - Grid / Matrix view for modifier commands
 - Many new commands
+
+### How To Upgrade
+
+- get the new code
+  - `cd ~/voicecode ; git pull`
+- startup voice code
+  - `cd ~/voicecode ; ./run.sh`
+- Navigate to the commands page
+  - [http://commando:5000/commands](http://commando:5000/commands)
+- Click on each command to enable the commands you want to use
+- Navigate to the synchronization page
+  - [http://commando:5000/updates](http://commando:5000/updates)
+  - Follow the directions and run the command check
+  - Press the buttons to update Dragon
+    - This could take several hours - but it makes keeping things in sync MUCH easier.
