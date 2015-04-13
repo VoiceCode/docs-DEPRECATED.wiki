@@ -19,6 +19,7 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
 - More and better window positioning commands (and easily add your own)
 - Commands execute way faster (AppleScript was way too slow)
 - All commands are disabled by default, and you enable them as you need / discover them
+- a new type of command: "combo". Lets you easily create a new command that is just a combination of other existing command
 - Interface improvements
   - New font
   - Many things are simplified
@@ -26,6 +27,14 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
   - Better display of things like "modifier keys", "arrow keys", etc.
   - Grid / Matrix view for modifier commands
 - Many new commands
+  - keeper (followed by a command name, will type the name. Followed by a number, will spell out a number)
+  - blerch (opens the help menu so you can search the drop-down menu items)
+  - dears (opens any of your predefined directories in the finder)
+  - croplick (option-click)
+  - triplick (triple-click)
+  - comlick (command-click)
+  - sispref (open a specific system preference pane by name, i.e. audio, users, network, etc.)
+  - durrup (go to parent directory in terminal)
 - websites in your settings file now need to have full url paths (http://...)
 
 ### How To Upgrade
