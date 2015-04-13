@@ -15,7 +15,7 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
 - No more dependency on BetterTouchTool for any commands
 - More and better mouse commands
 - More and better scrolling commands
-- Modifier keys and all keystrokes should now work correctly a virtual machine, i.e. Parallels
+- Modifier keys and all keystrokes should now work correctly in a virtual machine, i.e. Parallels
 - More and better window positioning commands (and easily add your own)
 - Commands execute way faster (AppleScript was way too slow)
 - All commands are disabled by default, and you enable them as you need / discover them
