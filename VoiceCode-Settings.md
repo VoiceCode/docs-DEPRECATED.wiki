@@ -88,7 +88,7 @@ Settings.extend "codeSnippets",
 
 ## Code Snippet Completion Key
 
-The key to press to trigger the insertion of a code snippet in your IDE
+The to trigger the insertion of a code snippet in your IDE
 
 #### Used in:
 
@@ -97,5 +97,7 @@ The key to press to trigger the insertion of a code snippet in your IDE
 #### Customizing:
 
 ```coffeescript
-Settings.codeSnippetCompletionKey = "Return" # defaults to "Tab"
+Settings.extend codeSnippetCompletions,
+  "Xcode": "Return"
+  "Sublime Text": "Tab"
 ```
