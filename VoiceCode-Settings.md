@@ -85,3 +85,17 @@ Settings.extend "codeSnippets",
  "try catch": "try"
  "if else": "ife"
 ```
+
+## Code Snippet Completion Key
+
+The key to press to trigger the insertion of a code snippet in your IDE
+
+#### Used in:
+
+- `quinn [snippet_trigger]` (inserts a code snippet)
+
+#### Customizing:
+
+```coffeescript
+Settings.codeSnippetCompletionKey = "Return" # defaults to "Tab"
+```
