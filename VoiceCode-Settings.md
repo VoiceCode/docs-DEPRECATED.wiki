@@ -10,3 +10,5 @@ To add or override settings, do so in the following file:
 
     ~/voicecode/commando/config/user_settings.coffee
 
+### Websites
+
