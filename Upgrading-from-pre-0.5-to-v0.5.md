@@ -8,4 +8,10 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
 - Dragon connects to VoiceCode via a socket rather than http
 - All commands are processed and executed directly in VoiceCode, and never cached in Dragon
  - Means any changes you make in VoiceCode will take effect immediately
-
+- Commands are no longer installed from a file
+  - VoiceCode communicates with Dragon to determine which commands need creating, updating, deleting
+  - Creating, updating, deleting large numbers of commands can take quite a while so do it when your computer is free to sit uninterrupted
+- No more dependency on BetterTouchTool for any commands
+- More and better mouse commands
+- More and better scrolling commands
+- Modifier keys and all keystrokes should now work correctly a virtual machine, i.e. Parallels
