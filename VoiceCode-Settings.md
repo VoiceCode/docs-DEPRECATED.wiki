@@ -307,3 +307,21 @@ Settings.extend "windowPositions",
     width: 1
     height: 1 / 3
 ```
+
+## Menu Item Aliases
+
+When using commands for opening drop-down menus, these aliases map to the full name of the menu. It is useful if the menu item has a long name such as "bookmarks". It is also useful, for names that are hard for Dragon to distinguish such as "view" - in this case it is used for correcting common recognition mistakes.
+
+#### Used in:
+
+- `swash [menu_item]` (opens a drop-down menu item)
+
+
+#### Customizing:
+
+```coffeescript
+Settings.extend "menuItemAliases",
+  books: "Bookmarks"
+  viewer: "View"
+  few: "View"
+```
