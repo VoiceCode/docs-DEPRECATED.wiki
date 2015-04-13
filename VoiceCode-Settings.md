@@ -198,3 +198,21 @@ Settings.extend "translations",
   "user id": "userId"
   "mc view control": "MCViewCtrl"
 ```
+
+## Modes
+
+A list of your commonly used modes (modes can be used inside a command to make decisions on which actions to perform)
+
+#### Used in:
+
+- `set mode [desired_mode]` (sets the current mode explicitly)
+
+#### Customizing:
+
+```coffeescript
+Settings.extend "modes",
+  vim: "vim"
+  them: "vim" # 'vim' is a hard word to recognize, it is often mistaken for 'them'
+  emacs: "emacs"
+  "markdown": "markdown"
+```
