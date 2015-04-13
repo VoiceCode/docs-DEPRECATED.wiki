@@ -232,3 +232,41 @@ Settings.extend "workflows",
   "big find this": "stoosh shofffomp spark shock"
   "set up my workspace": "fox chrome fox sublime fox safari fox term chommnerb trace talky trace gibby talky trace gibby talky trace shell-direct voicecode chommtwo shell-direct voicecode chommthree shell-direct voicecode chommone shell start voicecode"
 ```
+
+## Dragon Contexts
+
+A list of the applications you want to have specific commands for
+
+#### Used in:
+
+- Any application-specific command
+
+#### Customizing:
+
+```coffeescript
+Settings.extend "dragonContexts", [
+  "Sublime Text"
+  "Google Chrome"
+]
+```
+
+## Shell Commands
+
+A list of your commonly used shell-commands
+
+#### Used in:
+
+- `shell [command_name]` (types a shell command) (works in any application)
+
+#### Customizing:
+
+```coffeescript
+Settings.extend "shellCommands",
+  permissions: "chmod "
+  access: "chmod "
+  chat: "cat "
+  copy: "cp "
+  move: "mv "
+  remove: "rm "
+  "remove directory": "rmdir "
+```
