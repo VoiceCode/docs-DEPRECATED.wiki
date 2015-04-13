@@ -41,7 +41,7 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
   - sweeple (scroll / swipe left)
   - windy (positions foreground window in various preset)
 - websites in your settings file now need to have full url paths (http://...)
-- 'webs' command now directly opens a website, rather than switching to the browser, opening a tab, and typing the url
+- `webs` command now directly opens a website, rather than switching to the browser, opening a tab, and typing the url
 ### How To Upgrade
 
 - get the new code
