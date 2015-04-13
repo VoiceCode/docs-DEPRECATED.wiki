@@ -53,3 +53,11 @@ Commands.override "shackle", (input, original)  ->
 ```
 
 You can get as fancy as you want with these overrides so that VoiceCode gets tailored to your specific workflows and use-cases.
+
+### Changing a command's name
+
+Occasionally you may have some reason to change the name of a built-in command. To achieve this, simply do:
+
+```coffeescript
+Commands.changeName "old name", "new name"
+```
