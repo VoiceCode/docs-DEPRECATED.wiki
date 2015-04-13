@@ -68,3 +68,20 @@ Settings.extend "abbreviations",
  "my signature": "Cheers,\nBen"
   example: "ex."
 ```
+
+## Code Snippets
+
+A list of your commonly used code-snippet auto-completions
+
+#### Used in:
+
+- `quinn [snippet_trigger]` (inserts a code snippet)
+- Alfred Workflow: `vs `
+
+#### Customizing:
+
+```coffeescript
+Settings.extend "codeSnippets",
+ "try catch": "try"
+ "if else": "ife"
+```
