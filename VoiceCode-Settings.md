@@ -284,6 +284,8 @@ A list of your commonly used window positions
 #### Customizing:
 
 ```coffeescript
+# units <= 1 are proportions
+# units > 1 are absolute
 Settings.extend "windowPositions",
   ipad:
     x: "auto" # center
