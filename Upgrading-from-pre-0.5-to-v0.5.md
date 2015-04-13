@@ -60,3 +60,5 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
 - After changing that many commands, Dragon's recognition may suffer. It is a good idea after upgrading all the commands, to create a new dragon profile, and redo the initial voice training.
   - Whenever you create a new profile, follow the directions [here](https://github.com/VoiceCode/docs/wiki/Configuring-Dragon-Dictate) to get the profile set up right
 - Perform vocab training: [instructions here](https://github.com/VoiceCode/docs/wiki/Training-Vocabulary)
+- Update your user settings to use the new API ([check out the new settings page here](https://github.com/VoiceCode/docs/wiki/VoiceCode-Settings))
+- Update your user commands to use the new API ([how to add commands](https://github.com/VoiceCode/docs/wiki/Adding-Your-Own-Commands) and [how to override defaults](https://github.com/VoiceCode/docs/wiki/Overriding-Default-Commands))
