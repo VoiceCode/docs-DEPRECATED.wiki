@@ -27,3 +27,20 @@ _.extend CommandoSettings.websites,
   "another example": "https://www.anotherexample.com"
 ```
 
+## Applications
+
+A list of your commonly used applications
+
+#### Used in:
+
+- `fox [application_name]` (opens an application)
+- Alfred Workflow: `va `
+
+#### Customizing:
+
+```coffeescript
+_.extend CommandoSettings.applications,
+  find: "Finder"
+  chrome: "Google Chrome"
+  tunes: "iTunes"
+```
