@@ -178,3 +178,23 @@ Settings.extend "usernames",
   "project staging": "mystagingusername"
   "project production": "myproductionusername"
 ```
+
+## Translations
+
+Translations globally map input phrases to a predefined output phrase.
+
+#### Used in:
+
+- ALL text commands
+- Alfred Workflow: `vt `
+
+#### Customizing:
+
+```coffeescript
+Settings.extend "translations",
+  "settimeout": "setTimeout" 
+  "scrollview": "scrollView" 
+  "userid": "userId"
+  "user id": "userId"
+  "mc view control": "MCViewCtrl"
+```
