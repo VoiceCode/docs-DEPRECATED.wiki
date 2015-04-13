@@ -17,3 +17,4 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
 - More and better scrolling commands
 - Modifier keys and all keystrokes should now work correctly a virtual machine, i.e. Parallels
 - More and better window positioning commands (and easily add your own)
+- Everything executes way faster (AppleScript was way too slow)
