@@ -16,6 +16,10 @@ Many VoiceCode commands use a predefined list of options to make decisions. For 
 
 These lists are defined as a simple mapping (JavaScript Object) where the spoken form is represented as the 'key' or *left-hand side*, and the represented value is the 'value' or *right-hand side*.
 
+#### Fuzy Match
+Additionally, commands that choose an item out of a list based on your spoken arguments use a fuzzy matching algorithm so that even if your command is recognized slightly wrong, it will usually still trigger the correct action. For example when using a command to open a website in your predefined website list, if you said "webs mail", and there was no entry for "mail", but there was an entry for "gmail" it would deduce that you meant "webs gmail" because it is the closest match in the list.
+
+
 ## Websites
 
 A list of your commonly used websites
