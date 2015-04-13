@@ -5,6 +5,7 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
 - Repeatable commands are handled via repetition keywords rather than number arguments.
 - All keystrokes, mouse events, and most other commands interface directly with the OS instead of relying on applescript
 - Brand-new command API
+  - Is now a 'functional' rather than an 'imperative' api - has much more flexibility, and is less verbose.
 - Dragon connects to VoiceCode via a socket rather than http
 - All commands are processed and executed directly in VoiceCode, and never cached in Dragon
  - Means any changes you make in VoiceCode will take effect immediately
