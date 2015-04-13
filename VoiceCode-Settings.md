@@ -23,7 +23,7 @@ A list of your commonly used websites
 
 ```coffeescript
 _.extend CommandoSettings.websites,
-  example: "example.com"
-  "another example": "anotherexample.com"
+  example: "http://example.com"
+  "another example": "https://www.anotherexample.com"
 ```
 
