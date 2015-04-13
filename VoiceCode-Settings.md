@@ -14,7 +14,7 @@ To add or override settings, do so in the following file:
 
 A list of your commonly used websites
 
-#### Used in commands
+#### Used in:
 
 - `webs [website]` (opens a website in your default browser)
 - Alfred Workflow: `vw `
