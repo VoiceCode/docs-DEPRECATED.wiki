@@ -2,11 +2,10 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
 
 ### Key Differences
 
-- Repeatable commands are handled via repetition keywords rather than number arguments.
-- All keystrokes, mouse events, and most other commands interface directly with the OS instead of relying on applescript
+- All keystrokes, mouse events, and most other commands interface directly with the OS, generating native events instead of relying on AppleScript
 - Brand-new command API
   - Is now a 'functional' rather than an 'imperative' api - has much more flexibility, and is less verbose.
-- Dragon connects to VoiceCode via a socket rather than http
+- Dragon connects to VoiceCode via a socket rather than http (faster)
 - All commands are processed and executed directly in VoiceCode, and never cached in Dragon
  - Means any changes you make in VoiceCode will take effect immediately
 - Commands are no longer installed from a file
@@ -27,6 +26,7 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
   - Better display of things like "modifier keys", "arrow keys", etc.
   - Grid / Matrix view for modifier commands
 - Many new commands
+  - Repeatable commands are handled via repetition keywords rather than number arguments.
   - keeper (followed by a command name, will type the name. Followed by a number, will spell out a number)
   - blerch (opens the help menu so you can search the drop-down menu items)
   - dears (opens any of your predefined directories in the finder)
@@ -35,6 +35,11 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
   - comlick (command-click)
   - sispref (open a specific system preference pane by name, i.e. audio, users, network, etc.)
   - durrup (go to parent directory in terminal)
+  - scroopway (scroll way up)
+  - scrodgeway (scroll way down)
+  - sweeper (scroll / swipe right)
+  - sweeple (scroll / swipe left)
+  - windy (positions foreground window in various preset)
 - websites in your settings file now need to have full url paths (http://...)
 - 'webs' command now directly opens a website, rather than switching to the browser, opening a tab, and typing the url
 ### How To Upgrade
