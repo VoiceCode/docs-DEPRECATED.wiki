@@ -49,6 +49,7 @@ Settings.extend "applications",
   find: "Finder"
   chrome: "Google Chrome"
   tunes: "iTunes"
+  logic: "Logic Pro X"
 ```
 
 ## Abbreviations
