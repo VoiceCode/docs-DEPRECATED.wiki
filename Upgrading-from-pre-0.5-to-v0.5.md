@@ -47,11 +47,19 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
 
 - get the new code
   - `cd ~/voicecode ; git pull`
+- Update your user settings to use the new API ([check out the new settings page here](https://github.com/VoiceCode/docs/wiki/VoiceCode-Settings))
+- Update your user commands to use the new API ([how to add commands](https://github.com/VoiceCode/docs/wiki/Adding-Your-Own-Commands) and [how to override defaults](https://github.com/VoiceCode/docs/wiki/Overriding-Default-Commands))
 - startup VoiceCode
   - `cd ~/voicecode ; ./run.sh`
 - Navigate to the commands page
   - [http://commando:5000/commands](http://commando:5000/commands)
 - Click on each command to enable the commands you want to use ([details here](https://github.com/VoiceCode/docs/wiki/Installing,-Enabling,-Disabling-Commands))
+- Synchronize Dragon
+  - When updating from pre-0.5 there will be a LOT of commands that need changing or deleting. You can either let VoiceCode automate this process (which will take quite a while) OR you can just delete all the commands and start from scratch.
+  - To delete all the old commands and start Dragon from scratch
+    - Quit Dragon Dictate
+    - Delete the folder `~/Library/Application Support/Dragon`
+    - Restart Dragon Dictate
 - Navigate to the synchronization page
   - [http://commando:5000/updates](http://commando:5000/updates)
   - Follow the directions and run the command check
@@ -61,5 +69,3 @@ Upgrading from pre-0.5 to v0.5 will take some time so make sure not to try to pe
 - After changing that many commands, Dragon's recognition may suffer. It is a good idea after upgrading all the commands, to create a new dragon profile, and redo the initial voice training.
   - Whenever you create a new profile, follow the directions [here](https://github.com/VoiceCode/docs/wiki/Configuring-Dragon-Dictate) to get the profile set up right
 - Perform vocab training: [instructions here](https://github.com/VoiceCode/docs/wiki/Training-Vocabulary)
-- Update your user settings to use the new API ([check out the new settings page here](https://github.com/VoiceCode/docs/wiki/VoiceCode-Settings))
-- Update your user commands to use the new API ([how to add commands](https://github.com/VoiceCode/docs/wiki/Adding-Your-Own-Commands) and [how to override defaults](https://github.com/VoiceCode/docs/wiki/Overriding-Default-Commands))
