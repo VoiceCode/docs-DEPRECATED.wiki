@@ -18,6 +18,10 @@ Next, notice the checkbox to the right of each command name. To enable a command
 
 At any time, you can come here to find new commands and enable them. Or if there is a command you no longer use, you can disable it.
 
+### Recommended Commands
+
+An initial set of commands have been grouped with the tag "recommended". If you want a quick start, simply click on that tag then click 'toggle all' to get a good "out-of-the-box" command set enabled. This default set contains most of the important basic commands, however you will still want to look through the rest of the commands and enable other commands as you need them.
+
 ### Modifier Commands
 
 From the commands page, if you click on the tag "modifiers", you will see the page is different from most of the other command pages.
