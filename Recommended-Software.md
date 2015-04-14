@@ -10,4 +10,4 @@
   - There's some set up for iTerm2 that makes it work great with VoiceCode. This is just to get the standard cursor movement and deletion keys working the same in iTerm as they do everywhere else on the computer.
   - See the [iTerm2 setup instructions here](https://github.com/VoiceCode/docs/wiki/iTerm2-Setup-instructions)
 - [ShortCat](https://shortcatapp.com)
-  - allows allows you to click on any text on the screen without a mouse
+  - allows allows you to click on text and buttons on the screen without a mouse
