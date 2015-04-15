@@ -20,4 +20,4 @@ A great option is the **Kinesis Advantage Contoured Keyboard Programmable Foot S
 
 http://www.thehumansolution.com/kinesis-advantage-contoured-keyboard-programmable-foot-switch.html
 
-It is very sturdy and allows you to arrest the weight of your foot on the pedals without accidentally triggering clicks.
+It is very sturdy and allows you to rest the weight of your foot on the pedals without accidentally triggering clicks.
