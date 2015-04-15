@@ -37,6 +37,14 @@ Settings.extend "websites",
   "another example": "https://www.anotherexample.com"
 ```
 
+## Default Browser
+
+Commands that open websites directly will use your system default browser. For other commands a default needs to be set as follows. For example, the "webseek" command switches to your browser and opens a new tab. It will fall back to Safari if no preference is set.
+
+```coffeescript
+Settings.defaultBrowser or "Google Chrome"
+```
+
 ## Applications
 
 A list of your commonly used applications
