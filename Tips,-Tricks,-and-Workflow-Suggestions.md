@@ -4,7 +4,7 @@ You can use the `fox` command to switch to any application easily, however for y
 
 Here is an example which would go in your `~/voicecode/commando/user/commands.coffee` file
 
-```
+```coffeescript
 myApplications =
   chromie: "Google Chrome"
   subbit: "Sublime Text"
