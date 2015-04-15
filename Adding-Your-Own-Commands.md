@@ -180,6 +180,11 @@ The available API is made available on the "this" object from within the functio
 @getClipboard() # returns the current text stored in the clipboard
 
 @getScreenInfo() # returns screen dimensions and relevant info
+
+@canDetermineSelections() # determines if the current application allows us to know if text is selected or not
+
+@getSelectedText() # returns the currently selected text from the foreground application
+
 ```
 
 ### Key Names
