@@ -49,5 +49,5 @@
   - Conflicting Vocab Words
   - Dragon Dictate commands vs. VoiceCode commands
 - [Recommended Software](https://github.com/VoiceCode/docs/wiki/Recommended-Software)
-- [Tips, Tricks, and Workflow Suggestions]
+- [Tips, Tricks, and Workflow Suggestions](https://github.com/VoiceCode/docs/wiki/Tips,-Tricks,-and-Workflow-Suggestions)
 - [Getting Help / Giving Feedback](https://github.com/VoiceCode/docs/wiki/Getting-Help---Giving-Feedback)
