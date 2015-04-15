@@ -25,3 +25,19 @@ _.each myApplications, (value, key) ->
 ```
 
 Notice that you can name these whatever you like. Just try to make them short, not conflict with other words you need to use, and easy for you to remember.
+
+### Adding a command to show the web inspector in Chrome
+
+```coffeescript
+Commands.create "browser-inspector",
+  kind: "action"
+  description: "show web inspector"
+  tags: ["user"]
+  grammarType: "individual"
+  triggerPhrase: "inspector"
+  triggerScope: "Google Chrome"
+  action: ->
+    @rightClick()
+    @string "inspect"
+    @key "Return"
+```
