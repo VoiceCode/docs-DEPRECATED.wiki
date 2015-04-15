@@ -51,4 +51,5 @@
 - [Recommended Software](https://github.com/VoiceCode/docs/wiki/Recommended-Software)
 - [Tips, Tricks, and Workflow Suggestions](https://github.com/VoiceCode/docs/wiki/Tips,-Tricks,-and-Workflow-Suggestions)
 - [SmartNav Setup (optional)](https://github.com/VoiceCode/docs/wiki/SmartNav-Recommendations)
+- [Foot Clicking](https://github.com/VoiceCode/docs/wiki/Foot-Clicking)
 - [Getting Help / Giving Feedback](https://github.com/VoiceCode/docs/wiki/Getting-Help---Giving-Feedback)
