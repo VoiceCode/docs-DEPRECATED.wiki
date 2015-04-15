@@ -41,3 +41,14 @@ Commands.create "browser-inspector",
     @string "inspect"
     @key "Return"
 ```
+
+### Trigger a VoiceCode action with a keyboard shortcut
+
+All that needs to happen to trigger a VoiceCode action is the following shell script needs to be invoked:
+
+`echo -e "some command or phrase" | nc -U /tmp/voicecode.sock`
+
+#### Ways to trigger this
+
+- Create an 'Automator' action and assign it to a keyboard shortcut.
+- Use BetterTouchTool, choose a keyboard shortcut or other trigger, and make the action a 'run shell script' action.
