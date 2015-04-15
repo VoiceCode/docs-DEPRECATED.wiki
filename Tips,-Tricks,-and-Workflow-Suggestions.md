@@ -52,3 +52,9 @@ All that needs to happen to trigger a VoiceCode action is the following shell sc
 
 - Create an 'Automator' action and assign it to a keyboard shortcut.
 - Use BetterTouchTool, choose a keyboard shortcut or other trigger, and make the action a 'run shell script' action.
+
+#### Example
+
+As an example, you may want to create a keyboard shortcut to "repeat" the last VoiceCode command phrase:
+
+`echo -e "creek" | nc -U /tmp/voicecode.sock`
