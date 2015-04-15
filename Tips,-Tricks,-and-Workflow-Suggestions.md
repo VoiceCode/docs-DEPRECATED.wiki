@@ -24,4 +24,4 @@ _.each myApplications, (value, key) ->
 
 ```
 
-Notice that you can name these what are you like. Just try to make them short, not conflict with other words you need to use, and easy for you to remember.
+Notice that you can name these whatever you like. Just try to make them short, not conflict with other words you need to use, and easy for you to remember.
