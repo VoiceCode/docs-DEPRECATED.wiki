@@ -1,6 +1,6 @@
 VoiceCode works great with a hands-free mouse such as the SmartNav. If you can use a regular mouse with no pain, there is no reason to go completely hands-free (unless you just really want to)
 
-The best place to purchase the smartnav is: http://www.rjcooper.com/smartnav/index.html
+The best place to purchase the SmartNav is: http://www.rjcooper.com/smartnav/index.html
 
 The one you want is: **HMEGX-11-USB EG for Mac OS X (SmartNav EG w/switch clicking) - $499**
 
