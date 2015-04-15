@@ -1,4 +1,4 @@
-### Add Shortcuts To Your Most Commonly Used Application
+### Add Shortcuts To Your Most Commonly Used Applications
 
 You can use the `fox` command to switch to any application easily, however for your top 5 or 10 most used applications, it is a good idea to add dedicated commands to switch to them.
 
