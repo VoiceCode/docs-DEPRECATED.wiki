@@ -1,0 +1,25 @@
+### Add Shortcuts To Your Most Commonly Used Application
+
+You can use the `fox` command to switch to any application easily, however for your top 5 or 10 most used applications, it is a good idea to add dedicated commands to switch to them.
+
+Here is an example which would go in your `~/voicecode/commando/user/commands.coffee` file
+
+```
+myApplications =
+  chromie: "Google Chrome"
+  subbit: "Sublime Text"
+  skippy: "Skype"
+  turmit: "iTerm"
+  maylap: "Mail"
+  faindor: "Path Finder"
+
+_.each myApplications, (value, key) ->
+  Commands.create key,
+    kind: "action"
+    description: "open #{value}"
+    tags: ["user"]
+    grammarType: "individual"
+    action: ->
+      @openApplication value
+
+```
