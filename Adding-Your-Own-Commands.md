@@ -183,6 +183,8 @@ The available API is made available on the "this" object from within the functio
 
 @canDetermineSelections() # determines if the current application allows us to know if text is selected or not
 
+@isTextSelected() # determines if there is currently a text selection on the screen in the foreground application
+
 @getSelectedText() # returns the currently selected text from the foreground application
 
 ```
