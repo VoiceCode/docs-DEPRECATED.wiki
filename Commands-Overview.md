@@ -35,7 +35,7 @@ These are:
 
 ```coffeescript
 1: wink
-2: chew
+2: soup
 3: trace
 4: quarr
 5: fypes
