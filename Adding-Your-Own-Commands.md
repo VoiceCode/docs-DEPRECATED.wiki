@@ -159,7 +159,7 @@ The available API is made available on the "this" object from within the functio
 
 @openMenuBarItem('item name')
 
-# @openMenuBarPath(['file', 'share', 'messages']) # not quite finished
+@openMenuBarPath(['file', 'share', 'messages']) # for clicking items nested in menus / submenus
 
 @openApplication('App Name')
 
