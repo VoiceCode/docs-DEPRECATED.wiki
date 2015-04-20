@@ -15,7 +15,7 @@ Settings =
         dragonGlobalName: "Global"
 ```
 
-If you have your operating system set in a different language or are using a different language version of Dragon Dictate, these are the settings he would need to change. Here is an example:
+If you have your operating system set in a different language or are using a different language version of Dragon Dictate, these are the settings you would need to change. Here is an example:
 
 ```coffeescript
 Settings.locale = "de"
