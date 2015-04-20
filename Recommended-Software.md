@@ -1,6 +1,7 @@
 - [Path Finder](http://www.cocoatech.com/pathfinder/) (instead of Finder)
 - [Sublime Text](http://www.sublimetext.com)
-  - There are many additional sublime-specific commands that I use - I will be adding these to the 'Sublime Text' command module soon.
+  - There are additional sublime-specific commands
+  - [SublimeText Setup info](https://github.com/VoiceCode/docs/wiki/Sublime-Text-Setup)
 - [Alfred](http://www.alfredapp.com)
   - Application launcher and other utilities like a calculator
   - The command “launcher”, expects either alfred or spotlight to launch from a key combo: “option + space”
