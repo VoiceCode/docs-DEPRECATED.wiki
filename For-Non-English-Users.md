@@ -26,7 +26,7 @@ Settings.extend "localeSettings",
   de:
     dragonApplicationName: "Dragon Dictate Deutsch"
     dragonCommandsWindowName: "Befehle"
-    dragonSaveButtonName: "Speichern"
+    dragonSaveButtonName: "Sichern"
     dragonGlobalName: "Global"
 ```
 
