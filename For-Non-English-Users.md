@@ -24,10 +24,10 @@ Settings.locale = "de"
 
 Settings.extend "localeSettings",
   de:
-    dragonApplicationName: "Dragon Dictate Deutsche"
+    dragonApplicationName: "Dragon Dictate Deutsch"
     dragonCommandsWindowName: "Befehle"
     dragonSaveButtonName: "Speichern"
-    dragonGlobalName: "Weltweit"
+    dragonGlobalName: "Global"
 ```
 
 If you customize this for your language, please send the settings you change to ben@voicecode.io so they can be incorporated into the defaults for future users of the same language.
