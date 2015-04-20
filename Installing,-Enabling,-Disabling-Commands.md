@@ -53,3 +53,7 @@ After it shows the results of the initial check, click on the buttons presented 
 It may take quite a while to perform the initial synchronization (especially if you are upgrading from an earlier version of VoiceCode). Make sure you set aside time where your computer will not be needed or bothered while it is working. It is using UI automation so it cannot be done in the background.
 
 TIP: After adding or removing a large number of commands, sometimes the Dragon profile starts behaving strangely or recognition accuracy plummets. If this happens, make a new Dragon profile after the command synchronization, and reperform Dragon's voice training. This will fix the issue.
+
+### Scopes
+
+Dragon Dictate supports "application scopes" for commands, and the default scope is "Global". For other scopes such as "iTerm", "Google Chrome", etc. - They need to be manually created on Dragon's Commands page. If you are adding application-specific commands or wanting to use certain built-in application-specific commands, make sure the corresponding "scope" is already created in Dragon Dictate. Furthermore, sometimes Dragon fails to communicate necessary info about "scopes" which contain no commands yet. If the automatic synchronization is not working for a certain scope and that scope is empty (contains no commands), simply add any command to that scope using Dragon's interface.
