@@ -19,3 +19,14 @@ https://www.meteor.com/install
 Unzip the file you received and place it in your home directory. Make sure it is located at:
 
     ~/voicecode
+
+### Enable Assistive Access
+
+VoiceCode needs to run scripts on your behalf and must be given permission. Since VoiceCode is started from the command line, the application that needs privileges is whichever terminal application you use to start VoiceCode - most likely "Terminal", or "iTerm".
+
+- Open System Preferences
+- Click on "Security & Privacy"
+- Click on the "Privacy" tab
+- Click on the "Accessibility" item
+- Click the "plus" button
+- Choose your chosen terminal application (iTerm, or Terminal)
