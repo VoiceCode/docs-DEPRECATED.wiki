@@ -56,4 +56,6 @@ TIP: After adding or removing a large number of commands, sometimes the Dragon p
 
 ### Scopes
 
-Dragon Dictate supports "application scopes" for commands, and the default scope is "Global". For other scopes such as "iTerm", "Google Chrome", etc. - They need to be manually created on Dragon's Commands page. If you are adding application-specific commands or wanting to use certain built-in application-specific commands, make sure the corresponding "scope" is already created in Dragon Dictate. Furthermore, sometimes Dragon fails to communicate necessary info about "scopes" which contain no commands yet. If the automatic synchronization is not working for a certain scope and that scope is empty (contains no commands), simply add any command to that scope using Dragon's interface.
+Dragon Dictate supports "application scopes" for commands, and the default scope is "Global". For other scopes such as "iTerm", "Google Chrome", etc. - They need to be manually created on Dragon's Commands page. 
+
+If you are adding application-specific commands or wanting to use certain built-in application-specific commands, make sure the corresponding "scope" is already created in Dragon Dictate. Furthermore, sometimes Dragon fails to communicate necessary info about "scopes" which contain no commands yet. If the automatic synchronization is not working for a certain scope and that scope is empty (contains no commands), simply add any command to that scope using Dragon's interface - and then retry the auto-synchronization.
