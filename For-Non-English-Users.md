@@ -27,3 +27,5 @@ Settings.extend "localeSettings",
     dragonSaveButtonName: "Speichern"
     dragonGlobalName: "Weltweit"
 ```
+
+If you customize this for your language, please send the settings you change to ben@voicecode.io so they can be incorporated into the defaults for future users of the same language.
