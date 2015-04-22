@@ -1,4 +1,4 @@
-Often times very short and "non-distinct" words such as `nil`, `null`, are hard to get recognized correctly. The best way to get these words recognized easily is to create your own slightly modified version of them. In VoiceCode there are a few ways to go about this:
+Often times very short and "non-distinct" words such as `nil`, `null`, or `git` are hard to get recognized correctly. The best way to get these words recognized easily is to create your own slightly modified version of them. In VoiceCode there are a few ways to go about this:
 
 ### Add a vocab word to Dragon Dictate
 
