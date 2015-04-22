@@ -5,3 +5,9 @@ Often times very short and "non-distinct" words such as `nil`, `null`, are hard 
 A great option is to create a new word in Dragon's vocab registry, with a pronunciation that is more distinct than the original word - but the spelling will still be the same.
 
 For example, with the word `nil`, you could add a vocab word with a pronunciation of `nilly` and a spelling of `nil`. This way you will say `nilly` but the text `nil` will be what is actually sent to VoiceCode for processing.
+
+Using this approach, the new word will be treated like any other regular english word.
+
+### Add a command to VoiceCode
+
+Another option is to actually have a command to VoiceCode. More details shortly...
