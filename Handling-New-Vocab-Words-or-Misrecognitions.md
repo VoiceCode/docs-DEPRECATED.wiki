@@ -8,6 +8,10 @@ For example, with the word `nil`, you could add a vocab word with a pronunciatio
 
 Using this approach, the new word will be treated like any other regular english word.
 
+Here is a screenshot showing how to do this in Dragon. Simply open the drop-down menu `Tools > Vocabulary Editor`, then add new vocab word, and do something similar to the image shown.
+
+![](https://github.com/VoiceCode/docs/blob/master/images/general_terms.png)
+
 ### Add a command to VoiceCode
 
 Another option is to actually have a command to VoiceCode. More details shortly...
