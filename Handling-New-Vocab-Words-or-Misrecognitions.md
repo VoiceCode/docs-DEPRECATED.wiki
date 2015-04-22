@@ -1,0 +1,7 @@
+Often times very short and "non-distinct" words such as `nil`, `null`, are hard to get recognized correctly. The best way to get these words recognized easily is to create your own slightly modified version of them. In VoiceCode there are a few ways to go about this:
+
+### Add a vocab word to Dragon Dictate
+
+A great option is to create a new word in Dragon's vocab registry, with a pronunciation that is more distinct than the original word - but the spelling will still be the same.
+
+For example, with the word `nil`, you could add a vocab word with a pronunciation of `nilly` and a spelling of `nil`. This way you will say `nilly` but the text `nil` will be what is actually sent to VoiceCode for processing.
