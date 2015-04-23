@@ -58,4 +58,8 @@ TIP: After adding or removing a large number of commands, sometimes the Dragon p
 
 Dragon Dictate supports "application scopes" for commands, and the default scope is "Global". For other scopes such as "iTerm", "Google Chrome", etc. - They need to be manually created on Dragon's Commands page. 
 
+To create a "scope", launch Dragon Dictate, open the "commands" window, and look at the list on the left hand side of the window. Press the "+" sign under the list of application contexts, then choose an application such as "iTerm", "Google Chrome", or whichever application you are trying to enable commands for.
+
+Additionally, VoiceCode needs to get feedback from Dragon Dictate about which commands have been created in each application scope. Unfortunately, Dragon only sends info about a scope if there is at least one command created in that scope. So when creating a new application context (scope), also create a single command by clicking the "+" button. Then, after VoiceCode creates its commands, you can delete the the dummy command you just created.
+
 If you are adding application-specific commands or wanting to use certain built-in application-specific commands, make sure the corresponding "scope" is already created in Dragon Dictate. Furthermore, sometimes Dragon fails to communicate necessary info about "scopes" which contain no commands yet. If the automatic synchronization is not working for a certain scope and that scope is empty (contains no commands), simply add any command to that scope using Dragon's interface - and then retry the auto-synchronization.
