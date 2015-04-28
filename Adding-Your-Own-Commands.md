@@ -155,6 +155,8 @@ The available API is made available on the "this" object from within the functio
 
 @scrollRight(distance)
 
+@runCommand("commandName", simulatedInput) # runs another command as if it was spoken
+
 @applescript('some applescript to execute')
 
 @openMenuBarItem('item name')
