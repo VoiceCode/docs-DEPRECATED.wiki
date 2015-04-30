@@ -105,6 +105,7 @@ Settings.extend "dragonContexts", [
   "iTerm"
   "Xcode"
   "Terminal"
+  "Atom"
 ]
 ```
 
