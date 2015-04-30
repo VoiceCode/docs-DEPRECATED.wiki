@@ -96,10 +96,16 @@ Since for the time being, Dragon Dictate is the best method for converting your 
 
 VoiceCode needs to know which applications you want to to have application-specific commands for.
 
-By default, it has a "Global" trigger-context, and an "iTerm" trigger-context. To add more, simply do the following:
+By default, it has a "Global" trigger-context. To add more, simply do the following:
 
 ```coffeescript
-CommandoSettings.dragonContexts.push "Google Chrome"
+Settings.extend "dragonContexts", [
+  "Sublime Text"
+  "Google Chrome"
+  "iTerm"
+  "Xcode"
+  "Terminal"
+]
 ```
 
 You must also create the corresponding application context **in Dragon Dictate** (see image below)
