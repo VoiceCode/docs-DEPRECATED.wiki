@@ -133,7 +133,7 @@ Commands.create "browser-inspector",
 
 I do not want this command to be available anywhere but Google Chrome, and furthermore I do not want it to be "chain-able" or "nest-able" - because I cannot think of a situation where this command would appear inside a command phrase... It would always be the first element of the phrase. To achieve these restrictions, the `name` of the command is set to something that is "unspeakable" so that it could never be accidentally triggered in the middle of a phrase. Then, it is given a `triggerPhrase` of 'inspector'. This is what must be spoken **as the first utterance in a phrase** in order to trigger the command. Finally, the 'triggerScope' is set to 'Google Chrome', so the command can only be triggered from this application.
 
-Here is an example of a "go-to-line" command that works differently in several IDE's. It takes a number as an argument and positions the cursor on that line number in the current file.
+Here is an example of a "go-to-line" command that works differently in several IDE's. It takes a number as an argument and positions the cursor on that line number in the current file. If no line number argument is spoken, it just opens the relevant "go-to-line" dialogue if available in the IDE.
 
 ```coffeescript
 Commands.create
