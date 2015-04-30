@@ -90,7 +90,7 @@ Once the core commands are all set up to work the same in each popular IDE, when
 
 ## Dragon Trigger Context (Application-Specific)
 
-Some commands need to operate differently in different applications or contexts. However, other commands are very specific and only used within a *single* application. An example might be a command such as "Show All Tabs" in the Safari browser. Suppose Safari is the only browser which has this feature; you would want this command to be 'trigger-able' only in Safari - as it would have no meaning in other applications.
+Some commands need to operate differently in different applications or contexts. However, other commands are very specific and only used within a *single* application or possibly *several* applications but not "globally". An example might be a command such as "Show All Tabs" in the Safari browser. Suppose Safari is the only browser which has this feature; you would want this command to be 'trigger-able' only in Safari - as it would have no meaning in other applications.
 
 Since for the time being, Dragon Dictate is the best method for converting your words to text and sending them to VoiceCode, things are currently setup around how Dragon handles application contexts.
 
