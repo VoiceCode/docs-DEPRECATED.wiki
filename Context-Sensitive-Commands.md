@@ -118,7 +118,7 @@ Once application-contexts are defined like this, any command can be assigned to 
 The following is a custom command I made to open the browser inspector for the element my mouse is hovering over on a page in Google Chrome.
 
 ```coffeescript
-Commands.mapping["browser-inspector"] = 
+Commands.create "browser-inspector",
   kind: "action"
   description: "show web inspector"
   tags: ["user"]
@@ -132,3 +132,33 @@ Commands.mapping["browser-inspector"] =
 ```
 
 I do not want this command to be available anywhere but Google Chrome, and furthermore I do not want it to be "chain-able" or "nest-able" - because I cannot think of a situation where this command would appear inside a command phrase... It would always be the first element of the phrase. To achieve these restrictions, the `name` of the command is set to something that is "unspeakable" so that it could never be accidentally triggered in the middle of a phrase. Then, it is given a `triggerPhrase` of 'inspector'. This is what must be spoken **as the first utterance in a phrase** in order to trigger the command. Finally, the 'triggerScope' is set to 'Google Chrome', so the command can only be triggered from this application.
+
+Here is an example of a "go-to-line" command that works differently in several IDE's. It takes a number as an argument and positions the cursor on that line number in the current file.
+
+```coffeescript
+Commands.create
+  "spring":
+    kind: "action"
+    grammarType: "numberCapture"
+    description: "go to line number."
+    triggerScopes: ["Sublime Text", "Xcode", "Atom"]
+    action: (input) ->
+      switch @currentApplication()
+        when "Sublime Text"
+          if input
+            @exec "subl --command 'goto_line {\"line\": #{input}}'"
+          else
+            @key "G", ['control']
+        when "Atom"
+          @key "G", ['control']
+          if input
+            @string input
+            @key "Return"
+        when "Xcode"
+          @key "L", ['command']
+          if input?
+            @delay 200
+            @string input
+            @delay 100
+            @key "Return"
+```
