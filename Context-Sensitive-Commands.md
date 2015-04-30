@@ -124,7 +124,7 @@ Commands.mapping["browser-inspector"] =
   tags: ["user"]
   grammarType: "individual"
   triggerPhrase: "inspector"
-  triggerScope: "Google Chrome"
+  triggerScopes: ["Google Chrome"]
   action: ->
     @rightClick()
     @string "inspect"
