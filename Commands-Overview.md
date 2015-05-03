@@ -43,7 +43,7 @@ These are:
 
 To repeat something more than five times you use the special word: `repple [X]` where [X] is any positive integer. So, `shock repple fifty` would press `Return` fifty times.
 
-So to press the `Return` key twice you would say `shock chew`, or three times would be `shock trace`. Or to insert four spaces would be `skoosh quarr`, or to write `#bbbccc` would be `pounder brov trace char trace`
+So to press the `Return` key twice you would say `shock soup`, or three times would be `shock trace`. Or to insert four spaces would be `skoosh quarr`, or to write `#bbbccc` would be `pounder brov trace char trace`
 
 Additionally, each of these commands can operate on their own. For example if you said "shock" it will press the `Return` key. After a pause, if you say `trace` it will press `Return` three more times. Whatever command was used most recently will be repeated by any of the repetition commands. 
 
