@@ -45,6 +45,10 @@
   - System Preferences
 - Integrations
   - [Alfred Workflows](https://github.com/VoiceCode/docs/wiki/Alfred-Workflows)
+- IDE Integrations
+  - [Atom.io](https://atom.io/packages/voicecode)
+  - Sublime Text
+  - Xcode
 - [Miscellaneous Tips](https://github.com/VoiceCode/docs/wiki/Miscellaneous-Tips)
   - Dictation Mode vs Command Mode
   - Two vs. To, For vs. Four
