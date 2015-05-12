@@ -1,6 +1,6 @@
 This version brings some fairly major changes.
 
-### Continuous versus non-continuous
+## Continuous versus non-continuous
 
 The grammar now has a concept of "continuous" and "non-continuous" commands. Continuous means that the command can be chained in a phrase. "Non-Continuous" means that the command can only trigger if it is the first element in a phrase - but other continuous commands can still follow a non-continuous command.
 
@@ -21,7 +21,27 @@ Commands.create
 
 You want to make a command "non-continuous" when its name is something that you would like to be able to still speak in other places without accidentally triggering the command. In other words, when the command name is not a "nonsense-word" and it is an english phrase or word that you would still like to use in other places, make the command `continuous: false`
 
-### Catch-All Command + Growl
+#### What to change
+
+In your user-commands file if you had any commands which defined a "triggerPhrase", you should change them so that the actual command name is the previous triggerPhrase, then delete the triggerPhrase, and set continuous to false.
+
+## Catch-All Command + Growl
 
 A very exciting new command "vc-catch-all" has been introduced, and when combined with a hack using the program "Growl" we can now have a "catch-all" command in Dragon Dictate so that any text spoken can be sent to voicecode. Previously only phrases that started with a "command word" could be sent to voicecode. This means you no longer have to prefix individual words with a command such as "shin". Coincidentally, this hack also makes VoiceCode finally work correctly with IntelliJ programs such as WebStorm.
+
+#### How to enable
+
+- First create the new command by going to the synchronization page and checking for updates
+- Install Growl [http://growl.info](http://growl.info)
+- Copy the file located at `~/voicecode/integrations/growl/voicecode.scpt` to `~/Library/Application\ Scripts/com.Growl.GrowlHelperApp`
+- Open Growl preferences
+- ... still writing this part, with screenshots
+
+## Number Parsing Changes
+
+As a side effect of the growl integration, numbers need to be handled differently by the VoiceCode grammar. Change your formatting settings [as found here]()
+
+## New Commands
+
+There are lots of new commands - you can look through the commands page to find commands that may be useful in your workflows.
 
