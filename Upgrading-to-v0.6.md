@@ -34,14 +34,32 @@ A very exciting new command "vc-catch-all" has been introduced, and when combine
 - First create the new command by going to the synchronization page and checking for updates
 - Install Growl [http://growl.info](http://growl.info)
 - Copy the file located at `~/voicecode/integrations/growl/voicecode.scpt` to `~/Library/Application\ Scripts/com.Growl.GrowlHelperApp`
-- Open Growl preferences
-- ... still writing this part, with screenshots
+
+##### Open Growl preferences
+##### Go to the "displays" section and add a new configuration as shown below:
+
+In the drop-down list choose the item "ScriptAction"
+
+![](https://github.com/VoiceCode/docs/blob/master/images/growl1.png)
+
+##### Next click on the new configuration you added, then choose the "voicecode.scpt" script as its action (shown below)
+
+![](https://github.com/VoiceCode/docs/blob/master/images/growl2.png)
+
+It will end up looking like this:
+
+![](https://github.com/VoiceCode/docs/blob/master/images/growl3.png)
+
+##### Next, go to the "applications" section, and configure that action to execute whenever Dragon Dictate sends a notification to growl. (shown below)
+
+![](https://github.com/VoiceCode/docs/blob/master/images/growl4.png)
+
+Once you do that, and the vc-catch-all command has been installed, any text you speak will get transferred over to VoiceCode - even if it doesn't start with a command word!
 
 ## Number Parsing Changes
 
-As a side effect of the growl integration, numbers need to be handled differently by the VoiceCode grammar. Change your formatting settings [as found here]()
+As a side effect of the growl integration, numbers need to be handled differently by the VoiceCode grammar. Change your formatting settings [as found here](https://github.com/VoiceCode/docs/wiki/Configuring-Dragon-Dictate)
 
 ## New Commands
 
 There are lots of new commands - you can look through the commands page to find commands that may be useful in your workflows.
-
