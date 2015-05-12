@@ -27,7 +27,7 @@ In your user-commands file if you had any commands which defined a "triggerPhras
 
 ## Catch-All Command + Growl
 
-A very exciting new command "vc-catch-all" has been introduced, and when combined with a hack using the program "Growl" we can now have a "catch-all" command in Dragon Dictate so that any text spoken can be sent to VoiceCode. Previously only phrases that started with a "command word" could be sent to voicecode. This means you no longer have to prefix individual words with a command such as "shin". Coincidentally, this hack also makes VoiceCode finally work correctly with IntelliJ programs such as WebStorm.
+A very exciting new command "vc-catch-all" has been introduced, and when combined with a hack using the program "Growl" we can now have a "catch-all" command in Dragon Dictate so that any text spoken can be sent to VoiceCode. Previously only phrases that started with a "command word" could be sent to VoiceCode. This means you no longer have to prefix individual words with a command such as "shin". Coincidentally, this hack also makes VoiceCode finally work correctly with IntelliJ programs such as WebStorm.
 
 #### How to enable
 
