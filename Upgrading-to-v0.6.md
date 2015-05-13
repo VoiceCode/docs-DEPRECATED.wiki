@@ -58,7 +58,7 @@ Once you do that, and the vc-catch-all command has been installed, any text you 
 
 ## Number Parsing Changes
 
-As a side effect of the growl integration, numbers need to be handled differently by the VoiceCode grammar. Change your formatting settings [as found here](https://github.com/VoiceCode/docs/wiki/Configuring-Dragon-Dictate)
+As a side effect of the growl integration, numbers need to be handled differently by the VoiceCode grammar. MAKE SURE TO **Change your formatting settings** [as found here](https://github.com/VoiceCode/docs/wiki/Configuring-Dragon-Dictate)
 
 ## New Commands
 
