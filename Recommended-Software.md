@@ -1,4 +1,7 @@
 - [Path Finder](http://www.cocoatech.com/pathfinder/) (instead of Finder)
+- [Atom.io](http://www.atom.io)
+  - There are additional atom-specific commands
+  - [Setup info](https://atom.io/packages/voicecode)
 - [Sublime Text](http://www.sublimetext.com)
   - There are additional sublime-specific commands
   - [SublimeText Setup info](https://github.com/VoiceCode/docs/wiki/Sublime-Text-Setup)
