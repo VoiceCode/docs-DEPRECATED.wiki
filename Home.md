@@ -43,6 +43,7 @@
   - Menu Item Aliases
   - Preset Window Positions
   - System Preferences
+- [Setting Up Growl (for catch all command)](https://github.com/VoiceCode/docs/wiki/Setting-Up-Growl-(for-catch-all-command))
 - Integrations
   - [Alfred Workflows](https://github.com/VoiceCode/docs/wiki/Alfred-Workflows)
 - IDE Integrations
