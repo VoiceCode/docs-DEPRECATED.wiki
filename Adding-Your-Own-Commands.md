@@ -100,6 +100,10 @@ The available grammar types are:
 - oneArgument
   - Will capture the next word, number, or symbol and provide it as an argument to the command as a string or number
 
+### Continuous
+
+The parameter `continuous` determines whether the command can be chained in a phrase. All commands are continuous by default. To make a command non-continuous, set `continuous: false` in the command definition. You usually want to do this if the command name is regular "prose", such as a command named: "send message". You would not want to accidentally trigger this command when you are trying to type the text "press this button to send message" - so you set `continuous` to `false`
+
 ### Description
 
 The description is just for reference, it shows up on the commands page to make it easier to see what each command does
