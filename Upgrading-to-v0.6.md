@@ -63,3 +63,9 @@ As a side effect of the growl integration, numbers need to be handled differentl
 ## New Commands
 
 There are lots of new commands - you can look through the commands page to find commands that may be useful in your workflows.
+
+## Issues?
+
+As always, if you have any issues with this update, just send an email to ben@voicecode.io
+
+p.s. There's lots of cool new features to come!
