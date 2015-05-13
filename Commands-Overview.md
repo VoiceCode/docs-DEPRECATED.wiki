@@ -149,3 +149,32 @@ Will press:
     command+option+9
 
 ## Combination or 'Contraction' Commands
+
+## Continuous versus non-continuous
+
+The grammar has a concept of "continuous" and "non-continuous" commands. Continuous means that the command can be chained in a phrase. "Non-Continuous" means that the command can only trigger if it is the first element in a phrase - but other continuous commands can still follow a non-continuous command.
+
+By default, all commands are "continuous".
+
+To designate a command as "non-continuous", simply set `continuous: false` in the command definition. As an example: 
+
+```coffeescript
+Commands.create
+  "new file":
+    triggerScopes: ["Atom"]
+    continuous: false
+    action: (input) ->
+      @runAtomCommand "trigger", "tree-view:add-file"
+```
+
+#### Rationale
+
+You want to make a command "non-continuous" when its name is something that you would like to be able to still speak in other places without accidentally triggering the command. In other words, when the command name is not a "nonsense-word" and it is an english phrase or word that you would still like to use in other places, make the command `continuous: false`
+
+#### Example
+
+**Continuous:**
+If I have a command named "new file", which is continuous - than when I say "create a new file", it will type the text: "create a", then it will run the command "new file"
+
+**Non-Continuous:**
+If the same command is made non-continuous, then saying "new file" will still trigger it, but saying "create a new file", will not trigger it - it will just type the text "create a new file"
