@@ -27,4 +27,6 @@ It will end up looking like this:
 
 ![](https://github.com/VoiceCode/docs/blob/master/images/growl4.png)
 
-Once you do that, and the vc-catch-all command has been installed, any text you speak will get transferred over to VoiceCode - even if it doesn't start with a specific command word! Additionally, don't forget that VoiceCode commands can still be nested inside a phrase that starts with a regular "non-command" word, so you could say "hello there skoopark" to insert the text "hello there", followed by a space, then followed by pasting the clipboard content.
+Once you do that, and the vc-catch-all command has been installed, any text you speak will get transferred over to VoiceCode - even if it doesn't start with a specific command word! 
+
+Additionally, don't forget that VoiceCode commands can still be nested inside a phrase that starts with a regular "non-command" word, so you could say "hello there skoopark" to insert the text "hello there", followed by a space, then followed by pasting the clipboard content.
