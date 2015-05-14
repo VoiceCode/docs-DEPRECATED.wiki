@@ -41,3 +41,7 @@ If there are no applications listed in this section, simply restart Dragon Dicta
 Once you do that, and the vc-catch-all command has been installed, any text you speak will get transferred over to VoiceCode - even if it doesn't start with a specific command word! 
 
 Additionally, don't forget that VoiceCode commands can still be nested inside a phrase that starts with a regular "non-command" word, so you could say "hello there skoopark" to insert the text "hello there", followed by a space, then followed by pasting the clipboard content.
+
+### Disabling
+
+If you installed this command, and want to "disable" it - so you can use regular "Dictation Mode", simply find the command called "Text" in Dragon Dictate's commands window - and uncheck its checkbox. Alternatively, you can find the command "vc-catch-all" on the VoiceCode commands page, then uncheck it's checkbox, then go to the synchronization page, and run the synchronization.
