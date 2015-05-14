@@ -2,11 +2,16 @@
 
 A very exciting new command "vc-catch-all" has been introduced, and when combined with a hack using the program "Growl" we can now have a "catch-all" command in Dragon Dictate so that any text spoken can be sent to VoiceCode. Previously only phrases that started with a "command word" could be sent to VoiceCode. This means you no longer have to prefix individual words with a command such as "shin". Coincidentally, this hack also makes VoiceCode finally work correctly with IntelliJ programs such as WebStorm.
 
+#### Should I use this?
+
+Some people will like this while others will not. By enabling this command it means everything you speak will be executed through VoiceCode - even if you are in "Dictation Mode" (the command can always be disabled though). The advantage you get by using this command is that when programming or just in general usage - the capitalization and spacing will always be predictable and explicitly defined - as opposed to relying on Dictation Mode to try to guess where spaces and capitalization should happen. Every time you speak a phrase, it will by default have no capitalization applied, and no leading space. You would then use the VoiceCode commands to apply the formatting your desire.
+
 #### How to enable
 
 - First make sure the command "vc-catch-all" has been created (it is under the "recommended", and "required" tags on the commands page)
 - Install Growl [http://growl.info](http://growl.info)
-- Copy the file located at `~/voicecode/integrations/growl/voicecode.scpt` to `~/Library/Application\ Scripts/com.Growl.GrowlHelperApp`
+- Check if this directory exists, and if not - create it: `~/Library/Application\ Scripts/com.Growl.GrowlHelperApp`
+- Copy the file located at `~/voicecode/integrations/growl/voicecode.scpt` to the directory you just created: `~/Library/Application\ Scripts/com.Growl.GrowlHelperApp`
 
 ##### Open Growl preferences
 ##### Go to the "displays" section and add a new configuration as shown below:
@@ -24,6 +29,8 @@ It will end up looking like this:
 ![](https://github.com/VoiceCode/docs/blob/master/images/growl3.png)
 
 ##### Next, go to the "applications" section, and configure that action to execute whenever Dragon Dictate sends a notification to growl. (shown below)
+
+If there are no applications listed in this section, simply restart Dragon Dictate - then it will show up.
 
 ![](https://github.com/VoiceCode/docs/blob/master/images/growl4.png)
 
