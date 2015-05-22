@@ -36,28 +36,4 @@ A good example would be in Sublime Text, the key combo to perform the action 'Sa
 
 ## Synchronizing Dragon Dictate
 
-Once you enable or disable commands in the VoiceCode interface, those changes need to be synchronized over to Dragon Dictate.
-
-Without performing the synchronization, VoiceCode will react properly to the changes, however Dragon will not know about them, and may not send the commands over to VoiceCode for processing.
-
-To perform the synchronization go to the synchronization page 
-
-[http://commando:5000/updates](http://commando:5000/updates)
-
-This page is mostly self-explanatory. First make sure Dragon is already running, then click the blue button: "Run Command Check".
-
-VoiceCode will then do some fancy behind the scenes AppleScript magic to see what changes need to be made to keep Dragon in sync with VoiceCode.
-
-After it shows the results of the initial check, click on the buttons presented to perform the synchronization.
-
-It may take quite a while to perform the initial synchronization (especially if you are upgrading from an earlier version of VoiceCode). Make sure you set aside time where your computer will not be needed or bothered while it is working. It is using UI automation so it cannot be done in the background.
-
-TIP: After adding or removing a large number of commands, sometimes the Dragon profile starts behaving strangely or recognition accuracy plummets. If this happens, make a new Dragon profile after the command synchronization, and reperform Dragon's voice training. This will fix the issue.
-
-### Scopes
-
-Dragon Dictate supports "application scopes" for commands, and the default scope is "Global". For other scopes such as "iTerm", "Google Chrome", etc. - They need to be manually created on Dragon's Commands page. 
-
-To create a "scope", launch Dragon Dictate, open the "commands" window, and look at the list on the left hand side of the window. Press the "+" sign under the list of application contexts, then choose an application such as "iTerm", "Google Chrome", or whichever application you are trying to enable commands for.
-
-Additionally, VoiceCode needs to get feedback from Dragon Dictate about which commands have been created in each application scope. Unfortunately, Dragon only sends info about a scope if there is at least one command created in that scope. So when creating a new application context (scope), also create a single command by clicking the "+" button, then click "save". Then, after VoiceCode creates its commands, you can delete the the dummy command you just created.
+Once you enable or disable commands in the VoiceCode interface, those changes are immediately synchronized to Dragon Dictate. However, for them to take effect you must quit and reopen Dragon Dictate. There is a built-in command: `"restart dragon"` to make it easier. This direct integration with Dragon Dictate is a new feature so if something is not working, check the log output from VoiceCode to see what the error is. If it is a more complicated error please email ben@voicecode.io with as many details as possible - or report it as an issue in the code repository.
