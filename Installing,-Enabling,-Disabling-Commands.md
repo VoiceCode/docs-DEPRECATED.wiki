@@ -36,4 +36,6 @@ A good example would be in Sublime Text, the key combo to perform the action 'Sa
 
 ## Synchronizing Dragon Dictate
 
-Once you enable or disable commands in the VoiceCode interface, those changes are immediately synchronized to Dragon Dictate. However, for them to take effect you must quit and reopen Dragon Dictate. There is a built-in command: `"restart dragon"` to make it easier. This direct integration with Dragon Dictate is a new feature so if something is not working, check the log output from VoiceCode to see what the error is. If it is a more complicated error please email ben@voicecode.io with as many details as possible - or report it as an issue in the code repository.
+Once you enable or disable commands in the VoiceCode interface, those changes are immediately synchronized to Dragon Dictate. However, for them to take effect you must quit and reopen Dragon Dictate. There is a recommended command: `"restart dragon"` that you can enable to make it easier to reload Dragon. 
+
+This direct integration with Dragon Dictate is a new feature so if something is not working, check the log output from VoiceCode to see what the error is. If it is a more complicated error please email ben@voicecode.io with as many details as possible - or report it as an issue in the code repository.
