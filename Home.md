@@ -63,4 +63,5 @@
   - Trigger a VoiceCode action with a keyboard shortcut
 - [SmartNav Setup (optional)](https://github.com/VoiceCode/docs/wiki/SmartNav-Recommendations)
 - [Foot Clicking](https://github.com/VoiceCode/docs/wiki/Foot-Clicking)
+- Microphones
 - [Getting Help / Giving Feedback](https://github.com/VoiceCode/docs/wiki/Getting-Help---Giving-Feedback)
