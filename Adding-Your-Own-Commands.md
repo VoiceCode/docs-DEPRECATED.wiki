@@ -85,6 +85,10 @@ The "kind" tells VoiceCode how to execute the command. There are currently 4 kin
 - combo
   - the command will reference a series of one or more other commands and perform those commands in sequence
 
+#### Default Value: "action"
+
+Since "action" is the most common command type, it does not need to be defined and the whole action parameter can be omitted.
+
 ### Grammar Type
 
 The "grammarType" parameter tells the parser how this command should fit in a phrase, and what types of arguments it should receive.
@@ -99,6 +103,10 @@ The available grammar types are:
   - does not capture any arguments, it just operates on its own.
 - oneArgument
   - Will capture the next word, number, or symbol and provide it as an argument to the command as a string or number
+
+#### Default Value: "individual"
+
+Since "individual" is the most common grammar type, it does not need to be defined and the whole grammarType parameter can be omitted.
 
 ### Continuous
 
