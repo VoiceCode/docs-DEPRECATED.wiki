@@ -11,11 +11,7 @@ You can configure any command to operate differently in different application co
 
 ```coffeescript
   "shackle":
-    kind: "action"
-    grammarType: "individual"
     description: "selects the entire line"
-    tags: ["selection"]
-    aliases: ["sheqel", "shikel"]
     action: ->
       if @currentApplication() is "Sublime Text"
         @key "L", ['command']
@@ -43,10 +39,7 @@ And here is an example of a command that changes its actions based on modal cont
 
 ```coffeescript
   "steffi":
-    kind: "action"
-    grammarType: "individual"
     description: "delete a partial word at a time"
-    tags: ["deleting"]
     action: ->
       if @mode is "emacs"
         @key "Delete", ["control"]
@@ -59,10 +52,7 @@ The different kinds of context can also be combined to give you very flexible co
 
 ```coffeescript
   "steffi":
-    kind: "action"
-    grammarType: "individual"
     description: "delete a partial word at a time"
-    tags: ["deleting"]
     action: ->
       current = @currentApplication()
       if current is "Sublime Text"
