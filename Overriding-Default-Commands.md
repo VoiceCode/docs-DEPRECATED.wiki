@@ -10,13 +10,13 @@ Sometimes you want to change the default commands to do something your own way. 
 CoffeeScript
 ```coffeescript
 Commands.override "dizzle", (input, original)  ->
-  @key "Y", ['command']
+  @key "Y", 'command'
 ```
 
 JavaScript
 ```javascript
 Commands.override("dizzle", function(input, original) {
-  this.key("Y", ['command']);
+  this.key("Y", 'command');
 });
 ```
 
@@ -49,7 +49,7 @@ Sometimes you want to *extend* an existing command. You could completely over-wr
 Commands.override "shackle", (input, original)  ->
   original.call(@)
   if @currentApplication() is "Mail"
-    @key "C", ['command']
+    @key "C", 'command'
 ```
 
 You can get as fancy as you want with these overrides so that VoiceCode gets tailored to your specific workflows and use-cases.
