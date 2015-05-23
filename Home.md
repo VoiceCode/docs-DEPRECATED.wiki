@@ -50,6 +50,7 @@
   - [Atom.io](https://atom.io/packages/voicecode)
   - Sublime Text
   - Xcode
+  - JetBrains (WebStorm, RubyMine, PhpStorm, etc) {experimental}
 - [Miscellaneous Tips](https://github.com/VoiceCode/docs/wiki/Miscellaneous-Tips)
   - Dictation Mode vs Command Mode
   - Two vs. To, For vs. Four
