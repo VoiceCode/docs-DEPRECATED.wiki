@@ -363,7 +363,7 @@ control
 
 **Example**
 
-    @Key "S", ['command', 'option]
+    @Key "S", 'command option'
 
 ## Choosing A Command Name
 
