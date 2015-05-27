@@ -30,7 +30,7 @@ z: zooch
 ```
 To insert a single letter you just speak the root, so to get the letter “m” you would just say “mowsh”, or “t” would be “teek”
 
-However, when mixed in with lots of other words it helps to increase transcription accuracy to add a suffix to each single letter to help it be more easily recognized.
+However, when mixed in with lots of other words it helps to increase recognition accuracy to add a suffix to each single letter to help it be more easily recognized.
 
 To make a single letter within the context of other words you add the suffix: “ling” to the root. So to get the letter “m” you would say “mowshling”, or “t” would be “teekling”. 
 
