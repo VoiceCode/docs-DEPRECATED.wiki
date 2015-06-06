@@ -21,7 +21,8 @@
 - [The Interpreter Page](https://github.com/VoiceCode/docs/wiki/The-interpreter-page)
 - [Phonetic Alphabet Reference](https://github.com/VoiceCode/docs/wiki/Phonetic-Alphabet-Reference)
 - Troubleshooting
-  - [Handling New Vocab Words or Misrecognitions](https://github.com/VoiceCode/docs/wiki/Handling-New-Vocab-Words-or-Misrecognitions)
+  - [Handling New Vocab Words or Misrecognitions](https://github.com/VoiceCode/docs/wiki/Handling-New-Vocab-Words-
+  - [Errors at startup](https://github.com/VoiceCode/docs/wiki/Errors-Starting-VoiceCode)
 - [Adding Your Own Commands](https://github.com/VoiceCode/docs/wiki/Adding-Your-Own-Commands)
 - [Overriding Default Commands](https://github.com/VoiceCode/docs/wiki/Overriding-Default-Commands)
 - [VoiceCode Settings](https://github.com/VoiceCode/docs/wiki/VoiceCode-Settings)
