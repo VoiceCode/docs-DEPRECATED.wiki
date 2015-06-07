@@ -38,8 +38,8 @@ However, when mixed in with lots of other words recognition accuracy is increase
 
 To make a single letter within the context of other words you add the suffix: “ling” to the root. So to get the letter “m” you would say “mowshling”, or “t” would be “teekling”. 
 
-To get two letters in a row you do not need the “ling”. So to get “tx”, you would say “teektrex”. Each of these root prefixes was painstakingly chosen to get reliable and conflict free results that are never ambiguous or mistaken for English words. For these root prefixes, reliability was emphasized over speed and ease of speaking.
+To get two letters in a row you do not need the “ling”. So to get “tx”, you would say “teek trex”. Each of these root prefixes was painstakingly chosen to get reliable and conflict free results that are never ambiguous or mistaken for English words. For these root prefixes, reliability was emphasized over speed and ease of speaking.
 
-To get 3 letters in a row you use a single letter followed by a 2 letter combo so to spell: “gif”, you would say “goof icefomp”. Don’t worry, after a little use these become very easy to memorize and spell with.
+To get 3 letters in a row you just speak all three letters in a row, so to say: “gif”, you would say “goof ice fomp”. Don’t worry, after a little use these become very easy to memorize and spell with.
 
 Check out a video demo of spelling with the phonetic alphabet here: https://youtu.be/Uv4fCSV9H7g
