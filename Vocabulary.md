@@ -10,3 +10,4 @@ When it comes to controlling your computer by voice, a very important part of th
 
 VoiceCode has baked in support for handling all these types of scenarios in an elegant way that is always customizable and easy. The most important part is to classify any misrecognitions so you know **how** they should be fixed - and sometimes there are multiple ways of fixing them. This page should help you learn how to classify vocabulary issues, and how best to fix them.
 
+...to be continued
