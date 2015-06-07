@@ -17,6 +17,7 @@
   - Synchronizing Dragon Dictate
 - [Commands Overview](https://github.com/VoiceCode/docs/wiki/Commands-Overview)
 - [Context Sensitive Commands](https://github.com/VoiceCode/docs/wiki/Context-Sensitive-Commands)
+- [Vocabulary](https://github.com/VoiceCode/docs/wiki/Vocabulary)
 - [Training Vocabulary](https://github.com/VoiceCode/docs/wiki/Training-Vocabulary)
 - [The Interpreter Page](https://github.com/VoiceCode/docs/wiki/The-interpreter-page)
 - [Phonetic Alphabet Reference](https://github.com/VoiceCode/docs/wiki/Phonetic-Alphabet-Reference)
