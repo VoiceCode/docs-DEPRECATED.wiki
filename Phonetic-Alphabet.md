@@ -1,6 +1,6 @@
 ### Make sure vocabulary is imported 
 
-First, make sure you have imported the phonetic alphabet vocabulary words into Dragon's Vocabulary Editor. The vocabulary files are all located in `~/voicecode/commando/user/*.xml`
+First, make sure you have imported the phonetic alphabet vocabulary words into Dragon's Vocabulary Editor. The vocabulary files are all located in `~/voicecode/commando/user/*.xml`. Furthermore, all the vocabulary files are auto-generated from your settings - if you change the name of a phonetic alphabet letter, it will be updated in these xml files. After any major changes, you should delete all vocabulary words from dragon, and reimport from these files.
 
 ### ROOTS:
 
