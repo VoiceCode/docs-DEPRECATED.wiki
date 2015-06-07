@@ -1,4 +1,6 @@
-### First, make sure you have imported the phonetic alphabet vocabulary words into Dragon's Vocabulary Editor. The vocabulary files are all located in ~/voicecode/commando/user/*.xml
+### Make sure vocabulary is imported 
+
+First, make sure you have imported the phonetic alphabet vocabulary words into Dragon's Vocabulary Editor. The vocabulary files are all located in ~/voicecode/commando/user/*.xml
 
 ### ROOTS:
 
