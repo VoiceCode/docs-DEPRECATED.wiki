@@ -40,6 +40,6 @@ To make a single letter within the context of other words you add the suffix: �
 
 To get two letters in a row you do not need the “ling”. So to get “tx”, you would say “teek trex”. Each of these root prefixes was painstakingly chosen to get reliable and conflict free results that are never ambiguous or mistaken for English words. For these root prefixes, reliability was emphasized over speed and ease of speaking.
 
-To get 3 letters in a row you just speak all three letters in a row, so to say: “gif”, you would say “goof ice fomp”. Don’t worry, after a little use these become very easy to memorize and spell with.
+To get three or more letters in a row you just speak all letters in a row, so to say: “gif”, you would say “goof ice fomp”. Don’t worry, after a little use these become very easy to memorize and spell with.
 
 Check out a video demo of spelling with the phonetic alphabet here: https://youtu.be/Uv4fCSV9H7g
