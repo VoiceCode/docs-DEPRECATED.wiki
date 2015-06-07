@@ -20,7 +20,7 @@
 - [Vocabulary](https://github.com/VoiceCode/docs/wiki/Vocabulary)
 - [Training Vocabulary](https://github.com/VoiceCode/docs/wiki/Training-Vocabulary)
 - [The Interpreter Page](https://github.com/VoiceCode/docs/wiki/The-interpreter-page)
-- [Phonetic Alphabet](https://github.com/VoiceCode/docs/wiki/Phonetic-Alphabet())
+- [Phonetic Alphabet](https://github.com/VoiceCode/docs/wiki/Phonetic-Alphabet)
 - Troubleshooting
   - [Handling New Vocab Words or Misrecognitions](https://github.com/VoiceCode/docs/wiki/Handling-New-Vocab-Words-or-Misrecognitions)
   - [Errors at startup](https://github.com/VoiceCode/docs/wiki/Errors-Starting-VoiceCode)
