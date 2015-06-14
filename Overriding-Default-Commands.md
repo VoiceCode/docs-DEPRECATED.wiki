@@ -19,7 +19,7 @@ This design also allows people to easily share code that will add functionality 
 
 ### Extending A Command
 
-Scenario: the "shockoon" command inserts a new line below the current line by moving the cursor all the way to the right, then pressing "return". However, when using applications like Skype, the behavior needs to be different because pressing "return" will accidentally send the the message instead of inserting a new line. So in those cases the command needs to be customized to press 'option-return' instead of just 'return'. Let's see how you would do that:
+Scenario: the "shockoon" command inserts a new line below the current line by moving the cursor all the way to the right, then pressing "return". However, when using applications like Skype, the behavior needs to be different because pressing "return" will accidentally send the current message instead of inserting a new line. So in those cases the command needs to be customized to press 'option-return' instead of just 'return'. Let's see how you would do that:
 
 ```coffeescript
 Commands.extend "shockoon", ->
