@@ -4,8 +4,29 @@ Place your command overriding code in the file:
 
 Or if that file is getting too busy, create another file in the same directory, maybe named: 'overrides.coffee'
 
-### Changing A Command
-Sometimes you want to change the default commands to do something your own way. A good example would be for German keyboard-layout users, since that layout switches the 'Z' and 'Y' keys. If you wanted to change the 'dizzle' command to press `command-Y` instead of `command-Z` you could do the following:
+
+### Overview
+
+Often times you want to slightly change how a command operates, add some logic or actions **before** the command executes, or add some logic or actions **after** the command executes. A good example would be extending a default command to perform a different action in a certain application, without changing its action in other applications.
+
+VoiceCode takes the approach of allowing multiple "event handlers" for any command, much like typical browser event bubbling in javascript.
+
+These handlers or "extensions" get executed in the reverse order that they are added. So whichever handler is added last, gets executed first.
+
+Furthermore, any handler can call the method `@stop()` to prevent the further propagation of the handler chain. This allows you to totally override a command's actions, or just add your own customizations but still allow the default action be performed.
+
+This design also allows people to easily share code that will add functionality for a certain context or application, without conflicts.
+
+### Extending A Command
+
+Scenario: the "shockoon" command inserts a new line below the current line by moving the cursor all the way to the right, then pressing "return". However, when using applications like Skype, the behavior needs to be different because pressing "return" will accidentally send the the message instead of inserting a new line. So in those cases the command needs to be customized to press 'option-return' instead of just 'return'. Let's see how you would do that:
+
+```
+Commands.extend "shockoon", ->
+  if @currentApplication() is "Skype"
+    @key 'Right', 'command'
+    @key 'Return', 'option'
+```
 
 CoffeeScript
 ```coffeescript
