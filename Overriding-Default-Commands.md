@@ -21,59 +21,45 @@ This design also allows people to easily share code that will add functionality 
 
 Scenario: the "shockoon" command inserts a new line below the current line by moving the cursor all the way to the right, then pressing "return". However, when using applications like Skype, the behavior needs to be different because pressing "return" will accidentally send the the message instead of inserting a new line. So in those cases the command needs to be customized to press 'option-return' instead of just 'return'. Let's see how you would do that:
 
-```
+```coffeescript
 Commands.extend "shockoon", ->
   if @currentApplication() is "Skype"
     @key 'Right', 'command'
     @key 'Return', 'option'
+    @stop()
 ```
 
-CoffeeScript
-```coffeescript
-Commands.override "dizzle", (input, original)  ->
-  @key "Y", 'command'
-```
-
-JavaScript
-```javascript
-Commands.override("dizzle", function(input, original) {
-  this.key("Y", 'command');
-});
-```
+The above command will check the current application, and if it matches the criteria will perform its own logic and stop event propagation so the default action does not get called. If it does not match the criteria, this handler will do nothing and the next handler will be called.
 
 ### Wrapping A Command
 
-Other times you want to keep the default action, but "wrap" your own code around the defaults. To do this you could do something like:
+Other times you want to keep the default action, but "wrap" your own code around the defaults. To do this you can hook into **before** and **after** actions. These **before** and **after** actions have their own chain of propagation, independent from the core command and its overrides - therefore **ALL** 'before' actions get executed in order before the command and its extensions get executed. Finally, after the command executes, all of the 'after' actions get executed in order.
 
-CoffeeScript
-```coffeescript
-Commands.override "snake", (input, original)  ->
-  console.log "starting the snake command"
-  original.call(@)
-  console.log "finished the snake command"
-```
-
-JavaScript
-```javascript
-Commands.override("snake", function(input, original) {
-  console.log("starting the snake command");
-  original.call(this);
-  console.log("finished the snake command");
-});
-```
-
-### Adding your own logic
-
-Sometimes you want to *extend* an existing command. You could completely over-write the command's 'action' function, but then if the underlying command changed in a future update, that update would not trickle into your extended version. Instead, you can override the command and call the 'original' command from within your overridden function. For example, imagine if whenever I used the "shackle" command to select an entire line of text, I also wanted to perform a "copy" keystroke afterwards, but only if I am in the Mail application. I could do this:
+Here is an example that illustrates the concept:
 
 ```coffeescript
-Commands.override "shackle", (input, original)  ->
-  original.call(@)
+Commands.before "snake", (input)  ->
+  console.log "starting the snake command with input: #{input}"
+```
+
+Or doing something after the command executes like:
+
+```coffeescript
+Commands.after "snake", (input)  ->
+  console.log "just finished the snake command with input: #{input}"
+```
+
+Using these before and after hooks allows you to add your own logic, without completely over-writing the default command's action. That way if the command is updated or enhanced, you still get the update, and your customizations are still applied on top of it.
+
+For example, imagine if whenever I used the "shackle" command to select an entire line of text, I also wanted to perform a "copy" keystroke afterwards, but only if I am in the Mail application. I could do this:
+
+```coffeescript
+Commands.after "shackle", ->
   if @currentApplication() is "Mail"
     @key "C", 'command'
 ```
 
-You can get as fancy as you want with these overrides so that VoiceCode gets tailored to your specific workflows and use-cases.
+You can get as fancy as you want with these extensions so that VoiceCode gets tailored to your specific workflows and use-cases.
 
 ### Changing a command's name
 
