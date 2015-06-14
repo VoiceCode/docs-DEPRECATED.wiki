@@ -29,7 +29,7 @@ Commands.extend "shockoon", ->
     @stop()
 ```
 
-The above command will check the current application, and if it matches the criteria will perform its own logic and stop event propagation so the default action does not get called. If it does not match the criteria, this handler will do nothing and the next handler will be called.
+The above command will check the current application, and if it matches the criteria, will perform its own logic and stop event propagation so the default action does not get called. If it does not match the criteria, this handler will do nothing and the next handler will be called.
 
 ### Wrapping A Command
 
