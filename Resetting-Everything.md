@@ -13,4 +13,4 @@ Sometimes, since VoiceCode is in beta and still changing a lot, it is necessary 
 - Start up VoiceCode. `cd ~/voicecode; ./run.sh`
 - Launch Dragon Dictate
 - Load the phonetic alphabet into Dragon's vocabulary editor from the file `~/voicecode/commando/user/alphabet.xml`
-- Also load the other vocabulary files in `~/voicecode/command/user/*.xml
+- Also load the other vocabulary files in `~/voicecode/command/user/*.xml`
