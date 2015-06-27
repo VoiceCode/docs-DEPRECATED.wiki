@@ -10,6 +10,7 @@ Sometimes, since VoiceCode is in beta and still changing a lot, it is necessary 
 - Manually delete all the files located in the directory `~/Library/Application\ Support/Dragon/Commands/`
 - Launch Dragon Dictate
 - Create a new profile in Dragon Dictate: `Tools > Profiles`
+- Perform the initial speech training (I'm trying to figure out a way to reuse training from a previous profile)
 - Open the "Tools > Vocabulary Editor", and delete all previous 'user' vocab words if there are any.
 - Quit Dragon Dictate
 - Start up VoiceCode. `cd ~/voicecode; ./run.sh`
