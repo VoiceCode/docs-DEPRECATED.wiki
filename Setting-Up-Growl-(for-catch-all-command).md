@@ -44,4 +44,4 @@ Additionally, don't forget that VoiceCode commands can still be nested inside a 
 
 ### Disabling
 
-If you installed this command, and want to "disable" it - so you can use regular "Dictation Mode", simply find the command called "Text" in Dragon Dictate's commands window - and uncheck its checkbox. Alternatively, you can find the command "vc-catch-all" on the VoiceCode commands page, then uncheck it's checkbox, then go to the synchronization page, and run the synchronization.
+If you installed this command, and want to "disable" it - so you can use regular "Dictation Mode", simply find the command called "Text" in Dragon Dictate's commands window - and uncheck its checkbox. Alternatively, you can find the command "vc-catch-all" on the VoiceCode commands page, then uncheck it's checkbox.
