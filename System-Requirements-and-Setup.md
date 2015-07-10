@@ -32,3 +32,10 @@ VoiceCode needs to run scripts on your behalf and must be given permission. Sinc
 - Click on the `Accessibility` item
 - Click the `plus` button
 - Choose your chosen terminal application (iTerm, or Terminal)
+
+### Make sure developer tools are installed
+
+See here for an explanation
+http://railsapps.github.io/xcode-command-line-tools.html
+
+The easiest way to see if they are already installed is to run the command `gcc` in a terminal window and see if it prompts you to install developer tools. Alternatively, the command `xcode-select --install` will install it directly.
