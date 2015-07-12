@@ -12,6 +12,9 @@ Install git
 - click on downloaded file
 - continue through setup wizard (leave all settings at their defaults, unless you know that you want something different)
 
+Install Autoit
+https://www.autoitscript.com/site/autoit/downloads/
+
 Make sure your system is set up for general development
 - Follow the instructions here: https://github.com/TooTallNate/node-gyp#installation
 - Install python https://www.python.org/downloads/ (choose 2.7.*)
