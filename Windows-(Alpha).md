@@ -18,3 +18,4 @@ Download VoiceCode
 - If prompted, enter your github username and password
 - Once the code is downloaded `cd voicecode`
 - run `meteor run --settings config/settings.json`
+- If you get a security pop-up, you can click "keep blocking", unless you plan on controlling VoiceCode from an external computer or device
