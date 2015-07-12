@@ -15,3 +15,4 @@ Install git
 Download VoiceCode
 - choose a location on your computer and navigate there from the command prompt
 - Run `git clone https://github.com/stratogee/voicecode.git`
+- If prompted, enter your github username and password
