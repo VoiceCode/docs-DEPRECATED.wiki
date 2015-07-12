@@ -10,4 +10,4 @@ Install git
 - https://git-scm.com/download/win
 - download should start immediately
 - click on downloaded file
-- continue through setup wizard
+- continue through setup wizard (leave all settings at their defaults, unless you know that you want something different)
