@@ -7,4 +7,6 @@ Install meteor
 - optionally create a meteor developer account (not required)
 
 Install git
-https://git-scm.com/download/win
+- https://git-scm.com/download/win
+- download should start immediately
+- click on downloaded file
