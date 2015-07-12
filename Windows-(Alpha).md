@@ -1,7 +1,10 @@
 ### System Setup
 
 Install meteor
-https://www.meteor.com/install
+- go to https://www.meteor.com/install
+- click install for windows
+- run the downloaded file
+- optionally create a meteor developer account (not required)
 
 Install git
 https://git-scm.com/download/win
