@@ -1,7 +1,7 @@
 ### System Setup
 
-#### Install meteor
+Install meteor
 https://www.meteor.com/install
 
-#### Install git
+Install git
 https://git-scm.com/download/win
