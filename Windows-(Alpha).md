@@ -18,6 +18,7 @@ https://www.autoitscript.com/site/autoit/downloads/
 Make sure your system is set up for general development
 - Follow the instructions here: https://github.com/TooTallNate/node-gyp#installation
 - Install python https://www.python.org/downloads/ (choose 2.7.*)
+- If on Windows XP, also follow instructions here: https://github.com/TooTallNate/node-gyp/wiki/Visual-Studio-2010-Setup
 
 Download VoiceCode
 - choose a location on your computer and navigate there from the command prompt
