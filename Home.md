@@ -51,7 +51,7 @@
   - [Alfred Workflows](https://github.com/VoiceCode/docs/wiki/Alfred-Workflows)
 - IDE Integrations
   - [Atom.io](https://atom.io/packages/voicecode)
-  - Sublime Text
+  - [Sublime Text](https://packagecontrol.io/packages/VoiceCode)
   - Xcode
   - JetBrains (WebStorm, RubyMine, PhpStorm, etc) {experimental}
 - [Miscellaneous Tips](https://github.com/VoiceCode/docs/wiki/Miscellaneous-Tips)
