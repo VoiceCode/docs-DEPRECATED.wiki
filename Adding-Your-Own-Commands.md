@@ -126,9 +126,9 @@ The available API is made available on the "this" object from within the functio
 
 @string('text to type')
 
-@keyDown('KeyName', [modifiers])
+@keyDown('KeyName', 'modifiers')
 
-@keyUp('KeyName', [modifiers])
+@keyUp('KeyName', 'modifiers')
 
 @click()
 
