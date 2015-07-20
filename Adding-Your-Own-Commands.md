@@ -122,7 +122,7 @@ This action is simply a regular javascript function and can therefore do pretty 
 The available API is made available on the "this" object from within the function (in CoffeeScript @ represents 'this')
 
 ```coffeescript
-@key('KeyName', [modifiers])
+@key('KeyName', 'modifiers')
 
 @string('text to type')
 
@@ -148,6 +148,8 @@ The available API is made available on the "this" object from within the functio
 
 @mouseUp()
 
+@positionMouse(x, y, screenIndex) # move the mouse to x y coordinates. If using multiple monitors, add screenIndex
+
 @scrollUp(distance)
 
 @scrollDown(distance)
@@ -156,7 +158,7 @@ The available API is made available on the "this" object from within the functio
 
 @scrollRight(distance)
 
-@runCommand("commandName", simulatedInput) # runs another command as if it was spoken
+@do("commandName", simulatedInput) # runs another command as if it was spoken
 
 @applescript('some applescript to execute')
 
@@ -170,7 +172,7 @@ The available API is made available on the "this" object from within the functio
 
 @openURL('http://example.com')
 
-@delay(ms)
+@delay(ms) # use a delay if you need to wait for something to happen
 
 @currentApplication() # returns the current foreground application
 
@@ -182,6 +184,8 @@ The available API is made available on the "this" object from within the functio
 
 @getClipboard() # returns the current text stored in the clipboard
 
+@setClipboard("someString") # push a certain value onto the system clipboard
+
 @getScreenInfo() # returns screen dimensions and relevant info
 
 @canDetermineSelections() # determines if the current application allows us to know if text is selected or not
@@ -190,6 +194,21 @@ The available API is made available on the "this" object from within the functio
 
 @getSelectedText() # returns the currently selected text from the foreground application
 
+@exec("pwd") # run a shell script synchronously (you can use the return value)
+
+@runAtomCommand("commandName", options) # communicates directly to Atom to perform an action
+
+@transformSelectedText("predefinedTransformFunction") # transforms the currently selected text in most applications
+
+@isTextSelected() # determines whether text is currently selected in the frontmost application
+
+@getSelectedText() # returns the currently selected text in the frontmost application
+
+@waitForClipboard() # waits a certain amount of time after a copy operation to make sure the copied text is now in the clipboard
+
+@canDetermineSelections() # determines if the current application can tell whether or not text is selected
+
+@notify("a message") # does a system notification with a message
 ```
 
 ### Key Names
