@@ -115,7 +115,7 @@ The 'tags' parameter is an array of strings that categorize the command so it ca
 
 ### Action
 
-For commands whose 'type' is "action", the 'action' parameter defines the function that will be executed.
+The 'action' parameter defines the function that will be executed when the command is triggered.
 
 This action is simply a regular javascript function and can therefore do pretty much anything you want.
 
