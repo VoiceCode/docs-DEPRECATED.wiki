@@ -90,6 +90,8 @@ The available grammar types are:
   - does not capture any arguments, it just operates on its own.
 - oneArgument
   - Will capture the next word, number, or symbol and provide it as an argument to the command as a string or number
+- singleSearch
+  - Will capture the next word, number, symbol, or symbol combination (like `shrocket`, which means `=>`)
 
 #### Default Value: "individual"
 
