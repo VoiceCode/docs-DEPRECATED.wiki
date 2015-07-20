@@ -188,12 +188,6 @@ The available API is made available on the "this" object from within the functio
 
 @getScreenInfo() # returns screen dimensions and relevant info
 
-@canDetermineSelections() # determines if the current application allows us to know if text is selected or not
-
-@isTextSelected() # determines if there is currently a text selection on the screen in the foreground application
-
-@getSelectedText() # returns the currently selected text from the foreground application
-
 @exec("pwd") # run a shell script synchronously (you can use the return value)
 
 @runAtomCommand("commandName", options) # communicates directly to Atom to perform an action
@@ -204,9 +198,9 @@ The available API is made available on the "this" object from within the functio
 
 @getSelectedText() # returns the currently selected text in the frontmost application
 
-@waitForClipboard() # waits a certain amount of time after a copy operation to make sure the copied text is now in the clipboard
+@canDetermineSelections() # determines if the current application allows us to know if text is selected or not
 
-@canDetermineSelections() # determines if the current application can tell whether or not text is selected
+@waitForClipboard() # waits a certain amount of time after a copy operation to make sure the copied text is now in the clipboard
 
 @notify("a message") # does a system notification with a message
 ```
