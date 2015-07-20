@@ -45,7 +45,6 @@ Let us take a look at a simple example command, namely the "junk" command.
 CoffeeScript
 ```coffeescript
 Commands.create "junk",
-  kind: "action"
   grammarType: "individual"
   description: "press the delete key"
   aliases: ["junks", "junked"]
@@ -57,7 +56,6 @@ Commands.create "junk",
 JavaScript
 ```javascript
 Commands.create("junk", {
-  kind: "action",
   grammarType: "individual",
   description: "press the delete key",
   aliases: ["junks", "junked"],
