@@ -32,6 +32,12 @@ Or if you have many commands to add at once they can be added like:
 Commands.create(object)
 ```
 
+Or if you want to factor out common attributes from a whole group of commands to eliminate redundancy you can do:
+
+```coffeescript
+Commands.createWithDefaults(defaultOptionObject, commands)
+```
+
 ## The components of a command
 
 Let us take a look at a simple example command, namely the "junk" command.
