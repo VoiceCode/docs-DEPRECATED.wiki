@@ -78,23 +78,6 @@ The command name is the most important aspect of a command. By default, the comm
 
 In the above example, the command name is "junk".
 
-### Kind
-
-The "kind" tells VoiceCode how to execute the command. There are currently 4 kinds of commands:
-
-- action
-  - the command will define an "action" function that will be called
-- text
-  - the command will define a "transform" function that will transform the textual input
-- historic
-  - the command will look back at previous commands and do something fancy
-- combo
-  - the command will reference a series of one or more other commands and perform those commands in sequence
-
-#### Default Value: "action"
-
-Since "action" is the most common command type, it does not need to be defined and the whole action parameter can be omitted.
-
 ### Grammar Type
 
 The "grammarType" parameter tells the parser how this command should fit in a phrase, and what types of arguments it should receive.
