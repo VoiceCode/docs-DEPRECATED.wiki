@@ -84,6 +84,8 @@ The available grammar types are:
 
 - numberCapture
   - will capture any number spoken immediately after the command name and provide it to the command as an argument.
+- numberRange
+  - captures two numbers separated by the word "dot" or "point". So to get the range 10-12 you would say "ten dot twelve"
 - textCapture
   - will capture any free-text spoken after the command up until another command keyword is spoken or the phrase ends, and provide it to the command as an argument (a JavaScript array of strings)
 - individual
@@ -92,6 +94,8 @@ The available grammar types are:
   - Will capture the next word, number, or symbol and provide it as an argument to the command as a string or number
 - singleSearch
   - Will capture the next word, number, symbol, or symbol combination (like `shrocket`, which means `=>`)
+- custom
+  - define a custom grammar pattern for this command to accept as arguments. Especially useful for capturing items from lists or when there are multiple optional segments.
 
 #### Default Value: "individual"
 
