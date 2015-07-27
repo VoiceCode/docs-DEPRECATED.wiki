@@ -207,6 +207,8 @@ The available API is made available on the "this" object from within the functio
 @waitForClipboard() # waits a certain amount of time after a copy operation to make sure the copied text is now in the clipboard
 
 @notify("a message") # does a system notification with a message
+
+@sublime() # returns an object used to interact with Sublime Text (It has it's own API)
 ```
 
 ### Key Names
