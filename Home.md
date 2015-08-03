@@ -10,6 +10,7 @@
 - [Configuring Dragon Dictate](https://github.com/VoiceCode/docs/wiki/Configuring-Dragon-Dictate)
   - Autoformatting Settings
   - Import Phonetic Alphabet
+- [Setting Up Growl (for catch all command)](https://github.com/VoiceCode/docs/wiki/Setting-Up-Growl-(for-catch-all-command))
 - [For Non-English Users](https://github.com/VoiceCode/docs/wiki/For-Non-English-Users)
 - [Installing, Enabling, Disabling Commands](https://github.com/VoiceCode/docs/wiki/Installing,-Enabling,-Disabling-Commands)
   - The Commands Page
@@ -21,7 +22,6 @@
 - [Training Vocabulary](https://github.com/VoiceCode/docs/wiki/Training-Vocabulary)
 - [The Interpreter Page](https://github.com/VoiceCode/docs/wiki/The-interpreter-page)
 - [Phonetic Alphabet](https://github.com/VoiceCode/docs/wiki/Phonetic-Alphabet)
-- [Setting Up Growl (for catch all command)](https://github.com/VoiceCode/docs/wiki/Setting-Up-Growl-(for-catch-all-command))
 - Troubleshooting
   - [Handling New Vocab Words or Misrecognitions](https://github.com/VoiceCode/docs/wiki/Handling-New-Vocab-Words-or-Misrecognitions)
   - [Errors at startup](https://github.com/VoiceCode/docs/wiki/Errors-Starting-VoiceCode)
