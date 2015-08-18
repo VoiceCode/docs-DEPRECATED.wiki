@@ -334,3 +334,16 @@ Settings.extend "menuItemAliases",
   review: "View"
   few: "View"
 ```
+
+## Key Delay Settings
+
+It's possible to change the speed at which keystrokes and keypresses happen using the following settings:
+
+#### Customizing:
+
+```coffeescript
+Settings.characterDelay = 4 # delay between pressing modifier keys before and after other keys
+Settings.keyDelay = 8 # delay between keys like RightArrow, Return, Delete, etc.
+Settings.modifierKeyDelay = 2 # delay between characters when typing a strin
+
+```
