@@ -1,7 +1,7 @@
 ```coffeescript
 @key('KeyName', 'modifiers')
 
-@string('text to type')
+@string('text to type - can include any letter, number, or symbol @#$%^&*()|}{]["!\'\n\t<>/?`~-_=+, etc')
 
 @keyDown('KeyName', 'modifiers')
 
