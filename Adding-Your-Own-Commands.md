@@ -123,9 +123,9 @@ The 'action' parameter defines the function that will be executed when the comma
 
 This action is simply a regular javascript function and can therefore do anything you want.
 
-The available Actions API is made available on the "this" object from within the function (in CoffeeScript @ represents 'this')
+The available [Actions API](https://github.com/VoiceCode/docs/wiki/Actions-API) is made available on the "this" object from within the function (in CoffeeScript @ represents 'this')
 
-Check out the [Actions API here]()
+Check out the [Actions API here](https://github.com/VoiceCode/docs/wiki/Actions-API)
 
 **Example**
 
