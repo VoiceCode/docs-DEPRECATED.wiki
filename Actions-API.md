@@ -29,6 +29,8 @@
 
 @doubleClickAtPosition({x, y}) # double clicks at another position without moving the mouse from its current position
 
+@rightClickAtPosition({x, y}) # right-clicks at another position without moving the mouse from its current position
+
 @moveMouseAndReturn({x, y}, callback) # move mouse to a position, executes an action, then moves the mouse back to its original position
 
 @positionMouse(x, y, screenIndex) # move the mouse to x y coordinates. If using multiple monitors, add screenIndex
