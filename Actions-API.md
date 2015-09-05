@@ -25,6 +25,8 @@
 
 @mouseUp()
 
+@clickAtPosition(x, y) # clicks at another position without moving the mouse from its current position
+
 @positionMouse(x, y, screenIndex) # move the mouse to x y coordinates. If using multiple monitors, add screenIndex
 
 @previousMouseLocation(index) # returns a previous location the mouse has paused: (index of 1 means the previous location, 2 would be the location before that, etc.)
