@@ -63,6 +63,12 @@
 
 @openURL('http://example.com')
 
+@inBrowser() # returns true if the current application is a web browser (Chrome, Safari, Firefox, etc.)
+
+@currentBrowserUrl() # returns the current url of the frontmost web browser window
+
+@urlContains('google.com') # returns true if the current frontmost browser window's url contains this argument
+
 @delay(ms) # use a delay if you need to wait for something to happen
 
 @currentApplication() # returns the current foreground application
@@ -97,16 +103,27 @@
 
 @sublime() # returns an object used to interact with Sublime Text (It has it's own API)
 
-@inBrowser() # returns true if the current application is a web browser (Chrome, Safari, Firefox, etc.)
-
 @resolveSuperModifier() # resolves the modifier 'super' to one of [command|control] depending on the current application and operating system (for example if you are on a Mac, running a Windows VM, it should return the windows version)
 
 @needsExplicitModifierPresses() # some applications need special attention to explicitly press modifiers keys instead of just setting OS flags on the key events.
 
 @clickDelayRequired() # some applications take a while to respond to click events.
 
-
-
+@copy()
+@paste()
+@cut()
+@undo()
+@redo()
+@newTab()
+@selectAll()
+@save()
+@switchApplication() # switches to the most recent previous application (command+tab on Mac, alt+tab on others)
+@space() # inserts a space
+@enter() # presses enter
+@up(times=1) # presses the up arrow x times
+@down(times=1) # presses the down arrow x times
+@left(times=1) # presses the left arrow x times
+@right(times=1) # presses the right arrow x times
 ```
 
 ### Key Names
@@ -265,4 +282,5 @@ command
 shift
 option
 control
+super
 ```
