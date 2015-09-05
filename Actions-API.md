@@ -27,6 +27,8 @@
 
 @positionMouse(x, y, screenIndex) # move the mouse to x y coordinates. If using multiple monitors, add screenIndex
 
+@previousMouseLocation(index) # returns a previous location the mouse has paused: (index of 1 means the previous location, 2 would be the location before that, etc.)
+
 @scrollUp(distance)
 
 @scrollDown(distance)
@@ -82,6 +84,17 @@
 @notify("a message") # does a system notification with a message
 
 @sublime() # returns an object used to interact with Sublime Text (It has it's own API)
+
+@inBrowser() # returns true if the current application is a web browser (Chrome, Safari, Firefox, etc.)
+
+@resolveSuperModifier() # resolves the modifier 'super' to one of [command|control] depending on the current application and operating system (for example if you are on a Mac, running a Windows VM, it should return the windows version)
+
+@needsExplicitModifierPresses() # some applications need special attention to explicitly press modifiers keys instead of just setting OS flags on the key events.
+
+@clickDelayRequired() # some applications take a while to respond to click events.
+
+
+
 ```
 
 ### Key Names
