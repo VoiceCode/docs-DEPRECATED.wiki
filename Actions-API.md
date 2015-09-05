@@ -59,7 +59,7 @@
 
 @openApplication('App Name')
 
-@openBrowser()
+@openBrowser() # opens your default browser
 
 @openURL('http://example.com')
 
