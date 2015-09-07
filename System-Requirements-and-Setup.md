@@ -6,7 +6,7 @@ VoiceCode is currently only tested on Mac OSX 10.9+ and 10.10+. If you are runni
 
 Currently Dragon Dictate is the best way to get speech into the VoiceCode system. Install and set up Dragon Dictate, and make sure regular dictation is working correctly.
 
-**NOTE** VoiceCode works best when Dragon is set to "dictation mode" and the "catch-all" command is enabled, so that all spoken text is sent through VoiceCode. However, for existing users of Dragon dictation, this means you will not have access to regular dictation mode any more and you may have to re-learn many things that have already become "habit"- but the re-learning is definitely worth it!
+**NOTE** VoiceCode works best when Dragon is set to "dictation mode" and the ["catch-all"](https://github.com/VoiceCode/docs/wiki/Setting-Up-Growl) command is enabled, so that all spoken text is sent through VoiceCode. However, for existing users of Dragon dictation, this means you will not have access to regular dictation mode anymore and you may have to re-learn many things that have already become "habit" - but the re-learning is definitely worth it!
 
 ### Install Meteor JS
 
