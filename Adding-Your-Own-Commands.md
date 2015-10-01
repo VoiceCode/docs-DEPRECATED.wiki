@@ -47,7 +47,7 @@ CoffeeScript
 Commands.create "junk",
   grammarType: "individual"
   description: "press the delete key"
-  aliases: ["junks", "junked"]
+  misspellings: ["junks", "junked"]
   tags: ["deleting"]
   action: (input) ->
     @key "Delete"
@@ -58,7 +58,7 @@ JavaScript
 Commands.create("junk", {
   grammarType: "individual",
   description: "press the delete key",
-  aliases: ["junks", "junked"],
+  misspellings: ["junks", "junked"],
   tags: ["deleting"],
   action: function(input) {
     this.key("Delete");
@@ -109,9 +109,9 @@ The parameter `continuous` determines whether the command can be chained in a ph
 
 The description is just for reference, it shows up on the commands page to make it easier to see what each command does
 
-### Aliases
+### Misspellings
 
-The "aliases" parameter is an array of strings that represent alternate spellings or spoken forms of the command. This is useful for cases when Dragon is interpreting a word multiple different ways such as: "ricky" and "rickie"
+The "misspellings" parameter is an array of strings that represent alternate spellings or spoken forms of the command. This is useful for cases when Dragon is interpreting a word multiple different ways such as: "ricky" and "rickie"
 
 ### Tags
 

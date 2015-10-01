@@ -30,7 +30,7 @@ Sometimes Dragon will spell one of the keywords wrong, which will make VoiceCode
 - Add an “alias” to the command so that it will be triggered by multiple spellings of the command name. For example, in your settings file just add something like:
 
 ```coffeescript
-Commands.addAliases "ricky", ["rickie", "rikeeeeee"]
+Commands.addMisspellings "ricky", ["rickie", "rikeeeeee"]
 ```
 
 ### Dragon Dictate commands vs. VoiceCode commands

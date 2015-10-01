@@ -76,12 +76,12 @@ If you want to change some properties of an existing command you can do it like 
 ```coffeescript
 Commands.mapping.skoosh.description = "some new description"
 ```
-### Aliases
+### Misspellings
 
-Sometimes Dragon Dictate mis-recognizes a command name. If you find that this happens predictably with a certain command, you can add an 'alias'. An alias is an alternate pronunciation or spelling. This means that the command will be triggered when it's name is spoken AND when the alias is spoken.
+Sometimes Dragon Dictate mis-recognizes a command name. If you find that this happens predictably with a certain command, you can add a 'spelling'. A Misspelling is an alternate pronunciation or spelling. This means that the command will be triggered when it's name is spoken AND when the alternate spelling is spoken.
 
 ```coffeescript
-Commands.addAliases "shock", ["shocks", "shox"]
+Commands.addMisspellings "shock", ["shocks", "shox"]
 ```
 
-**Note:** Adding an alias, does not create a new "root-level" command; It is only intended to fix mis-spellings in command chains / phrases. So it would not make sense to add an alias that sounds significantly different than the original. For that, you should simply create a new command that mimics the original command, or simply rename the original command.
+**Note:** Adding a misspelling, does not create a new "root-level" command; It is only intended to fix mis-spellings in command chains / phrases. So it would not make sense to add an alias that sounds significantly different than the original. For that, you should simply create a new command that mimics the original command, or simply rename the original command.
