@@ -1,3 +1,5 @@
+*NOTE* this is not yet ready for actual use
+
 ### System Setup
 
 Install meteor
