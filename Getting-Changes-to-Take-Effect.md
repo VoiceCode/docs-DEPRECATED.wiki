@@ -1,0 +1,5 @@
+If changes you have made don't seem to be taking effect, you may be able to easily resolve the problem by completing the following procedure:
+
+- If some command is not being recognized, make sure that it has been enabled in your commando browser, at [http://commando:5000/commands](http://commando:5000/commands).
+- Make sure that your VoiceCode vocabulary files have been imported into Dragon: First, pull up the Dragon vocabulary window from Dragon's drop-down menu or by issuing the "show dragon vocab" command (if you have it enabled). Next, click the gear icon in the lower left-hand corner of the Dragon vocabulary window, and a file browser window will appear. Navigate to your ~/voicecode/commando/user/ directory, and select the following 3 files: alphabet.xml, modifiers.xml, and vocabulary.xml. Finally, click "Import", and leave Dragon alone as it completes the import.
+- Quit Dragon and VoiceCode, then restart both.
