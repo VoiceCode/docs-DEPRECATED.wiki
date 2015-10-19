@@ -48,6 +48,7 @@
   - Menu Item Aliases
   - Preset Window Positions
   - System Preferences
+- [Auto-Spacing](https://github.com/VoiceCode/docs/wiki/Auto-Spacing)
 - Integrations
   - [Alfred Workflows](https://github.com/VoiceCode/docs/wiki/Alfred-Workflows)
 - IDE Integrations
