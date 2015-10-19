@@ -51,6 +51,7 @@ Whenever VoiceCode processes a command, it looks at the auto spacing rules for t
 - always + * == space
 - never + * == no space
 - never + always == no space (this is a tiebreaker)
+- everything else == no space
 
 So as another example, if we had a command that never wanted a space before but always after, we could define it as follows:
 
@@ -101,6 +102,15 @@ Commands.edit "some command", (command) ->
   command.autoSpacing = null
   command.multiPhraseAutoSpacing = null
 ```
+
+## Canceling Auto-Spacing State
+
+It would be a shame if you were typing with VoiceCode, then you manually clicked the mouse in a new spot and VoiceCode tried to auto-space based on the previous context which is now invalid. Instead it should cancel the old context so it can start fresh. To achieve this, VoiceCode monitors certain events so it can reset its state. Currently it resets auto spacing context in the following scenarios:
+
+- foreground application changes
+- user clicks the mouse
+
+If you would like another event to be monitored, simply request it and it will be added.
 
 ## More Examples
 
