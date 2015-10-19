@@ -5,7 +5,7 @@ VoiceCode has a flexible "auto spacing" system. By "auto spacing" we mean determ
 In VoiceCode it is important to keep in mind that everything you say is parsed and sorted to determine which command(s) should process the text. Even if you just say some random words that are not "commands" - those words will be caught by a fallback command called "vc-literal" (special VoiceCode commands that are not "speakable" are proceeded with "vc-")
 
 For instance, when you say "hello there", VoiceCode parses the phrase as follows:
-```
+```coffeescript
 {
   command: "vc-literal", 
   arguments: ["hello", "there"]
@@ -39,7 +39,7 @@ The possible values of each option are:
 
 So for a command that should have normal spacing before and after you would set it like:
 
-```
+```coffeescript
 autoSpacing: 'normal normal'
 ```
 
@@ -55,7 +55,7 @@ Whenever VoiceCode processes a command, it looks at the auto spacing rules for t
 
 So as another example, if we had a command that never wanted a space before but always after, we could define it as follows:
 
-```
+```coffeescript
 autoSpacing: 'never always'
 ```
 
@@ -81,7 +81,7 @@ The above examples apply to commands when they are spoken within the same phrase
 
 For this we use another parameter `multiPhraseAutoSpacing`, which takes all the exact same arguments / options. For example:
 
-```
+```coffeescript
 multiPhraseAutoSpacing: 'normal normal'
 ```
 
