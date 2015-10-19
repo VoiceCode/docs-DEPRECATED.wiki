@@ -27,6 +27,7 @@
   - [Errors at startup](https://github.com/VoiceCode/docs/wiki/Errors-Starting-VoiceCode)
   - [Resetting everything](https://github.com/VoiceCode/docs/wiki/Resetting-Everything)
   - [Getting Changes to Take Effect](https://github.com/VoiceCode/docs/wiki/Getting-Changes-to-Take-Effect)
+  - [Other Troubleshooting Tips](https://github.com/VoiceCode/docs/wiki/Other-Troubleshooting-Tips)
 - [Adding Your Own Commands](https://github.com/VoiceCode/docs/wiki/Adding-Your-Own-Commands)
 - [Actions API](https://github.com/VoiceCode/docs/wiki/Actions-API)
 - [Overriding Default Commands](https://github.com/VoiceCode/docs/wiki/Overriding-Default-Commands)
