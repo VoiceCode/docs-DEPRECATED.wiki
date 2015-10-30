@@ -36,3 +36,11 @@ Then, save the file and voicecode should automatically start correctly this time
 Currently, voicecode requires you to be connected to the Internet when it starts up so that it can check the license key. Off-line support will be added soon.
 
 If you are offline when you start up VoiceCode, you will get the same error as if you had an invalid license key. Once you connect to the Internet, navigate to the terminal where you ran the VoiceCode start up command from, and press “ctrl c”, then run the startup command again and it should work. you should get a system notification saying “voicecode is running!”
+
+## Setting Dragon Version
+
+There are some significant differences between "Dragon Dictate" (version 4) and "Dragon" (version 5). So VoiceCode needs to know which one you are using. Currently, by default it assumes version 4. If you are using version 5, set the following setting in `~/voicecode/commando/config/user_settings.coffee`:
+
+```
+Settings.dragonVersion = 5
+```
