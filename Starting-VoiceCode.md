@@ -44,3 +44,4 @@ There are some significant differences between "Dragon Dictate" (version 4) and 
 ```
 Settings.dragonVersion = 5
 ```
+And then save the file before starting VoiceCode.
