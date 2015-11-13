@@ -22,7 +22,7 @@ Take the following two commands as examples:
 
 **snake &lt;text>** will insert snake_cased_text
 
-Without auto spacing if you said "cram hello there snake my friend", it should type out `helloThere my_friend`.
+Without auto spacing if you said "cram hello there snake my friend", it should type out `helloTheremy_friend`.
 
 In order to get more intuitive results, we could tell VoiceCode that we want a space inserted between those commands. To achieve this, we can set up auto spacing rules on any commands we like by adding a parameter called `autoSpacing`.
 
