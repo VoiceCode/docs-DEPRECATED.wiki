@@ -52,6 +52,7 @@ All that needs to happen to trigger a VoiceCode action is the following shell sc
 
 - Create an 'Automator' action and assign it to a keyboard shortcut.
 - Use BetterTouchTool, choose a keyboard shortcut or other trigger, and make the action a 'run shell script' action.
+- Use Karabiner
 
 #### Example
 
