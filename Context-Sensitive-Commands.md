@@ -29,10 +29,10 @@ Unlike `Application` context, modal context does not change automatically. It is
 Here is an example of defining some modes. The left-hand side is what you say to activate the mode, and the right and side is the actual name of the mode.
 
 ```coffeescript
-_.extend CommandoSettings.modes,
-  emacs: "emacs"
-  latex: "latex"
-  'mark down': "markdown"
+Settings.extend 'modes',
+  emacs: 'emacs'
+  latex: 'latex'
+  'mark down': 'markdown'
 ```
 
 And here is an example of a command that changes its actions based on modal context. 
