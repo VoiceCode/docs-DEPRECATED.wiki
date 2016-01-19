@@ -1,6 +1,6 @@
 Sometimes, Dragon gets into an inconsistent state and will not start up correctly. Deleting the command files almost always solves this issue.
 
-### Steps to follow
+### Steps to fix
 
 - Stop VoiceCode from running - go to the terminal and type `ctrl-c` in the tab running VoiceCode
 - Quit Dragon Dictate
