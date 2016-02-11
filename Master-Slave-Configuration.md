@@ -19,6 +19,8 @@ Settings.extend "slaves",
 
 First install VoiceCode on the slave machine (currently Mac and some Linux support). Next in the user settings file **on the slave machine**, enable slave mode and set the port number to match what you specified on the master machine.
 
+Now when VoiceCode is started on the slave/remote machine, it will listen on the specified port for commands coming from the master computer.
+
 ```
 Settings.slaveMode = true
 Settings.slaveModePort = 4444
