@@ -59,6 +59,7 @@
   - [Sublime Text](https://packagecontrol.io/packages/VoiceCode)
   - Xcode
   - JetBrains (WebStorm, RubyMine, PhpStorm, etc) {experimental}
+- [Master / Slave Setup (remote control another machine)](https://github.com/VoiceCode/docs/wiki/Master-Slave-Configuration)
 - [Miscellaneous Tips](https://github.com/VoiceCode/docs/wiki/Miscellaneous-Tips)
   - Dictation Mode vs Command Mode
   - Two vs. To, For vs. Four
