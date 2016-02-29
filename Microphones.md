@@ -34,5 +34,5 @@ After trying many different combinations of microphones and audio interfaces we 
 #### Cons
 - requires the SpeechWare USB Multi-Adapter in order to work
 - expensive
-- not quite as good noise canceling the Sennheiser
+- not quite as good noise canceling as the Sennheiser
 - expensive
