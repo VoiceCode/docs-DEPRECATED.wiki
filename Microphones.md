@@ -1,4 +1,4 @@
-After trying many different combinations of microphones and audio interfaces we have narrowed microphone selection down to a few setups that work really well. Based on your budget we recommend choosing one of the following options:
+After trying many different combinations of microphones and audio interfaces we have narrowed microphone selection down to a few setups that work really well with **Dragon Dictate on Mac**. Based on your budget we recommend choosing one of the following options:
 
 ## Plantronics C435-M
 #### Pros
