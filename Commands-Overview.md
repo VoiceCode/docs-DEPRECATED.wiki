@@ -17,6 +17,59 @@ For example: to type the text `hello_there_you`, you would say `snake hello ther
 
 ## Symbols
 
+| Symbol        | Command       |
+| ------------- |---------------|
+|	`.`	|	dot	|
+|	`*`	|	star	|
+|	`/`	|	slash	|
+|	`\`	|	shalls	|
+|	`,`	|	comma	|
+|	`~`	|	tilde	|
+|	`:`	|	colon	|
+|	` = `	|	equeft	|
+|	` -= `	|	minquall|
+|	` += `	|	pluqual	|
+|	` != `	|	banquall|
+|	` == `	|	longqual|
+|	` <= `	|	lessqual|
+|	` >= `	|	grayqual|
+|	` => `	|	shrocket|
+|	`, `	|	swipe	|
+|	`: `	|	coalgap	|
+|	` / `	|	divy	|
+|	`;`	|	sunk	|
+|	`!`	|	clamor	|
+|	`@`	|	loco	|
+|	`&`	|	amper	|
+|	`&`	|	damper	|
+|	`#`	|	pounder	|
+|	`?`	|	questo	|
+|	`|`	|	spike	|
+|	`+`	|	plus	|
+|	-	|	minus	|
+|	`->`	|	lambo	|
+|	`"`	|	quatches|
+|	`'`	|	quatchet|
+|	`%`	|	percy	|
+|	` % `	|	depercy	|
+|	`$`	|	dolly	|
+|	`<`	|	clangle	|
+|	`<<`	|	langlang|
+|	`>`	|	wrangle	|
+|	`>>`	|	rangrang|
+|	`(`	|	precorp	|
+|	`)`	|	prekose	|
+|	`[`	|	brackorp|
+|	`]`	|	brackose|
+|	`_`	|	crunder	|
+|	`::`	|	coaltwice|
+|	`--`	|	mintwice|
+|	`` ` ``	|	tinker	|
+|	`^`	|	caret	|
+|	`...`	|	ellipsis|
+
+### Bracketing symbols
+
 ## Launching / Opening Things
 
 ## Repetition Commands
