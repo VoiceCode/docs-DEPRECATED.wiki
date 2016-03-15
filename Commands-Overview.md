@@ -34,9 +34,6 @@ For example: to type the text `hello_there_you`, you would say `snake hello ther
 |	` <= `	|	lessqual|
 |	` >= `	|	grayqual|
 |	` => `	|	shrocket|
-|	`, `	|	swipe	|
-|	`: `	|	coalgap	|
-|	` / `	|	divy	|
 |	`;`	|	sunk	|
 |	`!`	|	clamor	|
 |	`@`	|	loco	|
@@ -51,7 +48,6 @@ For example: to type the text `hello_there_you`, you would say `snake hello ther
 |	`"`	|	quatches|
 |	`'`	|	quatchet|
 |	`%`	|	percy	|
-|	` % `	|	depercy	|
 |	`$`	|	dolly	|
 |	`<`	|	clangle	|
 |	`<<`	|	langlang|
