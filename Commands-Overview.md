@@ -46,7 +46,7 @@ For example: to type the text `hello_there_you`, you would say `snake hello ther
 |	`?`	|	questo	|
 |	`|`	|	spike	|
 |	`+`	|	plus	|
-|	-	|	minus	|
+|	`-`	|	minus	|
 |	`->`	|	lambo	|
 |	`"`	|	quatches|
 |	`'`	|	quatchet|
