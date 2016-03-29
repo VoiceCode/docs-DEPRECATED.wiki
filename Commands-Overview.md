@@ -44,18 +44,8 @@ For example: to type the text `hello_there_you`, you would say `snake hello ther
 |	`+`	|	plus	|
 |	`-`	|	minus	|
 |	`->`	|	lambo	|
-|	`"`	|	quatches|
-|	`'`	|	quatchet|
 |	`%`	|	percy	|
 |	`$`	|	dolly	|
-|	`<`	|	clangle	|
-|	`<<`	|	langlang|
-|	`>`	|	wrangle	|
-|	`>>`	|	rangrang|
-|	`(`	|	precorp	|
-|	`)`	|	prekose	|
-|	`[`	|	brackorp|
-|	`]`	|	brackose|
 |	`_`	|	crunder	|
 |	`::`	|	coaltwice|
 |	`--`	|	mintwice|
@@ -64,6 +54,34 @@ For example: to type the text `hello_there_you`, you would say `snake hello ther
 |	`...`	|	ellipsis|
 
 ### Bracketing symbols
+
+| Symbol        | Command       |
+| ------------- |---------------|
+|	`<`	|	clangle	|
+|	`<<`	|	langlang|
+|	`>`	|	wrangle	|
+|	`>>`	|	rangrang|
+|	`(`	|	precorp	|
+|	`)`	|	prekose	|
+|	`[`	|	brackorp|
+|	`]`	|	brackose|
+|	`"`	|	quatches|
+|	`'`	|	quatchet|
+
+Some bracketing sequences can be generated on both sides of the bracketing, followed by cursor movement to the middle of the brackets. In the following cases, the cursor placement is represented by `_`.
+
+| Symbol        | Command       |
+| ------------- |---------------|
+|  `<_>`        | angler        |
+|  `|_|`        | bartrap       |
+|  `'_'`        | posh          |
+|  `"_"`        | coif          |
+|  `(_)`        | prex          |
+|  `{_}`        | kirk          |
+|  `[_]`        | brax          |
+|  `="_"`       | qualcoif      |
+|  `='_'`       | qualposh      |
+|  `("_")`      | prexcoif      |
 
 ## Launching / Opening Things
 
