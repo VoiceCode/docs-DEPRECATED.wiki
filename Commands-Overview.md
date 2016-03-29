@@ -38,7 +38,6 @@ For example: to type the text `hello_there_you`, you would say `snake hello ther
 |	`!`	|	clamor	|
 |	`@`	|	loco	|
 |	`&`	|	amper	|
-|	`&`	|	damper	|
 |	`#`	|	pounder	|
 |	`?`	|	questo	|
 |	`|`	|	spike	|
