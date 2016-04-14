@@ -12,7 +12,7 @@ Some people will like this while others will not. By enabling this command it me
 
 #### How to enable
 
-- First make sure the command "vc-catch-all" has been created (it is under the "recommended", and "required" tags on the commands page)
+- First make sure the command "vc-catch-all" has been enabled. (Find it in the [Commands page](http://localhost:5000/commands) under the "voicecode", and "recommended" tags)
 - Install Growl [http://growl.info](http://growl.info)
 - Check if this directory exists, and if not - create it: `~/Library/Application\ Scripts/com.Growl.GrowlHelperApp`
 - Copy the file located at `~/voicecode/integrations/growl/voicecode.scpt` to the directory you just created: `~/Library/Application\ Scripts/com.Growl.GrowlHelperApp`
