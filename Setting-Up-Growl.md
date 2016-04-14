@@ -32,7 +32,7 @@ It will end up looking like this:
 
 ![](https://github.com/VoiceCode/docs/blob/master/images/growl3.png)
 
-*Note*: on some people's computers, for some reason it doesn't change the name on the left, so it stays named "ScriptAction", if that is the case don't worry it should still work correctly, just choose "ScriptAction" instead of "voicecode.scpt" in the next step.
+*Note*: on some people's computers, for some reason, it doesn't change the name on the left, so it stays named "ScriptAction", if that is the case first try double-clicking the name and editing it. If that still does not work don't worry it should still work correctly, just choose "ScriptAction" instead of "voicecode.scpt" in the next step.
 
 ##### Next, go to the "applications" section, and configure that action to execute whenever Dragon Dictate sends a notification to growl. (shown below)
 
