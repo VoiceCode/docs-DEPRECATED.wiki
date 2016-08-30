@@ -11,3 +11,7 @@ It comes with the software you need as well, which is a great value, since if yo
 Here are the configuration settings that seem to work best with the SmartNav.
 
 ![smartnav](https://github.com/VoiceCode/docs/blob/master/images/smartnav.png)
+
+## Disable App Nap
+
+Not everyone experiences this problem, but you might find that after a couple minutes, the SmartNav tracking becomes very choppy. If so, this is due OSX's App Nap feature which slows down or suspends apps that don't have a visible user interface. The solution to this is to disable the App Nap feature for the SmartNav application. Select the SmartNav application icon, followed by `command-I` to bring up the application information, then click "Prevent App Nap".
