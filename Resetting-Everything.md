@@ -1,4 +1,4 @@
-Sometimes, since VoiceCode is in beta and still changing a lot, it is necessary to completely wipe out your current Dragon profile, and start from scratch with a clean profile - this only takes a few minutes.
+Sometimes it is necessary to completely wipe out your current Dragon profile, and start from scratch with a clean profile - this only takes a few minutes.
 
 ### Steps to follow
 
