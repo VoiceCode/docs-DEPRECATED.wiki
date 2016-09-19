@@ -53,6 +53,8 @@ Events are being called sequentially/synchronously in order of subscription. You
 ## Requirements
   - x-code commandline tools
   - node
+
+
 ## Installation
 Unpack of the .app somewhere.
 Make sure `voicecode` directory does not exist in your home folder, as this is our working directory.
