@@ -58,3 +58,20 @@ Events are being called sequentially/synchronously in order of subscription. You
 ## Installation
 Unpack of the .app somewhere.
 Make sure `voicecode` directory does not exist in your home folder, as this is our working directory.
+
+## Getting Started Tips
+
+You will need to enable lots of packages in order to match the set of commands which come with voice code 1.  Install packages that sound useful first and then run the following command to enable all of the commands in these installed packages.
+
+```
+npm install -g repl-client
+rc /tmp/repl/voicecode_production.sock
+>> Commands.enableAll()
+```
+
+If you want to add commonly used applications to fox switcher, add this to your `~/voicecode/settings.coffee`:
+```Settings.application = {
+    applications: {
+        slack: "Slack"
+    }
+}```
