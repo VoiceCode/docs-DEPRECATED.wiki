@@ -61,7 +61,9 @@ Make sure `voicecode` directory does not exist in your home folder, as this is o
 
 ## Getting Started Tips
 
-You will need to enable lots of packages in order to match the set of commands which come with voice code 1.  Install packages that sound useful first and then run the following command to enable all of the commands in these installed packages.
+### Installing initial packages
+
+You will need to enable lots of packages in order to match the set of commands which come with voice code 1.  Voicecode 2 comes with very few packages by default.  Install packages that sound useful and then run the following command to enable all of the commands in these newly installed packages.
 
 ```
 npm install -g repl-client
@@ -69,6 +71,7 @@ rc /tmp/repl/voicecode_production.sock
 >> Commands.enableAll()
 ```
 
+### Fox switcher
 If you want to add commonly used applications to fox switcher, add this to your `~/voicecode/settings.coffee`:
 ```Settings.application = {
     applications: {
