@@ -1,5 +1,7 @@
 
-- [Disclaimer And Current Status](https://github.com/VoiceCode/docs/wiki/Disclaimer-And-Current-Status)
+# These docs are for the LEGACY VOICECODE and are now deprecated
+New docs are here [http://voicecode.io/docs](http://voicecode.io/docs)
+
 - [System Setup](https://github.com/VoiceCode/docs/wiki/System-Requirements-and-Setup)
 - [Account Setup](https://github.com/VoiceCode/docs/wiki/Account-Setup)
 - [Starting VoiceCode](https://github.com/VoiceCode/docs/wiki/Starting-VoiceCode)
